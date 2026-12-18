@@ -1,7 +1,7 @@
 {
   "nimi": "Jukka Talja",
   "kuva": { "tiedosto": "jukka.webp", "leveys": 400, "korkeus": 400 },
-  "johdanto": "Olen Jukka Talja, ja Kulppa Labs on minun ohjelmistopajani. Teen pieniä ohjelmia, jotka vastaavat arjen kysymyksiin: ovatko rinteet auki, mitä tänään on lounaaksi ja milloin bussi lähtee.",
+  "johdanto": "Olen Jukka Talja, ja Kulppa Labs on minun pajani. Teen pieniä ohjelmia, jotka vastaavat arjen kysymyksiin: ovatko rinteet auki, mitä tänään on lounaaksi ja milloin bussi lähtee.",
   "osiot": [
     { "otsikko": "Mitä täällä tehdään", "teksti": "Home Assistant -integraatioita, puhelinsovelluksia sekä konsultointia ja projekteja. Ne on tehty Suomen oloihin, ja ne toimivat suomeksi." },
     { "otsikko": "Avoimesti", "teksti": "Integraatioiden lähdekoodi on GitHubissa kaikkien nähtävillä. Voit tarkistaa, miten ne toimivat, ilmoittaa virheestä tai ehdottaa parannusta." },
