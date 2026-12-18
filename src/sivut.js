@@ -1,0 +1,164 @@
+// Sivujen HTML. Sisältö tulee kansiosta content/.
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const luku = (n) => ["nolla", "yksi", "kaksi", "kolme", "neljä", "viisi", "kuusi", "seitsemän", "kahdeksan", "yhdeksän", "kymmenen"][n] ?? String(n);
+const iso = (s) => s[0].toUpperCase() + s.slice(1);
+
+const SATEET = { 1: 104, 2: 190, 3: 272 };
+/** Pisteen paikka renkaalla prosentteina 640 × 640 -kuvasta. */
+export function paikka({ kerros, kulma }) {
+  const r = SATEET[kerros], a = (kulma * Math.PI) / 180;
+  return [50 + (r * Math.cos(a)) / 6.4, 50 + (r * Math.sin(a)) / 6.4].map((n) => n.toFixed(2));
+}
+
+const kuva = (k, juuri, alt, muut = "") =>
+  `<img src="${juuri}kuvat/${k.tiedosto}" alt="${esc(alt)}" width="${k.leveys}" height="${k.korkeus}"${muut}>`;
+
+function sivu({ otsikko, kuvaus, polku, juuri, yritys, skripti = "", sisalto }) {
+  const url = new URL(polku, yritys.osoite).href;
+  return `<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>${esc(otsikko)}</title>
+<meta name="description" content="${esc(kuvaus)}">
+<link rel="canonical" href="${url}">
+<meta name="theme-color" content="#0A111E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:site_name" content="Kulppa Labs">
+<meta property="og:title" content="${esc(otsikko)}">
+<meta property="og:description" content="${esc(kuvaus)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${new URL("jako.jpg", yritys.osoite).href}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kulppa Labs">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="${juuri}logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${juuri}apple-touch-icon.png">
+<link rel="preload" href="${juuri}fontit/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${juuri}tyyli.css">${skripti}
+</head>
+<body>
+<a class="ohita" href="#sisalto">Siirry sisältöön</a>
+<header class="leveys ylapalkki">
+  <a class="logo" href="${juuri}"><img src="${juuri}logo.svg" alt="" width="44" height="44">KULPPA LABS</a>
+  <nav aria-label="Päävalikko">
+    <a href="${juuri}home-assistant/"${polku === "home-assistant/" ? ' aria-current="page"' : ""}>Home Assistant</a>
+    <a href="${juuri}#sovellukset">Puhelinsovellukset</a>
+    <a href="${juuri}#projektit">Konsultointi ja projektit</a>
+  </nav>
+</header>
+<main id="sisalto">
+${sisalto}
+</main>
+<footer>
+  <div class="leveys alapalkki">
+    <a class="logo pieni" href="${juuri}"><img src="${juuri}logo.svg" alt="" width="34" height="34">KULPPA LABS</a>
+    ${[yritys.yritysmuoto, yritys.ytunnus && `Y-tunnus ${yritys.ytunnus}`].filter(Boolean).map((t) => `<span>${esc(t)}</span>`).join("\n    ")}
+    <nav aria-label="Alavalikko">
+      <a href="${juuri}home-assistant/">Home Assistant</a>
+      <a href="${esc(yritys.github)}">GitHub</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
+`;
+}
+
+const RENKAAT = `<svg viewBox="-320 -320 640 640" aria-hidden="true"><defs><linearGradient id="vesi" gradientUnits="userSpaceOnUse" x1="80" y1="-300" x2="-80" y2="300"><stop offset="0" stop-color="#00D8C0"/><stop offset="1" stop-color="#00A6FF"/></linearGradient></defs><g fill="none" stroke="url(#vesi)" stroke-linecap="round"><circle r="104" stroke-width="5" stroke-dasharray="520 134" transform="rotate(-30)"/><circle r="190" stroke-width="4" stroke-dasharray="900 120 120 54" transform="rotate(64)"/><circle r="272" stroke-width="3" stroke-dasharray="1180 180 260 89" transform="rotate(-40)"/><circle r="316" stroke-width="1.5" opacity=".35"/></g></svg>`;
+
+export function etusivu({ sovellukset, integraatiot, etusivunKortit }, yritys) {
+  const pisteet = [...sovellukset.map((s) => ({ ...s, linkkiteksti: "Avaa sovellus", sovellus: true })), ...integraatiot.map((i) => ({ ...i, linkkiteksti: "Katso GitHubissa" }))];
+  const eka = pisteet[0];
+  const yhteys = yritys.sahkoposti
+    ? `<a class="nappi" href="mailto:${esc(yritys.sahkoposti)}">${esc(yritys.sahkoposti)}</a>`
+    : `<a class="nappi" href="${esc(yritys.github)}">Ota yhteyttä GitHubissa</a>`;
+  return sivu({
+    otsikko: "Kulppa Labs – ohjelmistoja suomalaiseen arkeen",
+    kuvaus: "Home Assistant -integraatioita ja puhelinsovelluksia, jotka kertovat mitä lähellä tapahtuu.",
+    polku: "", juuri: "./", yritys,
+    skripti: `\n<script type="module" src="./renkaat.js"></script>`,
+    sisalto: `<section class="leveys avaus">
+  <div>
+    <h1>Koodia, joka kertoo mitä lähellä tapahtuu</h1>
+    <p class="johdanto">Kulppa Labs tekee Home Assistant <span class="yhdessa">-integraatioita</span> ja puhelinsovelluksia suomalaiseen arkeen. <span class="vain-js">Valitse piste renkaalta.</span></p>
+    <div class="esittely" id="esittely" aria-live="polite">
+      <div class="esikuva${eka.kuva.kuvake ? " kuvake" : ""}">${kuva(eka.kuva, "./", "")}</div>
+      <div>
+        <h2>${esc(eka.nimi)}</h2>
+        <p><strong>${esc(eka.kysymys ?? "")}</strong> <span>${esc(eka.teksti)}</span></p>
+        <a href="${esc(eka.linkki)}">${eka.linkkiteksti}</a>
+      </div>
+    </div>
+  </div>
+  <div class="renkaat" id="renkaat" role="group" aria-label="Projektit">
+    ${RENKAAT}
+    <img class="keskus" src="./logo.svg" alt="" width="136" height="136">
+${pisteet.map((p, i) => `    <button type="button" class="piste p-${p.id}${p.sovellus ? " sovellus" : ""}" aria-pressed="${i === 0}" data-nimi="${esc(p.nimi)}" data-kysymys="${esc(p.kysymys ?? "")}" data-teksti="${esc(p.teksti)}" data-linkki="${esc(p.linkki)}" data-linkkiteksti="${p.linkkiteksti}" data-kuva="./kuvat/${p.kuva.tiedosto}"${p.kuva.kuvake ? " data-kuvake" : ""}><span>${esc(p.nimi)}</span></button>`).join("\n")}
+  </div>
+</section>
+<div class="leveys osat">
+  <section class="osa osa-ha" aria-labelledby="ha-otsikko">
+    <div>
+      <h2 id="ha-otsikko">Home Assistant</h2>
+      <p>${iso(luku(integraatiot.length))} avointa integraatiota: laduista ja lounaasta eduskuntaan ja jäätelöautoon.</p>
+      <a class="koko-osa" href="./home-assistant/">Tutustu kaikkiin</a>
+    </div>
+    <div class="kortit" aria-hidden="true">
+${etusivunKortit.map((k, i) => `      <div class="kortti k${i + 1}">${kuva(k, "./", "", ' loading="lazy"')}</div>`).join("\n")}
+    </div>
+  </section>
+${sovellukset.map((s) => `  <section class="osa osa-sovellus" id="sovellukset" aria-labelledby="sov-otsikko">
+    <div>
+      <h2 id="sov-otsikko">Puhelinsovellukset</h2>
+      <p>${esc(s.nimi)}: hissit, sää ja bussit ilman sovelluskauppaa.</p>
+      <a class="koko-osa" href="${esc(s.linkki)}">Avaa ${esc(s.nimi)}</a>
+    </div>
+    <div class="puhelin" aria-hidden="true">${kuva(s.kuva, "./", "", ' loading="lazy"')}</div>
+  </section>`).slice(0, 1).join("\n")}
+  <section class="osa osa-projektit" id="projektit" aria-labelledby="pro-otsikko">
+    <div>
+      <h2 id="pro-otsikko">Onko sinulla kysymys, johon kukaan ei vastaa?</h2>
+      <p>Konsultointia, projekteja ja kokeiluja. Kerro parilla lauseella, mitä haluaisit tietää tai saada toimimaan.</p>
+    </div>
+    ${yhteys}
+  </section>
+</div>`,
+  });
+}
+
+export function integraatiosivu({ integraatiot }, yritys) {
+  return sivu({
+    otsikko: "Home Assistant -integraatiot – Kulppa Labs",
+    kuvaus: `${iso(luku(integraatiot.length))} avointa ja maksutonta Home Assistant -integraatiota: rinteet, ladut, lounas, kalastus, liikenne, meri, eduskunta ja muuta.`,
+    polku: "home-assistant/", juuri: "../", yritys,
+    sisalto: `<div class="leveys integraatiot">
+  <h1>Home Assistant <span class="yhdessa">-integraatiot</span></h1>
+  <p class="johdanto">Kaikki ovat avointa lähdekoodia ja maksuttomia. Asennusohje on kunkin integraation GitHub-sivulla.</p>
+  <div class="ruudukko">
+${integraatiot.map((p, i) => `    <article id="${p.id}">
+      <div class="tausta${p.kuva.kuvake ? " kuvake" : ""}">${kuva(p.kuva, "../", p.kuva.kuvake ? "" : `${p.nimi}: kortti Home Assistantissa`, i > 2 ? ' loading="lazy"' : "")}</div>
+      <h2>${esc(p.nimi)}</h2>
+      <p><strong>${esc(p.kysymys)}</strong> ${esc(p.teksti)}</p>
+      <a href="${esc(p.linkki)}">${esc(p.nimi)} GitHubissa</a>
+    </article>`).join("\n")}
+  </div>
+</div>`,
+  });
+}
+
+export function eiLoydy(yritys) {
+  // GitHub Pages näyttää tämän missä tahansa osoitteessa, joten linkit ovat täysiä osoitteita.
+  return sivu({
+    otsikko: "Sivua ei löytynyt – Kulppa Labs", kuvaus: "Sivua ei löytynyt.", polku: "", juuri: new URL(yritys.osoite).pathname, yritys,
+    sisalto: `<div class="leveys integraatiot">
+  <h1>Sivua ei löytynyt</h1>
+  <p class="johdanto">Osoite on voinut muuttua. Kaikki projektit löytyvät etusivulta.</p>
+  <a class="nappi" href="${new URL(yritys.osoite).pathname}">Etusivulle</a>
+</div>`,
+  });
+}
