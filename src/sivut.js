@@ -60,7 +60,8 @@ ${sisalto}
     ${[yritys.yritysmuoto, yritys.ytunnus && `Y-tunnus ${yritys.ytunnus}`].filter(Boolean).map((t) => `<span>${esc(t)}</span>`).join("\n    ")}
     <nav aria-label="Alavalikko">
       <a href="${juuri}home-assistant/">Home Assistant</a>
-      <a href="${esc(yritys.github)}">GitHub</a>
+      <a href="${esc(yritys.github)}">GitHub</a>${yritys.sahkoposti ? `
+      <a href="mailto:${esc(yritys.sahkoposti)}">${esc(yritys.sahkoposti)}</a>` : ""}
     </nav>
   </div>
 </footer>
@@ -74,9 +75,7 @@ const RENKAAT = `<svg viewBox="-320 -320 640 640" aria-hidden="true"><defs><line
 export function etusivu({ sovellukset, integraatiot, etusivunKortit }, yritys) {
   const pisteet = [...sovellukset.map((s) => ({ ...s, linkkiteksti: "Avaa sovellus", sovellus: true })), ...integraatiot.map((i) => ({ ...i, linkkiteksti: "Katso GitHubissa" }))];
   const eka = pisteet[0];
-  const yhteys = yritys.sahkoposti
-    ? `<a class="nappi" href="mailto:${esc(yritys.sahkoposti)}">${esc(yritys.sahkoposti)}</a>`
-    : `<a class="nappi" href="${esc(yritys.github)}">Ota yhteyttä</a>`;
+  const yhteys = `<a class="nappi" href="${esc(yritys.sahkoposti ? `mailto:${yritys.sahkoposti}` : yritys.github)}">Ota yhteyttä</a>`;
   return sivu({
     otsikko: "Kulppa Labs – ohjelmistoja suomalaiseen arkeen",
     kuvaus: "Home Assistant -integraatioita ja puhelinsovelluksia, jotka kertovat mitä lähellä tapahtuu.",
