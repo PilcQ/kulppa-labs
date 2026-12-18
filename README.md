@@ -10,7 +10,7 @@ Kulppa Labsin kotisivut: Home Assistant -integraatiot, puhelinsovellukset sekä 
 |---|---|
 | Integraatiot ja sovellukset (nimi, kysymys, teksti, linkki, kuva) | `content/projektit.json` |
 | Sähköposti, yritysmuoto, Y-tunnus ja sivuston osoite | `content/yritys.json` |
-| Info-sivun tekstit ja kuva | `content/info.json` |
+| Info-sivun tekstit, kuva ja some-linkit | `content/info.json` |
 | Kuvat (WebP) | `public/kuvat/` |
 | Tekstit ja rakenne | `src/sivut.js` |
 | Ulkoasu | `src/tyyli.css` |
@@ -44,5 +44,6 @@ Sivuilla ei ole evästeitä, seurantaa eikä ulkopuolisia fontteja tai skriptej�
 
 Logo on `public/logo.svg`. Värit: Deep Abyss `#0A111E`, Arctic Teal `#00D8C0`, Glacier Blue `#00A6FF`, Deep Water `#133355`,
 Pure Ice `#FFFFFF`. Fontit: Montserrat (otsikot) ja Barlow (teksti), molemmat SIL Open Font License.
+Some-palvelujen kuvakkeet: Simple Icons (CC0), tiedostossa `content/ikonit.json`.
 
 © Kulppa Labs. Logo, tekstit ja kuvat eivät ole vapaasti käytettävissä.
