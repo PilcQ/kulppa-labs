@@ -27,8 +27,8 @@ toisen päälle.
 2. **Settings → Pages → Source: GitHub Actions**.
 3. **Actions → Sivusto → Run workflow**. Sen jälkeen jokainen muutos `main`-haarassa julkaistaan itsestään.
 
-Osoite on aluksi `https://pilcq.github.io/kulppa-labs/`. Kun oma verkkotunnus on hankittu, vaihda `osoite` tiedostoon
-`content/yritys.json` ja lisää tunnus kohtaan **Settings → Pages → Custom domain**.
+Sivusto on osoitteessa **https://www.kulppalabs.fi/**. Osoite on tiedostossa `content/yritys.json` ja kohdassa **Settings → Pages →
+Custom domain**. Verkkotunnuksen nimipalvelu (Louhi) ohjaa nimen `www` CNAME-tietueella osoitteeseen `pilcq.github.io`.
 
 ## Kehitys
 
