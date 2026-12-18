@@ -20,7 +20,7 @@ const koodi = readFileSync("src/renkaat.js", "utf8");
 const versio = (sisalto) => createHash("sha256").update(sisalto).digest("hex").slice(0, 8);
 const versiot = new Map();
 function versioi(html) {
-  return html.replace(/(["'](?:\.{1,2}\/|\/[\w-]+\/))((?:kuvat\/|fontit\/)?[\w.-]+\.(?:css|js|svg|webp|png|woff2))(?=["'])/g, (_, alku, tiedosto) => {
+  return html.replace(/(["'](?:\.{1,2}\/|\/(?:[\w-]+\/)??))((?:kuvat\/|fontit\/)?[\w.-]+\.(?:css|js|svg|webp|png|woff2))(?=["'])/g, (_, alku, tiedosto) => {
     if (!versiot.has(tiedosto)) {
       versiot.set(tiedosto, versio(tiedosto === "tyyli.css" ? tyyliV : tiedosto === "renkaat.js" ? koodi : readFileSync(`public/${tiedosto}`)));
     }
