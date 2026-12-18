@@ -76,7 +76,7 @@ export function etusivu({ sovellukset, integraatiot, etusivunKortit }, yritys) {
   const eka = pisteet[0];
   const yhteys = yritys.sahkoposti
     ? `<a class="nappi" href="mailto:${esc(yritys.sahkoposti)}">${esc(yritys.sahkoposti)}</a>`
-    : `<a class="nappi" href="${esc(yritys.github)}">Ota yhteyttä GitHubissa</a>`;
+    : `<a class="nappi" href="${esc(yritys.github)}">Ota yhteyttä</a>`;
   return sivu({
     otsikko: "Kulppa Labs – ohjelmistoja suomalaiseen arkeen",
     kuvaus: "Home Assistant -integraatioita ja puhelinsovelluksia, jotka kertovat mitä lähellä tapahtuu.",
