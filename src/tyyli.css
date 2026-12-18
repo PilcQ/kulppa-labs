@@ -85,7 +85,8 @@ html:not(.js) .piste { pointer-events: none; }
 .tausta img { width: min(100%, 290px); height: auto; border-radius: 14px; box-shadow: 0 8px 28px rgb(0 0 0 / 0.45); }
 .tausta.kuvake { align-items: center; padding: 0; }
 .tausta.kuvake img { width: 150px; border-radius: 0; box-shadow: none; }
-.ruudukko h2 { margin-top: 20px; font-size: 23px; font-weight: 700; letter-spacing: 0; }
+.ruudukko h2 img { flex: none; }
+.ruudukko h2 { display: flex; align-items: center; gap: 12px; margin-top: 20px; font-size: 23px; font-weight: 700; letter-spacing: 0; }
 .ruudukko p { margin-top: 6px; }
 .ruudukko a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 

@@ -70,3 +70,11 @@ test("some-linkit kuvakkeineen ovat jokaisella sivulla", () => {
     for (const sivu of sivut) assert.ok(lue(sivu).includes(`href="${s.linkki}" title="${s.nimi}" aria-label="${s.nimi}"`), s.nimi);
   }
 });
+
+test("jokaisella integraatiolla on kuvake nimen edessä", () => {
+  const { integraatiot } = JSON.parse(readFileSync("content/projektit.json", "utf8"));
+  for (const p of integraatiot) {
+    assert.ok(readFileSync(`dist/kuvat/ikoni-${p.id}.webp`).length > 0, p.nimi);
+    assert.ok(lue("home-assistant/index.html").includes(`kuvat/ikoni-${p.id}.webp?v=`), p.nimi);
+  }
+});
