@@ -104,7 +104,7 @@ footer { border-top: 1px solid var(--viiva); color: #b9c7d8; font-size: 16px; }
 .some a { display: grid; place-items: center; width: 44px; height: 44px; color: #b9c7d8; }
 .some a:hover { color: var(--teal); }
 .some svg { fill: currentColor; }
-@media (min-width: 901px) { .alapalkki.kolme { display: grid; grid-template-columns: 1fr auto 1fr; } .kolme nav { justify-content: flex-end; } }
+@media (min-width: 1120px) { .alapalkki.kolme { display: grid; grid-template-columns: 1fr auto 1fr; } .kolme nav { justify-content: flex-end; } }
 @media (max-width: 640px) { .some { margin-left: -11px; } }
 
 @media (max-width: 1000px) { .avaus { grid-template-columns: minmax(0, 1fr); gap: 40px; } }
