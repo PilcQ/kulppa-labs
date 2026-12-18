@@ -59,8 +59,7 @@ ${sisalto}
     <a class="logo pieni" href="${juuri}"><img src="${juuri}logo.svg" alt="" width="34" height="34">KULPPA LABS</a>
     ${[yritys.yritysmuoto, yritys.ytunnus && `Y-tunnus ${yritys.ytunnus}`].filter(Boolean).map((t) => `<span>${esc(t)}</span>`).join("\n    ")}
     <nav aria-label="Alavalikko">
-      <a href="${juuri}home-assistant/">Home Assistant</a>
-      <a href="${esc(yritys.github)}">GitHub</a>${yritys.sahkoposti ? `
+      <a href="${juuri}home-assistant/">Home Assistant</a>${yritys.sahkoposti ? `
       <a href="mailto:${esc(yritys.sahkoposti)}">${esc(yritys.sahkoposti)}</a>` : ""}
     </nav>
   </div>
