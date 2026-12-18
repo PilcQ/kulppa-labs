@@ -133,13 +133,12 @@
       "id": "digitraffic",
       "nimi": "Digitraffic",
       "kysymys": "Miksi tie on tukossa?",
-      "teksti": "Onnettomuudet, kaistasulut ja muut häiriöt kartalla läheltäsi.",
+      "teksti": "Onnettomuudet, tietyöt, tiesulut ja muut häiriöt kartalla ja listassa läheltäsi.",
       "linkki": "https://github.com/PilcQ/ha-digitraffic",
       "kuva": {
         "tiedosto": "digitraffic.webp",
-        "leveys": 256,
-        "korkeus": 256,
-        "kuvake": true
+        "leveys": 600,
+        "korkeus": 697
       },
       "rengas": {
         "kerros": 3,
