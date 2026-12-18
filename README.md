@@ -18,7 +18,7 @@ Kulppa Labsin kotisivut: Home Assistant -integraatiot, puhelinsovellukset sekä 
 paikan etusivulla: `kerros` on 1–3 (3 on uloin) ja `kulma` asteina (0 = oikealla, 90 = alhaalla). Testi kertoo, jos piste osuu
 toisen päälle.
 
-Kun `sahkoposti` on tyhjä (`null`), yhteydenottonappi vie GitHubiin. Yritysmuoto ja Y-tunnus näkyvät alareunassa, kun ne on täytetty.
+**Ota yhteyttä** -nappi avaa sähköpostin, ja osoite näkyy myös alareunassa. Jos `sahkoposti` on tyhjä (`null`), nappi vie GitHubiin. Yritysmuoto ja Y-tunnus näkyvät alareunassa, kun ne on täytetty.
 
 ## Julkaisu
 
