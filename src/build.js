@@ -1,0 +1,40 @@
+// Kokoaa sivuston kansioon dist/.
+import { createHash } from "node:crypto";
+import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { eiLoydy, etusivu, integraatiosivu, paikka } from "./sivut.js";
+
+const ULOS = "dist";
+const json = (f) => JSON.parse(readFileSync(f, "utf8"));
+const projektit = json("content/projektit.json");
+const yritys = json("content/yritys.json");
+
+const paikat = [...projektit.sovellukset, ...projektit.integraatiot]
+  .map((p) => { const [x, y] = paikka(p.rengas); return `.p-${p.id} { left: ${x}%; top: ${y}%; }`; });
+const suhteet = projektit.etusivunKortit.map((k, i) => `.k${i + 1} { aspect-ratio: ${k.suhde}; }`);
+const tyyli = `${readFileSync("src/tyyli.css", "utf8")}\n/* Sisällöstä laskettu */\n${[...paikat, ...suhteet].join("\n")}\n`;
+const koodi = readFileSync("src/renkaat.js", "utf8");
+
+// SÄÄNTÖ: tiedostojen tuoreus. Tyyli, koodi ja kuvat saavat osoitteeseensa version sisällöstään,
+// jotta uusi sivu ei koskaan saa rinnalleen selaimen muistissa ollutta vanhaa tiedostoa.
+const versio = (sisalto) => createHash("sha256").update(sisalto).digest("hex").slice(0, 8);
+const versiot = new Map();
+function versioi(html) {
+  return html.replace(/(["'](?:\.{1,2}\/|\/[\w-]+\/))((?:kuvat\/|fontit\/)?[\w.-]+\.(?:css|js|svg|webp|png|woff2))(?=["'])/g, (_, alku, tiedosto) => {
+    if (!versiot.has(tiedosto)) {
+      versiot.set(tiedosto, versio(tiedosto === "tyyli.css" ? tyyliV : tiedosto === "renkaat.js" ? koodi : readFileSync(`public/${tiedosto}`)));
+    }
+    return `${alku}${tiedosto}?v=${versiot.get(tiedosto)}`;
+  });
+}
+const tyyliV = tyyli.replace(/url\((fontit\/[\w.-]+)\)/g, (_, f) => `url(${f}?v=${versio(readFileSync(`public/${f}`))})`);
+
+rmSync(ULOS, { recursive: true, force: true });
+cpSync("public", ULOS, { recursive: true });
+mkdirSync(`${ULOS}/home-assistant`);
+writeFileSync(`${ULOS}/tyyli.css`, tyyliV);
+writeFileSync(`${ULOS}/renkaat.js`, koodi);
+writeFileSync(`${ULOS}/index.html`, versioi(etusivu(projektit, yritys)));
+writeFileSync(`${ULOS}/home-assistant/index.html`, versioi(integraatiosivu(projektit, yritys)));
+writeFileSync(`${ULOS}/404.html`, versioi(eiLoydy(yritys)));
+writeFileSync(`${ULOS}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["", "home-assistant/"].map((p) => `  <url><loc>${new URL(p, yritys.osoite).href}</loc></url>`).join("\n")}\n</urlset>\n`);
+console.log(`Valmis: ${projektit.sovellukset.length} sovellus, ${projektit.integraatiot.length} integraatiota`);

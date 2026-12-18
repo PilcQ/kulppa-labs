@@ -1,0 +1,11 @@
+{
+  "name": "kulppa-labs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.js",
+    "test": "node src/build.js && node --test tests/*.test.js",
+    "dev": "node src/build.js && npx --yes serve dist"
+  },
+  "engines": { "node": ">=22" }
+}

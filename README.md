@@ -1,0 +1,47 @@
+# Kulppa Labs
+
+Kulppa Labsin kotisivut: Home Assistant -integraatiot, puhelinsovellukset sekä konsultointi ja projektit.
+
+![Kulppa Labs](public/jako.jpg)
+
+## Sisällön muuttaminen
+
+| Mitä | Missä |
+|---|---|
+| Integraatiot ja sovellukset (nimi, kysymys, teksti, linkki, kuva) | `content/projektit.json` |
+| Sähköposti, yritysmuoto, Y-tunnus ja sivuston osoite | `content/yritys.json` |
+| Kuvat (WebP) | `public/kuvat/` |
+| Tekstit ja rakenne | `src/sivut.js` |
+| Ulkoasu | `src/tyyli.css` |
+
+**Uusi integraatio:** lisää kuva kansioon `public/kuvat/` ja projekti tiedostoon `content/projektit.json`. `rengas` kertoo pisteen
+paikan etusivulla: `kerros` on 1–3 (3 on uloin) ja `kulma` asteina (0 = oikealla, 90 = alhaalla). Testi kertoo, jos piste osuu
+toisen päälle.
+
+Kun `sahkoposti` on tyhjä (`null`), yhteydenottonappi vie GitHubiin. Yritysmuoto ja Y-tunnus näkyvät alareunassa, kun ne on täytetty.
+
+## Julkaisu
+
+1. Muuta repo julkiseksi (ilmaisella GitHub-tilillä Pages vaatii sen).
+2. **Settings → Pages → Source: GitHub Actions**.
+3. **Actions → Sivusto → Run workflow**. Sen jälkeen jokainen muutos `main`-haarassa julkaistaan itsestään.
+
+Osoite on aluksi `https://pilcq.github.io/kulppa-labs/`. Kun oma verkkotunnus on hankittu, vaihda `osoite` tiedostoon
+`content/yritys.json` ja lisää tunnus kohtaan **Settings → Pages → Custom domain**.
+
+## Kehitys
+
+```bash
+npm run build   # sivut kansioon dist/
+npm test        # kokoaa ja testaa
+npm run dev     # katsele selaimessa
+```
+
+Sivuilla ei ole evästeitä, seurantaa eikä ulkopuolisia fontteja tai skriptejä.
+
+## Merkki
+
+Logo on `public/logo.svg`. Värit: Deep Abyss `#0A111E`, Arctic Teal `#00D8C0`, Glacier Blue `#00A6FF`, Deep Water `#133355`,
+Pure Ice `#FFFFFF`. Fontit: Montserrat (otsikot) ja Barlow (teksti), molemmat SIL Open Font License.
+
+© Kulppa Labs. Logo, tekstit ja kuvat eivät ole vapaasti käytettävissä.

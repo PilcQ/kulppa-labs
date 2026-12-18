@@ -1,0 +1,59 @@
+import assert from "node:assert/strict";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { dirname, join, normalize } from "node:path";
+import { test } from "node:test";
+
+const sivut = ["index.html", "home-assistant/index.html", "404.html"];
+const lue = (f) => readFileSync(`dist/${f}`, "utf8");
+const projektit = JSON.parse(readFileSync("content/projektit.json", "utf8"));
+const yritys = JSON.parse(readFileSync("content/yritys.json", "utf8"));
+const juuri = new URL(yritys.osoite).pathname;
+
+test("jokainen sisäinen linkki ja tiedosto on olemassa", () => {
+  for (const s of sivut) {
+    for (const [, osoite] of lue(s).matchAll(/(?:href|src|data-kuva)="([^"]+)"/g)) {
+      if (/^(https?:|mailto:)/.test(osoite)) continue;
+      const [polku, ankkuri] = osoite.split("#").map((x) => x.split("?")[0]);
+      let kohde = polku.startsWith(juuri) ? polku.slice(juuri.length) : polku ? normalize(join(dirname(s), polku)) : s;
+      if (kohde === "" || kohde === "." || kohde === "./" || kohde.endsWith("/")) kohde = join(kohde, "index.html");
+      assert.ok(existsSync(`dist/${kohde}`), `${s}: ${osoite}`);
+      if (ankkuri) assert.match(lue(kohde), new RegExp(`id="${ankkuri}"`), `${s}: ${osoite}`);
+    }
+  }
+});
+
+test("SÄÄNTÖ: tiedostojen tuoreus, jokaisella tyylillä, koodilla ja kuvalla on versio", () => {
+  for (const s of sivut) {
+    for (const [, osoite] of lue(s).matchAll(/(?:href|src|data-kuva)="([^"]+\.(?:css|js|svg|webp|png|woff2)[^"]*)"/g)) {
+      assert.match(osoite, /\?v=[0-9a-f]{8}$/, `${s}: ${osoite}`);
+    }
+  }
+  for (const [, osoite] of lue("tyyli.css").matchAll(/url\(([^)]+)\)/g)) assert.match(osoite, /\?v=[0-9a-f]{8}$/);
+});
+
+test("kaikki projektit ovat mukana molemmilla sivuilla", () => {
+  for (const p of projektit.integraatiot) {
+    assert.ok(lue("index.html").includes(`data-nimi="${p.nimi}"`), p.nimi);
+    assert.ok(lue("home-assistant/index.html").includes(`href="${p.linkki}"`), p.nimi);
+    assert.ok(p.kysymys.endsWith("?") && p.teksti.endsWith("."), p.nimi);
+  }
+});
+
+test("pisteet eivät ole päällekkäin", () => {
+  const paikat = [...lue("tyyli.css").matchAll(/^\.p-([\w-]+) \{ left: ([\d.]+)%; top: ([\d.]+)%/gm)].map(([, id, x, y]) => [id, +x, +y]);
+  assert.equal(paikat.length, projektit.integraatiot.length + projektit.sovellukset.length);
+  for (const [a, x1, y1] of paikat) for (const [b, x2, y2] of paikat) if (a !== b) assert.ok(Math.hypot(x1 - x2, y1 - y2) > 13, `${a} ja ${b}`);
+});
+
+test("sivuilla ei ole täytetekstiä eikä tyhjiä linkkejä", () => {
+  for (const s of sivut) {
+    assert.doesNotMatch(lue(s), /\[[A-ZÅÄÖ -]{4,}\]|esimerkki\.fi|\bundefined\b|\bnull\b|href=""/, s);
+    assert.match(lue(s), /<html lang="fi">/);
+    assert.equal([...lue(s).matchAll(/<h1/g)].length, 1);
+  }
+});
+
+test("käyttämättömiä kuvia ei julkaista", () => {
+  const kaikki = sivut.map(lue).join("");
+  for (const f of readdirSync("public/kuvat")) assert.ok(kaikki.includes(f), f);
+});

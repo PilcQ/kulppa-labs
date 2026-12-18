@@ -1,0 +1,203 @@
+{
+  "sovellukset": [
+    {
+      "id": "sveitsin-rinteet-nyt",
+      "nimi": "Sveitsin rinteet nyt",
+      "teksti": "Hissit, rinteet, sää ja bussit puhelimen aloitusnäytöltä, ilman sovelluskauppaa.",
+      "linkki": "https://pilcq.github.io/sveitsi-rinteet-app/",
+      "kuva": {
+        "tiedosto": "sveitsi-sovellus.webp",
+        "leveys": 780,
+        "korkeus": 1690
+      },
+      "rengas": {
+        "kerros": 1,
+        "kulma": 90
+      }
+    }
+  ],
+  "integraatiot": [
+    {
+      "id": "sveitsin-rinteet",
+      "nimi": "Sveitsin rinteet",
+      "kysymys": "Onko rinne auki?",
+      "teksti": "Hyvinkään Sveitsin avoimet hissit ja rinteet, aukioloajat ja laskusää.",
+      "linkki": "https://github.com/PilcQ/ha-sveitsi-rinteet",
+      "kuva": {
+        "tiedosto": "sveitsin-rinteet.webp",
+        "leveys": 720,
+        "korkeus": 1200
+      },
+      "rengas": {
+        "kerros": 2,
+        "kulma": -128
+      }
+    },
+    {
+      "id": "jatskiauto",
+      "nimi": "Jätskiauto",
+      "kysymys": "Milloin jäätelöauto tulee?",
+      "teksti": "Kertoo, milloin auto seuraavan kerran pysähtyy omalla pysäkilläsi.",
+      "linkki": "https://github.com/PilcQ/ha-jatskiauto",
+      "kuva": {
+        "tiedosto": "jatskiauto.webp",
+        "leveys": 464,
+        "korkeus": 474
+      },
+      "rengas": {
+        "kerros": 2,
+        "kulma": 16
+      }
+    },
+    {
+      "id": "foraging-conditions",
+      "nimi": "Foraging Conditions",
+      "kysymys": "Onko metsässä sieniä?",
+      "teksti": "Sieni- ja marjakeli asteikolla 0–100, laskettuna sateesta ja maan lämmöstä.",
+      "linkki": "https://github.com/PilcQ/ha-foraging-conditions",
+      "kuva": {
+        "tiedosto": "foraging.webp",
+        "leveys": 452,
+        "korkeus": 608
+      },
+      "rengas": {
+        "kerros": 2,
+        "kulma": 88
+      }
+    },
+    {
+      "id": "suomen-hiihtoladut",
+      "nimi": "Suomen hiihtoladut",
+      "kysymys": "Onko latu ajettu?",
+      "teksti": "Lähilatujen kunto, valaistus ja viimeisin kunnostus.",
+      "linkki": "https://github.com/PilcQ/ha-suomen-hiihtoladut",
+      "kuva": {
+        "tiedosto": "hiihtoladut.webp",
+        "leveys": 720,
+        "korkeus": 774
+      },
+      "rengas": {
+        "kerros": 2,
+        "kulma": -56
+      }
+    },
+    {
+      "id": "kalavahti",
+      "nimi": "Kalavahti",
+      "kysymys": "Saako kuhaa nyt kalastaa?",
+      "teksti": "Rauhoitusajat, alamitat ja rajoitusalueet sekä arvio kalan syönnistä.",
+      "linkki": "https://github.com/PilcQ/ha-kalavahti",
+      "kuva": {
+        "tiedosto": "kalavahti.webp",
+        "leveys": 256,
+        "korkeus": 256,
+        "kuvake": true
+      },
+      "rengas": {
+        "kerros": 2,
+        "kulma": 160
+      }
+    },
+    {
+      "id": "antell-lounas",
+      "nimi": "Antell-lounas",
+      "kysymys": "Mitä tänään on lounaaksi?",
+      "teksti": "Lounasravintolan päivän lista ja koko viikon ruoat.",
+      "linkki": "https://github.com/PilcQ/ha-antell-lounas",
+      "kuva": {
+        "tiedosto": "antell.webp",
+        "leveys": 436,
+        "korkeus": 612
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": -20
+      }
+    },
+    {
+      "id": "baltic-marine",
+      "nimi": "Baltic Marine",
+      "kysymys": "Mikä laiva tuolla menee?",
+      "teksti": "Merisää, vedenkorkeus, veden laatu ja lähellä liikkuvat alukset.",
+      "linkki": "https://github.com/PilcQ/ha-baltic-marine",
+      "kuva": {
+        "tiedosto": "baltic-marine.webp",
+        "leveys": 440,
+        "korkeus": 607
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": -92
+      }
+    },
+    {
+      "id": "digitraffic",
+      "nimi": "Digitraffic",
+      "kysymys": "Miksi tie on tukossa?",
+      "teksti": "Onnettomuudet, kaistasulut ja muut häiriöt kartalla läheltäsi.",
+      "linkki": "https://github.com/PilcQ/ha-digitraffic",
+      "kuva": {
+        "tiedosto": "digitraffic.webp",
+        "leveys": 256,
+        "korkeus": 256,
+        "kuvake": true
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": 52
+      }
+    },
+    {
+      "id": "srva-finland",
+      "nimi": "SRVA Finland",
+      "kysymys": "Liikkuuko tiellä hirviä?",
+      "teksti": "Riistaonnettomuudet lähialueella ja varoitus, kun riski kasvaa.",
+      "linkki": "https://github.com/PilcQ/ha-srva-finland",
+      "kuva": {
+        "tiedosto": "srva.webp",
+        "leveys": 421,
+        "korkeus": 446
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": 124
+      }
+    },
+    {
+      "id": "eduskunta",
+      "nimi": "Eduskunta",
+      "kysymys": "Miten edustajani äänesti?",
+      "teksti": "Äänestykset, läsnäolo ja täysistunnot eduskunnan avoimesta datasta.",
+      "linkki": "https://github.com/PilcQ/ha-eduskunta",
+      "kuva": {
+        "tiedosto": "eduskunta.webp",
+        "leveys": 720,
+        "korkeus": 817
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": 196
+      }
+    }
+  ],
+  "etusivunKortit": [
+    {
+      "tiedosto": "hiihtoladut.webp",
+      "leveys": 720,
+      "korkeus": 774,
+      "suhde": "720 / 760"
+    },
+    {
+      "tiedosto": "edustaja.webp",
+      "leveys": 720,
+      "korkeus": 1000,
+      "suhde": "720 / 1000"
+    },
+    {
+      "tiedosto": "antell.webp",
+      "leveys": 436,
+      "korkeus": 612,
+      "suhde": "436 / 540"
+    }
+  ]
+}
