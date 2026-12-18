@@ -62,3 +62,12 @@ test("Info-sivun linkit löytyvät esittelytekstistä", () => {
   const info = JSON.parse(readFileSync("content/info.json", "utf8"));
   for (const [nimi, osoite] of Object.entries(info.linkit)) assert.ok(lue("info/index.html").includes(`href="${osoite}">${nimi}</a>`), nimi);
 });
+
+test("jokaisella some-linkillä on nimi ja kuvake", () => {
+  const { some } = JSON.parse(readFileSync("content/info.json", "utf8"));
+  const ikonit = JSON.parse(readFileSync("content/ikonit.json", "utf8"));
+  for (const s of some) {
+    assert.ok(ikonit[s.ikoni], s.nimi);
+    assert.ok(lue("info/index.html").includes(`href="${s.linkki}" title="${s.nimi}" aria-label="${s.nimi}"`), s.nimi);
+  }
+});
