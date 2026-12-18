@@ -176,6 +176,22 @@
         "kerros": 3,
         "kulma": 196
       }
+    },
+    {
+      "id": "nimipaivat",
+      "nimi": "Nimipäivät",
+      "kysymys": "Kenellä on tänään nimipäivä?",
+      "teksti": "Tämän päivän ja huomisen nimipäivät sekä liputus- ja juhlapäivät almanakkatoimistolta.",
+      "linkki": "https://github.com/PilcQ/ha-nimipaivat",
+      "kuva": {
+        "tiedosto": "nimipaivat.webp",
+        "leveys": 600,
+        "korkeus": 403
+      },
+      "rengas": {
+        "kerros": 1,
+        "kulma": -90
+      }
     }
   ],
   "etusivunKortit": [
