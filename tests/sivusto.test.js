@@ -57,3 +57,8 @@ test("käyttämättömiä kuvia ei julkaista", () => {
   const kaikki = sivut.map(lue).join("");
   for (const f of readdirSync("public/kuvat")) assert.ok(kaikki.includes(f), f);
 });
+
+test("Info-sivun linkit löytyvät esittelytekstistä", () => {
+  const info = JSON.parse(readFileSync("content/info.json", "utf8"));
+  for (const [nimi, osoite] of Object.entries(info.linkit)) assert.ok(lue("info/index.html").includes(`href="${osoite}">${nimi}</a>`), nimi);
+});

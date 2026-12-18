@@ -152,6 +152,7 @@ ${integraatiot.map((p, i) => `    <article id="${p.id}">
 }
 
 export function infosivu(info, yritys) {
+  const johdanto = Object.entries(info.linkit ?? {}).reduce((t, [nimi, osoite]) => t.replace(esc(nimi), () => `<a class="yhdessa" href="${esc(osoite)}">${esc(nimi)}</a>`), esc(info.johdanto));
   return sivu({
     otsikko: "Info – Kulppa Labs",
     kuvaus: `Kuka Kulppa Labsin takana on ja miten täällä tehdään ohjelmia. ${info.nimi}.`,
@@ -161,7 +162,7 @@ export function infosivu(info, yritys) {
     <div class="muotokuva">${kuva(info.kuva, "../", info.nimi)}</div>
     <div>
       <h1>Kuka täällä koodaa?</h1>
-      <p class="johdanto">${esc(info.johdanto)}</p>
+      <p class="johdanto">${johdanto}</p>
       <a class="nappi" href="${esc(yritys.sahkoposti ? `mailto:${yritys.sahkoposti}` : yritys.github)}">Ota yhteyttä</a>
     </div>
   </section>
