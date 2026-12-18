@@ -9,8 +9,8 @@ Kulppa Labsin kotisivut: Home Assistant -integraatiot, puhelinsovellukset sekä 
 | Mitä | Missä |
 |---|---|
 | Integraatiot ja sovellukset (nimi, kysymys, teksti, linkki, kuva) | `content/projektit.json` |
-| Sähköposti, yritysmuoto, Y-tunnus ja sivuston osoite | `content/yritys.json` |
-| Info-sivun tekstit, kuva ja some-linkit | `content/info.json` |
+| Some-linkit, sähköposti, yritysmuoto, Y-tunnus ja sivuston osoite | `content/yritys.json` |
+| Info-sivun tekstit ja kuva | `content/info.json` |
 | Kuvat (WebP) | `public/kuvat/` |
 | Tekstit ja rakenne | `src/sivut.js` |
 | Ulkoasu | `src/tyyli.css` |

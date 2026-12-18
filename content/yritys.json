@@ -3,5 +3,12 @@
   "sahkoposti": "kulppalabs@talja.net",
   "yritysmuoto": null,
   "ytunnus": null,
-  "github": "https://github.com/PilcQ"
+  "github": "https://github.com/PilcQ",
+  "some": [
+    { "nimi": "LinkedIn", "ikoni": "linkedin", "linkki": "https://www.linkedin.com/in/talja/" },
+    { "nimi": "Instagram", "ikoni": "instagram", "linkki": "https://www.instagram.com/pilcq/" },
+    { "nimi": "Bluesky", "ikoni": "bluesky", "linkki": "https://bsky.app/profile/pilcq.bsky.social" },
+    { "nimi": "X", "ikoni": "x", "linkki": "https://x.com/pilcq" },
+    { "nimi": "Buy Me a Coffee", "ikoni": "buymeacoffee", "linkki": "https://buymeacoffee.com/pilcq" }
+  ]
 }
