@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join, normalize } from "node:path";
 import { test } from "node:test";
 
-const sivut = ["index.html", "home-assistant/index.html", "404.html"];
+const sivut = ["index.html", "home-assistant/index.html", "info/index.html", "404.html"];
 const lue = (f) => readFileSync(`dist/${f}`, "utf8");
 const projektit = JSON.parse(readFileSync("content/projektit.json", "utf8"));
 const yritys = JSON.parse(readFileSync("content/yritys.json", "utf8"));
