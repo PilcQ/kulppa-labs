@@ -146,7 +146,7 @@ export function integraatiosivu({ integraatiot }, yritys) {
   <div class="ruudukko">
 ${integraatiot.map((p, i) => `    <article id="${p.id}">
       <div class="tausta${p.kuva.kuvake ? " kuvake" : ""}">${kuva(p.kuva, "../", p.kuva.kuvake ? "" : `${p.nimi}: kortti Home Assistantissa`, i > 2 ? ' loading="lazy"' : "")}</div>
-      <h2>${esc(p.nimi)}</h2>
+      <h2><img src="../kuvat/ikoni-${p.id}.webp" alt="" width="36" height="36"${i > 2 ? ' loading="lazy"' : ""}>${esc(p.nimi)}</h2>
       <p><strong>${esc(p.kysymys)}</strong> ${esc(p.teksti)}</p>
       <a href="${esc(p.linkki)}">${esc(p.nimi)} GitHubissa</a>
     </article>`).join("\n")}

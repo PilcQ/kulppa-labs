@@ -15,7 +15,7 @@ Kulppa Labsin kotisivut: Home Assistant -integraatiot, puhelinsovellukset sekä 
 | Tekstit ja rakenne | `src/sivut.js` |
 | Ulkoasu | `src/tyyli.css` |
 
-**Uusi integraatio:** lisää kuva kansioon `public/kuvat/` ja projekti tiedostoon `content/projektit.json`. `rengas` kertoo pisteen
+**Uusi integraatio:** lisää kansioon `public/kuvat/` kuva ja kuvake (`ikoni-<id>.webp`, 108 × 108 px) ja projekti tiedostoon `content/projektit.json`. `rengas` kertoo pisteen
 paikan etusivulla: `kerros` on 1–3 (3 on uloin) ja `kulma` asteina (0 = oikealla, 90 = alhaalla). Testi kertoo, jos piste osuu
 toisen päälle.
 
