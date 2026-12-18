@@ -49,6 +49,7 @@ function sivu({ otsikko, kuvaus, polku, juuri, yritys, skripti = "", sisalto }) 
     <a href="${juuri}home-assistant/"${polku === "home-assistant/" ? ' aria-current="page"' : ""}>Home Assistant</a>
     <a href="${juuri}#sovellukset">Puhelinsovellukset</a>
     <a href="${juuri}#projektit">Konsultointi ja projektit</a>
+    <a href="${juuri}info/"${polku === "info/" ? ' aria-current="page"' : ""}>Info</a>
   </nav>
 </header>
 <main id="sisalto">
@@ -59,7 +60,8 @@ ${sisalto}
     <a class="logo pieni" href="${juuri}"><img src="${juuri}logo.svg" alt="" width="34" height="34">KULPPA LABS</a>
     ${[yritys.yritysmuoto, yritys.ytunnus && `Y-tunnus ${yritys.ytunnus}`].filter(Boolean).map((t) => `<span>${esc(t)}</span>`).join("\n    ")}
     <nav aria-label="Alavalikko">
-      <a href="${juuri}home-assistant/">Home Assistant</a>${yritys.sahkoposti ? `
+      <a href="${juuri}home-assistant/">Home Assistant</a>
+      <a href="${juuri}info/">Info</a>${yritys.sahkoposti ? `
       <a href="mailto:${esc(yritys.sahkoposti)}">${esc(yritys.sahkoposti)}</a>` : ""}
     </nav>
   </div>
@@ -144,6 +146,30 @@ ${integraatiot.map((p, i) => `    <article id="${p.id}">
       <p><strong>${esc(p.kysymys)}</strong> ${esc(p.teksti)}</p>
       <a href="${esc(p.linkki)}">${esc(p.nimi)} GitHubissa</a>
     </article>`).join("\n")}
+  </div>
+</div>`,
+  });
+}
+
+export function infosivu(info, yritys) {
+  return sivu({
+    otsikko: "Info – Kulppa Labs",
+    kuvaus: `Kuka Kulppa Labsin takana on ja miten täällä tehdään ohjelmia. ${info.nimi}.`,
+    polku: "info/", juuri: "../", yritys,
+    sisalto: `<div class="leveys info">
+  <section class="tekija">
+    <div class="muotokuva">${kuva(info.kuva, "../", info.nimi)}</div>
+    <div>
+      <h1>Kuka täällä koodaa?</h1>
+      <p class="johdanto">${esc(info.johdanto)}</p>
+      <a class="nappi" href="${esc(yritys.sahkoposti ? `mailto:${yritys.sahkoposti}` : yritys.github)}">Ota yhteyttä</a>
+    </div>
+  </section>
+  <div class="tietoa">
+${info.osiot.map((o) => `    <section>
+      <h2>${esc(o.otsikko)}</h2>
+      <p>${esc(o.teksti).replaceAll("Home Assistant -integraatioita", 'Home Assistant <span class="yhdessa">-integraatioita</span>')}</p>
+    </section>`).join("\n")}
   </div>
 </div>`,
   });
