@@ -13,8 +13,10 @@ export function paikka({ kerros, kulma }) {
 const kuva = (k, juuri, alt, muut = "") =>
   `<img src="${juuri}kuvat/${k.tiedosto}" alt="${esc(alt)}" width="${k.leveys}" height="${k.korkeus}"${muut}>`;
 
-function sivu({ otsikko, kuvaus, polku, juuri, yritys, skripti = "", alakeskus = "", sisalto }) {
+function sivu({ otsikko, kuvaus, polku, juuri, yritys, skripti = "", sisalto }) {
   const url = new URL(polku, yritys.osoite).href;
+  const some = yritys.some.map((s) => `
+      <li><a href="${esc(s.linkki)}" title="${esc(s.nimi)}" aria-label="${esc(s.nimi)}" rel="me noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="${s.polku}"/></svg></a></li>`).join("");
   return `<!doctype html>
 <html lang="fi">
 <head>
@@ -56,14 +58,16 @@ function sivu({ otsikko, kuvaus, polku, juuri, yritys, skripti = "", alakeskus =
 ${sisalto}
 </main>
 <footer>
-  <div class="leveys alapalkki${alakeskus ? " kolme" : ""}">
-    <a class="logo pieni" href="${juuri}"><img src="${juuri}logo.svg" alt="" width="34" height="34">KULPPA LABS</a>${alakeskus}
-    ${[yritys.yritysmuoto, yritys.ytunnus && `Y-tunnus ${yritys.ytunnus}`].filter(Boolean).map((t) => `<span>${esc(t)}</span>`).join("\n    ")}
+  <div class="leveys alapalkki">
+    <a class="logo pieni" href="${juuri}"><img src="${juuri}logo.svg" alt="" width="34" height="34">KULPPA LABS</a>
+    <ul class="some">${some}
+    </ul>
     <nav aria-label="Alavalikko">
       <a href="${juuri}home-assistant/">Home Assistant</a>
       <a href="${juuri}info/">Info</a>${yritys.sahkoposti ? `
       <a href="mailto:${esc(yritys.sahkoposti)}">${esc(yritys.sahkoposti)}</a>` : ""}
     </nav>
+    ${[yritys.yritysmuoto, yritys.ytunnus && `Y-tunnus ${yritys.ytunnus}`].filter(Boolean).map((t) => `<span>${esc(t)}</span>`).join("\n    ")}
   </div>
 </footer>
 </body>
@@ -151,17 +155,12 @@ ${integraatiot.map((p, i) => `    <article id="${p.id}">
   });
 }
 
-export function infosivu(info, ikonit, yritys) {
-  const some = info.some.map((s) => `
-      <li><a href="${esc(s.linkki)}" title="${esc(s.nimi)}" aria-label="${esc(s.nimi)}" rel="me noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="${ikonit[s.ikoni]}"/></svg></a></li>`).join("");
+export function infosivu(info, yritys) {
   const johdanto = Object.entries(info.linkit ?? {}).reduce((t, [nimi, osoite]) => t.replace(esc(nimi), () => `<a class="yhdessa" href="${esc(osoite)}">${esc(nimi)}</a>`), esc(info.johdanto));
   return sivu({
     otsikko: "Info – Kulppa Labs",
     kuvaus: `Kuka Kulppa Labsin takana on ja miten täällä tehdään ohjelmia. ${info.nimi}.`,
     polku: "info/", juuri: "../", yritys,
-    alakeskus: `
-    <ul class="some">${some}
-    </ul>`,
     sisalto: `<div class="leveys info">
   <section class="tekija">
     <div class="muotokuva">${kuva(info.kuva, "../", info.nimi)}</div>

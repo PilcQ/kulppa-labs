@@ -63,11 +63,10 @@ test("Info-sivun linkit löytyvät esittelytekstistä", () => {
   for (const [nimi, osoite] of Object.entries(info.linkit)) assert.ok(lue("info/index.html").includes(`href="${osoite}">${nimi}</a>`), nimi);
 });
 
-test("jokaisella some-linkillä on nimi ja kuvake", () => {
-  const { some } = JSON.parse(readFileSync("content/info.json", "utf8"));
+test("some-linkit kuvakkeineen ovat jokaisella sivulla", () => {
   const ikonit = JSON.parse(readFileSync("content/ikonit.json", "utf8"));
-  for (const s of some) {
+  for (const s of yritys.some) {
     assert.ok(ikonit[s.ikoni], s.nimi);
-    assert.ok(lue("info/index.html").includes(`href="${s.linkki}" title="${s.nimi}" aria-label="${s.nimi}"`), s.nimi);
+    for (const sivu of sivut) assert.ok(lue(sivu).includes(`href="${s.linkki}" title="${s.nimi}" aria-label="${s.nimi}"`), s.nimi);
   }
 });
