@@ -89,9 +89,8 @@
       "linkki": "https://github.com/PilcQ/ha-kalavahti",
       "kuva": {
         "tiedosto": "kalavahti.webp",
-        "leveys": 256,
-        "korkeus": 256,
-        "kuvake": true
+        "leveys": 600,
+        "korkeus": 787
       },
       "rengas": {
         "kerros": 2,
