@@ -4,7 +4,8 @@
       "id": "sveitsin-rinteet-nyt",
       "nimi": "Sveitsin rinteet nyt",
       "teksti": "Hissit, rinteet, sää ja bussit puhelimen aloitusnäytöltä, ilman sovelluskauppaa.",
-      "linkki": "https://pilcq.github.io/sveitsi-rinteet-app/",
+      "lyhyesti": "hissit, sää ja bussit",
+      "linkki": "https://www.kulppalabs.fi/sveitsi/",
       "kuva": {
         "tiedosto": "sveitsi-sovellus.webp",
         "leveys": 780,
@@ -13,6 +14,22 @@
       "rengas": {
         "kerros": 1,
         "kulma": 90
+      }
+    },
+    {
+      "id": "antell-lounas-nyt",
+      "nimi": "Antell-lounas nyt",
+      "teksti": "Päivän lounas ja viikon lista Antell-ravintoloista puhelimen aloitusnäytöltä, ilman sovelluskauppaa.",
+      "lyhyesti": "päivän lounas ja viikon lista",
+      "linkki": "https://www.kulppalabs.fi/antell/",
+      "kuva": {
+        "tiedosto": "antell-sovellus.webp",
+        "leveys": 780,
+        "korkeus": 1560
+      },
+      "rengas": {
+        "kerros": 1,
+        "kulma": 200
       }
     }
   ],
