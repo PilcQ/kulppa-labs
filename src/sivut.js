@@ -191,3 +191,24 @@ export function eiLoydy(yritys) {
 </div>`,
   });
 }
+
+export function ohjaus(kohde) {
+  // Lyhyt osoite ohjaa sovellukseen. Selain siirtyy heti; linkki on varalla.
+  const k = esc(kohde);
+  return `<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=${k}">
+<link rel="canonical" href="${k}">
+<title>Siirrytään – Kulppa Labs</title>
+</head>
+<body>
+<p>Siirrytään sovellukseen: <a href="${k}">${k}</a></p>
+</body>
+</html>
+`;
+}

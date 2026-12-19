@@ -78,3 +78,15 @@ test("jokaisella integraatiolla on kuvake nimen edessä", () => {
     assert.ok(lue("home-assistant/index.html").includes(`kuvat/ikoni-${p.id}.webp?v=`), p.nimi);
   }
 });
+
+test("lyhyet osoitteet ohjaavat sovelluksiin", () => {
+  const oikopolut = JSON.parse(readFileSync("content/oikopolut.json", "utf8"));
+  assert.ok(oikopolut.antell);
+  for (const [polku, kohde] of Object.entries(oikopolut)) {
+    assert.match(polku, /^[a-z0-9-]+$/);
+    assert.match(kohde, /^https:\/\//);
+    const html = lue(`${polku}/index.html`);
+    assert.ok(html.includes(`<meta http-equiv="refresh" content="0; url=${kohde}">`), polku);
+    assert.ok(html.includes(`href="${kohde}"`), polku);
+  }
+});
