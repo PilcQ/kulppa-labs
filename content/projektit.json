@@ -214,12 +214,12 @@
       "id": "mroom",
       "nimi": "M Room",
       "kysymys": "Onko parturissa jonoa?",
-      "teksti": "Odotusaika, jono ja lyhin jono valitsemistasi M Room -parturiliikkeistä.",
+      "teksti": "Odotusaika, jono, lyhin jono ja etäisyys valitsemistasi M Room -liikkeistä.",
       "linkki": "https://github.com/PilcQ/ha-mroom",
       "kuva": {
         "tiedosto": "mroom.webp",
         "leveys": 600,
-        "korkeus": 663
+        "korkeus": 674
       },
       "rengas": {
         "kerros": 1,
