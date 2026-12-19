@@ -1,7 +1,7 @@
 // Kokoaa sivuston kansioon dist/.
 import { createHash } from "node:crypto";
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { eiLoydy, etusivu, infosivu, integraatiosivu, paikka } from "./sivut.js";
+import { eiLoydy, etusivu, infosivu, integraatiosivu, ohjaus, paikka } from "./sivut.js";
 
 const ULOS = "dist";
 const json = (f) => JSON.parse(readFileSync(f, "utf8"));
@@ -10,6 +10,7 @@ const yritys = json("content/yritys.json");
 const ikonit = json("content/ikonit.json");
 yritys.some = yritys.some.map((s) => ({ ...s, polku: ikonit[s.ikoni] }));
 const info = json("content/info.json");
+const oikopolut = json("content/oikopolut.json");
 
 const paikat = [...projektit.sovellukset, ...projektit.integraatiot]
   .map((p) => { const [x, y] = paikka(p.rengas); return `.p-${p.id} { left: ${x}%; top: ${y}%; }`; });
@@ -41,5 +42,10 @@ writeFileSync(`${ULOS}/index.html`, versioi(etusivu(projektit, yritys)));
 writeFileSync(`${ULOS}/home-assistant/index.html`, versioi(integraatiosivu(projektit, yritys)));
 writeFileSync(`${ULOS}/info/index.html`, versioi(infosivu(info, yritys)));
 writeFileSync(`${ULOS}/404.html`, versioi(eiLoydy(yritys)));
+// Lyhyet osoitteet sovelluksiin, esim. www.kulppalabs.fi/antell/ → sovelluksen oma osoite.
+for (const [polku, kohde] of Object.entries(oikopolut)) {
+  mkdirSync(`${ULOS}/${polku}`);
+  writeFileSync(`${ULOS}/${polku}/index.html`, ohjaus(kohde));
+}
 writeFileSync(`${ULOS}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["", "home-assistant/", "info/"].map((p) => `  <url><loc>${new URL(p, yritys.osoite).href}</loc></url>`).join("\n")}\n</urlset>\n`);
 console.log(`Valmis: ${projektit.sovellukset.length} sovellus, ${projektit.integraatiot.length} integraatiota`);
