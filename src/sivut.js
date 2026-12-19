@@ -116,14 +116,18 @@ ${pisteet.map((p, i) => `    <button type="button" class="piste p-${p.id}${p.sov
 ${etusivunKortit.map((k, i) => `      <div class="kortti k${i + 1}">${kuva(k, "./", "", ' loading="lazy"')}</div>`).join("\n")}
     </div>
   </section>
-${sovellukset.map((s) => `  <section class="osa osa-sovellus" id="sovellukset" aria-labelledby="sov-otsikko">
+  <section class="osa osa-sovellus" id="sovellukset" aria-labelledby="sov-otsikko">
     <div>
       <h2 id="sov-otsikko">Puhelinsovellukset</h2>
-      <p>${esc(s.nimi)}: hissit, sää ja bussit ilman sovelluskauppaa.</p>
-      <a class="koko-osa" href="${esc(s.linkki)}">Avaa ${esc(s.nimi)}</a>
+      <p>Suoraan puhelimen aloitusnäytölle, ilman sovelluskauppaa.</p>
+      <ul class="sovellukset">
+${sovellukset.map((s) => `        <li><a href="${esc(s.linkki)}">Avaa ${esc(s.nimi)}</a><span>${esc(s.lyhyesti)}</span></li>`).join("\n")}
+      </ul>
     </div>
-    <div class="puhelin" aria-hidden="true">${kuva(s.kuva, "./", "", ' loading="lazy"')}</div>
-  </section>`).slice(0, 1).join("\n")}
+    <div class="puhelimet" aria-hidden="true">
+${sovellukset.map((s) => `      <div class="puhelin">${kuva(s.kuva, "./", "", ' loading="lazy"')}</div>`).join("\n")}
+    </div>
+  </section>
   <section class="osa osa-projektit" id="projektit" aria-labelledby="pro-otsikko">
     <div>
       <h2 id="pro-otsikko">Onko sinulla kysymys, johon kukaan ei vastaa?</h2>
