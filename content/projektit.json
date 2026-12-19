@@ -31,6 +31,22 @@
         "kerros": 1,
         "kulma": 200
       }
+    },
+    {
+      "id": "mroom-jono-nyt",
+      "nimi": "M Room -jono nyt",
+      "teksti": "Oman M Room -liikkeen jono, parturit ja aukioloajat puhelimen aloitusnäytöltä, ilman sovelluskauppaa.",
+      "lyhyesti": "jono, parturit ja aukioloajat",
+      "linkki": "https://www.kulppalabs.fi/mroom/",
+      "kuva": {
+        "tiedosto": "mroom-sovellus.webp",
+        "leveys": 780,
+        "korkeus": 1560
+      },
+      "rengas": {
+        "kerros": 1,
+        "kulma": 140
+      }
     }
   ],
   "integraatiot": [
