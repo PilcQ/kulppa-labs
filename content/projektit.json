@@ -209,6 +209,22 @@
         "kerros": 1,
         "kulma": -90
       }
+    },
+    {
+      "id": "mroom",
+      "nimi": "M Room",
+      "kysymys": "Onko parturissa jonoa?",
+      "teksti": "Odotusaika, jono ja lyhin jono valitsemistasi M Room -parturiliikkeistä.",
+      "linkki": "https://github.com/PilcQ/ha-mroom",
+      "kuva": {
+        "tiedosto": "mroom.webp",
+        "leveys": 600,
+        "korkeus": 663
+      },
+      "rengas": {
+        "kerros": 1,
+        "kulma": 10
+      }
     }
   ],
   "etusivunKortit": [
