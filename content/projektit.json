@@ -241,6 +241,22 @@
         "kerros": 1,
         "kulma": 10
       }
+    },
+    {
+      "id": "suomen-ilmatila",
+      "nimi": "Suomen ilmatila",
+      "kysymys": "Voiko tänään lennättää?",
+      "teksti": "Drone-vyöhykkeet, rajoitusalueet ja NOTAMit kodin ja mökin ympärillä, kartalla ja ilmoituksina.",
+      "linkki": "https://github.com/PilcQ/ha-fi-airspace",
+      "kuva": {
+        "tiedosto": "ilmatila.webp",
+        "leveys": 600,
+        "korkeus": 707
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": -142
+      }
     }
   ],
   "etusivunKortit": [
