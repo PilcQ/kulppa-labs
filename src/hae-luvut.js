@@ -1,0 +1,46 @@
+// Hakee integraatioiden tähdet, lataukset ja versiot GitHubista tiedostoon content/luvut.json.
+// Ajetaan julkaisussa ennen kokoamista, joten kävijän selain ei ota yhteyttä GitHubiin.
+import { readFileSync, writeFileSync } from "node:fs";
+import { setTimeout as odota } from "node:timers/promises";
+import { repo, tiivista } from "./luvut.js";
+
+const avain = process.env.GITHUB_TOKEN;
+
+async function hae(polku) {
+  for (let yritys = 1; ; yritys++) {
+    try {
+      const v = await fetch(`https://api.github.com/repos/${polku}`, {
+        headers: { accept: "application/vnd.github+json", "user-agent": "kulppa-labs", ...(avain && { authorization: `Bearer ${avain}` }) },
+        signal: AbortSignal.timeout(20_000),
+      });
+      if (v.status === 404) return null;
+      if (!v.ok) throw new Error(`${polku}: HTTP ${v.status}`);
+      return await v.json();
+    } catch (virhe) {
+      // Jos GitHub ei vastaa, julkaisu keskeytyy ja edellinen sivu jää voimaan.
+      if (yritys === 3) throw virhe;
+      await odota(yritys * 3000);
+    }
+  }
+}
+
+async function julkaisut(nimi) {
+  const kaikki = [];
+  for (let s = 1; ; s++) {
+    const osa = (await hae(`${nimi}/releases?per_page=100&page=${s}`)) ?? [];
+    kaikki.push(...osa);
+    if (osa.length < 100) return kaikki;
+  }
+}
+
+const { integraatiot } = JSON.parse(readFileSync("content/projektit.json", "utf8"));
+const luvut = {};
+for (const p of integraatiot) {
+  const nimi = repo(p.linkki);
+  const tiedot = nimi && (await hae(nimi));
+  if (!tiedot) { console.warn(`::warning::${p.nimi}: repoa ei löydy, kortti jää ilman lukuja`); continue; }
+  luvut[p.id] = tiivista(tiedot, await julkaisut(nimi));
+  const { tahdet, lataukset, versio } = luvut[p.id];
+  console.log(`${p.nimi}: ${versio ?? "ei julkaisua"}, tähtiä ${tahdet}, latauksia ${lataukset}`);
+}
+writeFileSync("content/luvut.json", `${JSON.stringify(luvut, null, 2)}\n`);
