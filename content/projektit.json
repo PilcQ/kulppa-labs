@@ -246,7 +246,7 @@
       "id": "suomen-ilmatila",
       "nimi": "Suomen ilmatila",
       "kysymys": "Voiko tänään lennättää?",
-      "teksti": "Drone-vyöhykkeet, rajoitusalueet ja NOTAMit kodin ja mökin ympärillä, kartalla ja ilmoituksina.",
+      "teksti": "Drone-vyöhykkeet, rajoitusalueet, NOTAMit ja lähellä lentävät koneet kodin ja mökin ympärillä, kartalla ja ilmoituksina.",
       "linkki": "https://github.com/PilcQ/ha-fi-airspace",
       "kuva": {
         "tiedosto": "ilmatila.webp",
