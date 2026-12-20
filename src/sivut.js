@@ -1,4 +1,6 @@
 // Sivujen HTML. Sisältö tulee kansiosta content/.
+import { RAJAT, numero, paiva } from "./luvut.js";
+
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const luku = (n) => ["nolla", "yksi", "kaksi", "kolme", "neljä", "viisi", "kuusi", "seitsemän", "kahdeksan", "yhdeksän", "kymmenen", "yksitoista", "kaksitoista", "kolmetoista"][n] ?? String(n);
 const iso = (s) => s[0].toUpperCase() + s.slice(1);
@@ -139,20 +141,38 @@ ${sovellukset.map((s) => `      <div class="puhelin">${kuva(s.kuva, "./", "", ' 
   });
 }
 
-export function integraatiosivu({ integraatiot }, yritys) {
+/** Version, päivän ja latausten rivi. Pienet latausmäärät jäävät pois. */
+function tiedot(l) {
+  const osat = [
+    l?.versio && `Versio ${esc(l.versio)}`,
+    l?.julkaistu && `<time datetime="${esc(l.julkaistu)}">${paiva(l.julkaistu)}</time>`,
+    l?.lataukset >= RAJAT.lataukset && `${numero(l.lataukset)} latausta`,
+  ].filter(Boolean);
+  return osat.length ? `
+      <p class="tiedot">${osat.map((o) => `<span>${o}</span>`).join(" ")}</p>` : "";
+}
+
+function tahtilinkki(p, l) {
+  const nakyy = l?.tahdet >= RAJAT.tahdet;
+  return `<a class="tahti" href="${esc(p.linkki)}" aria-label="Anna tähti: ${esc(p.nimi)} GitHubissa${nakyy ? `, tähtiä nyt ${numero(l.tahdet)}` : ""}"><span aria-hidden="true">${nakyy ? "★" : "☆"}</span> ${nakyy ? `${numero(l.tahdet)} · ` : ""}Anna tähti</a>`;
+}
+
+export function integraatiosivu({ integraatiot }, yritys, luvut = {}) {
+  const yhteensa = Object.values(luvut).reduce((n, l) => n + l.lataukset, 0);
   return sivu({
     otsikko: "Home Assistant -integraatiot – Kulppa Labs",
     kuvaus: `${iso(luku(integraatiot.length))} avointa ja maksutonta Home Assistant -integraatiota: rinteet, ladut, lounas, kalastus, liikenne, meri, eduskunta ja muuta.`,
     polku: "home-assistant/", juuri: "../", yritys,
     sisalto: `<div class="leveys integraatiot">
   <h1>Home Assistant <span class="yhdessa">-integraatiot</span></h1>
-  <p class="johdanto">Kaikki ovat avointa lähdekoodia ja maksuttomia. Asennusohje on kunkin integraation GitHub-sivulla.</p>
+  <p class="johdanto">Kaikki ovat avointa lähdekoodia ja maksuttomia. Asennusohje on kunkin integraation GitHub-sivulla.</p>${yhteensa >= RAJAT.lataukset ? `
+  <p class="summa"><strong>${integraatiot.length} integraatiota · yhteensä ${numero(yhteensa)} latausta</strong> Luvut ovat asennuspakettien latauskertoja, eivät käyttäjämääriä.</p>` : ""}
   <div class="ruudukko">
 ${integraatiot.map((p, i) => `    <article id="${p.id}">
       <div class="tausta${p.kuva.kuvake ? " kuvake" : ""}">${kuva(p.kuva, "../", p.kuva.kuvake ? "" : `${p.nimi}: kortti Home Assistantissa`, i > 2 ? ' loading="lazy"' : "")}</div>
       <h2><img src="../kuvat/ikoni-${p.id}.webp" alt="" width="36" height="36"${i > 2 ? ' loading="lazy"' : ""}>${esc(p.nimi)}</h2>
-      <p><strong>${esc(p.kysymys)}</strong> ${esc(p.teksti)}</p>
-      <a href="${esc(p.linkki)}">${esc(p.nimi)} GitHubissa</a>
+      <p><strong>${esc(p.kysymys)}</strong> ${esc(p.teksti)}</p>${tiedot(luvut[p.id])}
+      <div class="linkit"><a href="${esc(p.linkki)}">${esc(p.nimi)} GitHubissa</a>${tahtilinkki(p, luvut[p.id])}</div>
     </article>`).join("\n")}
   </div>
 </div>`,

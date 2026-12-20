@@ -1,6 +1,6 @@
 // Kokoaa sivuston kansioon dist/.
 import { createHash } from "node:crypto";
-import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { eiLoydy, etusivu, infosivu, integraatiosivu, ohjaus, paikka } from "./sivut.js";
 
 const ULOS = "dist";
@@ -11,6 +11,8 @@ const ikonit = json("content/ikonit.json");
 yritys.some = yritys.some.map((s) => ({ ...s, polku: ikonit[s.ikoni] }));
 const info = json("content/info.json");
 const oikopolut = json("content/oikopolut.json");
+// GitHub-luvut haetaan julkaisussa (src/hae-luvut.js). Ilman niitä sivu kootaan ilman lukuja.
+const luvut = existsSync("content/luvut.json") ? json("content/luvut.json") : {};
 
 const paikat = [...projektit.sovellukset, ...projektit.integraatiot]
   .map((p) => { const [x, y] = paikka(p.rengas); return `.p-${p.id} { left: ${x}%; top: ${y}%; }`; });
@@ -39,7 +41,7 @@ mkdirSync(`${ULOS}/info`);
 writeFileSync(`${ULOS}/tyyli.css`, tyyliV);
 writeFileSync(`${ULOS}/renkaat.js`, koodi);
 writeFileSync(`${ULOS}/index.html`, versioi(etusivu(projektit, yritys)));
-writeFileSync(`${ULOS}/home-assistant/index.html`, versioi(integraatiosivu(projektit, yritys)));
+writeFileSync(`${ULOS}/home-assistant/index.html`, versioi(integraatiosivu(projektit, yritys, luvut)));
 writeFileSync(`${ULOS}/info/index.html`, versioi(infosivu(info, yritys)));
 writeFileSync(`${ULOS}/404.html`, versioi(eiLoydy(yritys)));
 // Lyhyet osoitteet sovelluksiin, esim. www.kulppalabs.fi/antell/ → sovelluksen oma osoite.

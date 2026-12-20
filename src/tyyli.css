@@ -94,6 +94,11 @@ html:not(.js) .piste { pointer-events: none; }
 .ruudukko h2 { display: flex; align-items: center; gap: 12px; margin-top: 20px; font-size: 23px; font-weight: 700; letter-spacing: 0; }
 .ruudukko p { margin-top: 6px; }
 .ruudukko a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.ruudukko .tiedot { display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 16px; }
+.linkit { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.ruudukko .tahti { gap: 7px; font-weight: 500; }
+.integraatiot .summa { margin: -24px 0 44px; }
+.summa strong { display: block; }
 
 .info { padding-block: 56px 88px; }
 .tekija { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 72px; align-items: center; }
