@@ -257,6 +257,22 @@
         "kerros": 3,
         "kulma": -142
       }
+    },
+    {
+      "id": "riihimaki",
+      "nimi": "Riihimäki",
+      "kysymys": "Mitä valtuustossa päätetään?",
+      "teksti": "Riihimäen kaupunginvaltuuston kokoukset, esityslistat, päätökset, valtuutetut ja suorat lähetykset sekä ilmoitus, kun oma avainsana on esityslistalla.",
+      "linkki": "https://github.com/PilcQ/ha-riihimaki",
+      "kuva": {
+        "tiedosto": "riihimaki.webp",
+        "leveys": 720,
+        "korkeus": 1178
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": 30
+      }
     }
   ],
   "etusivunKortit": [
