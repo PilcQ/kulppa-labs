@@ -2,7 +2,7 @@
 import { RAJAT, numero, paiva } from "./luvut.js";
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-const luku = (n) => ["nolla", "yksi", "kaksi", "kolme", "neljä", "viisi", "kuusi", "seitsemän", "kahdeksan", "yhdeksän", "kymmenen", "yksitoista", "kaksitoista", "kolmetoista"][n] ?? String(n);
+const luku = (n) => ["nolla", "yksi", "kaksi", "kolme", "neljä", "viisi", "kuusi", "seitsemän", "kahdeksan", "yhdeksän", "kymmenen", "yksitoista", "kaksitoista", "kolmetoista", "neljätoista"][n] ?? String(n);
 const iso = (s) => s[0].toUpperCase() + s.slice(1);
 
 const SATEET = { 1: 104, 2: 190, 3: 272 };
