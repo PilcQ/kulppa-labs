@@ -201,9 +201,9 @@
       "teksti": "Äänestykset, läsnäolo ja täysistunnot eduskunnan avoimesta datasta.",
       "linkki": "https://github.com/PilcQ/ha-eduskunta",
       "kuva": {
-        "tiedosto": "edustaja.webp",
+        "tiedosto": "eduskunta.webp",
         "leveys": 720,
-        "korkeus": 1000
+        "korkeus": 856
       },
       "rengas": {
         "kerros": 3,
