@@ -144,12 +144,20 @@
         "teksti": "Laskee yhden toiston maksimin (1RM) mistä tahansa sarjasta."
       },
       {
+        "otsikko": "Ennätykset 🏆",
+        "teksti": "Laskettu maksimi ja raskain nosto erikseen. Uudesta ennätyksestä saat heti ilmoituksen ja jaettavan kuvan."
+      },
+      {
         "otsikko": "Kehityskäyrä",
-        "teksti": "Näet kehityksen, oman ennätyksen ja arvion siitä, milloin tavoite täyttyy."
+        "teksti": "Näet kehityksen ja arvion siitä, milloin tavoite täyttyy."
       },
       {
         "otsikko": "Treenipäiväkirja",
         "teksti": "Sarjat, treenifiilis ja muistiinpanot. Treeniä voi muokata jälkikäteen."
+      },
+      {
+        "otsikko": "Lepoajastin",
+        "teksti": "Halutessasi 2 minuutin ajastin käynnistyy, kun lisäät treeniin sarjan."
       },
       {
         "otsikko": "Kaverit",
@@ -174,6 +182,16 @@
     ],
     "kuvanostot": [
       {
+        "otsikko": "Päivän treeni valmiina",
+        "teksti": "Sovellus ehdottaa sarjat ja painon viime viikkojen tulostesi mukaan. Näet myös lämmittelyn ja sen, mitkä levyt tankoon tulevat.",
+        "kuva": {
+          "tiedosto": "penkista-treeniehdotus.webp",
+          "leveys": 704,
+          "korkeus": 1332,
+          "alt": "Treeniehdotus: kolme lämmittelysarjaa, 3 × 8 toistoa 75 kilolla ja tangon levyt"
+        }
+      },
+      {
         "otsikko": "Näe, miten voima kasvaa",
         "teksti": "Kehityskäyrä näyttää lasketun maksimin ja raskaimman noston. Katkoviiva arvioi, milloin saavutat tavoitteesi.",
         "kuva": {
@@ -182,6 +200,17 @@
           "korkeus": 1048,
           "alt": "Kehityskäyrä, jossa laskettu maksimi ja raskain nosto nousevat viikosta toiseen"
         }
+      },
+      {
+        "otsikko": "Jaa ennätyksesi",
+        "teksti": "Uudesta ennätyksestä saa kuvan esimerkiksi Instagramiin, Snapchatiin tai WhatsAppiin. Nimesi näkyy siinä vain, jos valitset niin.",
+        "kuva": {
+          "tiedosto": "penkista-ennatyskortti.webp",
+          "leveys": 540,
+          "korkeus": 960,
+          "alt": "Ennätyskortti: uusi ennätys, 95 kg, raskain nosto penkissä"
+        },
+        "kapea": true
       },
       {
         "otsikko": "Viikkoputki ja 13 merkkiä",
@@ -204,13 +233,13 @@
         }
       },
       {
-        "otsikko": "Jaa ennätyksesi",
-        "teksti": "Uudesta ennätyksestä saa kuvan esimerkiksi Instagramiin, Snapchatiin tai WhatsAppiin. Nimesi näkyy siinä vain, jos valitset niin.",
+        "otsikko": "Penkkivuosi",
+        "teksti": "Vuodenvaihteessa saat vuotesi yhtenä jaettavana kuvana: kilot, treenit, viikkoputki ja kehitys. Kortti näkyy sovelluksessa 27.12.–15.1.",
         "kuva": {
-          "tiedosto": "penkista-ennatyskortti.webp",
+          "tiedosto": "penkista-penkkivuosi.webp",
           "leveys": 540,
           "korkeus": 960,
-          "alt": "Ennätyskortti: uusi ennätys, 95 kg, raskain nosto penkissä"
+          "alt": "Penkkivuosi 2026: nostetut kilot, treenit kuukausittain, viikkoputki, raskain nosto ja kehitys"
         },
         "kapea": true
       }
