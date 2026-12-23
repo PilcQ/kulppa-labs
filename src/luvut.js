@@ -5,13 +5,18 @@ export const RAJAT = { tahdet: 10, lataukset: 100 };
 
 export const repo = (linkki) => linkki.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+?)\/?$/)?.[1];
 
-/** Repon tiedoista ja julkaisuista vain se, mitä sivu tarvitsee. Lataukset ovat zip-pakettien latauskertoja kaikista versioista. */
+const zipLataukset = (julkaisut) =>
+  julkaisut.flatMap((j) => j.assets).filter((t) => t.name.endsWith(".zip")).reduce((n, t) => n + t.download_count, 0);
+
+/** Repon tiedoista ja julkaisuista vain se, mitä sivu tarvitsee. Lataukset ovat zip-pakettien latauskertoja kaikista versioista,
+    uusimmanLataukset vain uusimmasta valmiista julkaisusta. */
 export function tiivista(tiedot, julkaisut) {
   const julkiset = julkaisut.filter((j) => !j.draft);
   const uusin = julkiset.filter((j) => !j.prerelease).sort((a, b) => b.published_at.localeCompare(a.published_at))[0];
   return {
     tahdet: tiedot.stargazers_count,
-    lataukset: julkiset.flatMap((j) => j.assets).filter((t) => t.name.endsWith(".zip")).reduce((n, t) => n + t.download_count, 0),
+    lataukset: zipLataukset(julkiset),
+    uusimmanLataukset: uusin ? zipLataukset([uusin]) : 0,
     ...(uusin && { versio: uusin.tag_name.replace(/^v/, ""), julkaistu: uusin.published_at }),
   };
 }
