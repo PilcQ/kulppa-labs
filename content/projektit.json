@@ -289,6 +289,22 @@
         "kerros": 3,
         "kulma": -42
       }
+    },
+    {
+      "id": "reittitankkaus",
+      "nimi": "Reittitankkaus",
+      "kysymys": "Mistä tankkaan tänään?",
+      "teksti": "Halvin polttoaine vakioreitin tai uuden matkan varrelta, kartalla ja ilmoituksina.",
+      "linkki": "https://github.com/PilcQ/Reittitankkaus",
+      "kuva": {
+        "tiedosto": "reittitankkaus.webp",
+        "leveys": 720,
+        "korkeus": 1354
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": 102
+      }
     }
   ],
   "etusivunKortit": [

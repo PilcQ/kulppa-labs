@@ -12,7 +12,7 @@ const kortti = (html, id) => html.split(`<article id="${id}">`)[1].split("</arti
 const luku = (tahdet, lataukset, uusimmanLataukset = 0) => ({ tahdet, lataukset, uusimmanLataukset, versio: "1.2.3", julkaistu: "2026-12-19T22:30:00Z" });
 
 test("jokaisen integraation linkistä löytyy repo", () => {
-  for (const p of projektit.integraatiot) assert.match(repo(p.linkki) ?? "", /^PilcQ\/ha-/, p.nimi);
+  for (const p of projektit.integraatiot) assert.match(repo(p.linkki) ?? "", /^PilcQ\/[\w-]+$/, p.nimi);
 });
 
 test("lataukset ovat zip-paketeista, ja versio on uusin valmis julkaisu", () => {
