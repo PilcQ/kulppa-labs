@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join, normalize } from "node:path";
 import { test } from "node:test";
 
-const sivut = ["index.html", "home-assistant/index.html", "info/index.html", "404.html"];
+const sivut = ["index.html", "home-assistant/index.html", ...Object.keys(JSON.parse(readFileSync("content/esittelyt.json", "utf8"))).map((id) => `home-assistant/${id}/index.html`), "info/index.html", "404.html"];
 const lue = (f) => readFileSync(`dist/${f}`, "utf8");
 const projektit = JSON.parse(readFileSync("content/projektit.json", "utf8"));
 const yritys = JSON.parse(readFileSync("content/yritys.json", "utf8"));
@@ -77,6 +77,18 @@ test("jokaisella integraatiolla on kuvake nimen edessä", () => {
     assert.ok(readFileSync(`dist/kuvat/ikoni-${p.id}.webp`).length > 0, p.nimi);
     assert.ok(lue("home-assistant/index.html").includes(`kuvat/ikoni-${p.id}.webp?v=`), p.nimi);
   }
+});
+
+test("jokaisella integraatiolla on esittelysivu, joka mainitsee myös puhelinsovelluksen", () => {
+  const lista = lue("home-assistant/index.html");
+  for (const p of projektit.integraatiot) {
+    const sivu = lue(`home-assistant/${p.id}/index.html`);
+    assert.ok(sivu.includes(p.kysymys) && sivu.includes(`${p.linkki}#`), p.nimi);
+    assert.ok(lista.includes(`href="./${p.id}/"`), p.nimi);
+    const s = projektit.sovellukset.find((x) => x.integraatio === p.id);
+    if (s) assert.ok(sivu.includes(`href="${s.linkki}"`), `${p.nimi}: ${s.nimi}`);
+  }
+  for (const s of projektit.sovellukset) if (s.integraatio) assert.ok(projektit.integraatiot.some((p) => p.id === s.integraatio), s.nimi);
 });
 
 test("lyhyet osoitteet ohjaavat sovelluksiin", () => {

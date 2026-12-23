@@ -1,7 +1,7 @@
 // Kokoaa sivuston kansioon dist/.
 import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { eiLoydy, etusivu, infosivu, integraatiosivu, ohjaus, paikka } from "./sivut.js";
+import { eiLoydy, esittelysivu, etusivu, infosivu, integraatiosivu, ohjaus, paikka } from "./sivut.js";
 
 const ULOS = "dist";
 const json = (f) => JSON.parse(readFileSync(f, "utf8"));
@@ -9,6 +9,7 @@ const projektit = json("content/projektit.json");
 const yritys = json("content/yritys.json");
 const ikonit = json("content/ikonit.json");
 yritys.some = yritys.some.map((s) => ({ ...s, polku: ikonit[s.ikoni] }));
+const esittelyt = json("content/esittelyt.json");
 const info = json("content/info.json");
 const oikopolut = json("content/oikopolut.json");
 // GitHub-luvut haetaan julkaisussa (src/hae-luvut.js). Ilman niitä sivu kootaan ilman lukuja.
@@ -25,7 +26,7 @@ const koodi = readFileSync("src/renkaat.js", "utf8");
 const versio = (sisalto) => createHash("sha256").update(sisalto).digest("hex").slice(0, 8);
 const versiot = new Map();
 function versioi(html) {
-  return html.replace(/(["'](?:\.{1,2}\/|\/(?:[\w-]+\/)??))((?:kuvat\/|fontit\/)?[\w.-]+\.(?:css|js|svg|webp|png|woff2))(?=["'])/g, (_, alku, tiedosto) => {
+  return html.replace(/(["'](?:(?:\.{1,2}\/)+|\/(?:[\w-]+\/)??))((?:kuvat\/|fontit\/)?[\w.-]+\.(?:css|js|svg|webp|png|woff2))(?=["'])/g, (_, alku, tiedosto) => {
     if (!versiot.has(tiedosto)) {
       versiot.set(tiedosto, versio(tiedosto === "tyyli.css" ? tyyliV : tiedosto === "renkaat.js" ? koodi : readFileSync(`public/${tiedosto}`)));
     }
@@ -42,6 +43,10 @@ writeFileSync(`${ULOS}/tyyli.css`, tyyliV);
 writeFileSync(`${ULOS}/renkaat.js`, koodi);
 writeFileSync(`${ULOS}/index.html`, versioi(etusivu(projektit, yritys)));
 writeFileSync(`${ULOS}/home-assistant/index.html`, versioi(integraatiosivu(projektit, yritys, luvut)));
+for (const [id, e] of Object.entries(esittelyt)) {
+  mkdirSync(`${ULOS}/home-assistant/${id}`);
+  writeFileSync(`${ULOS}/home-assistant/${id}/index.html`, versioi(esittelysivu(projektit.integraatiot.find((p) => p.id === id), e, yritys, projektit.sovellukset.find((s) => s.integraatio === id))));
+}
 writeFileSync(`${ULOS}/info/index.html`, versioi(infosivu(info, yritys)));
 writeFileSync(`${ULOS}/404.html`, versioi(eiLoydy(yritys)));
 // Lyhyet osoitteet sovelluksiin, esim. www.kulppalabs.fi/antell/ → sovelluksen oma osoite.
@@ -49,5 +54,5 @@ for (const [polku, kohde] of Object.entries(oikopolut)) {
   mkdirSync(`${ULOS}/${polku}`);
   writeFileSync(`${ULOS}/${polku}/index.html`, ohjaus(kohde));
 }
-writeFileSync(`${ULOS}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["", "home-assistant/", "info/"].map((p) => `  <url><loc>${new URL(p, yritys.osoite).href}</loc></url>`).join("\n")}\n</urlset>\n`);
+writeFileSync(`${ULOS}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["", "home-assistant/", ...Object.keys(esittelyt).map((id) => `home-assistant/${id}/`), "info/"].map((p) => `  <url><loc>${new URL(p, yritys.osoite).href}</loc></url>`).join("\n")}\n</urlset>\n`);
 console.log(`Valmis: ${projektit.sovellukset.length} sovellus, ${projektit.integraatiot.length} integraatiota`);

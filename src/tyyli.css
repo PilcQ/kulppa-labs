@@ -87,9 +87,9 @@ html:not(.js) .piste { pointer-events: none; }
 .integraatiot .johdanto { max-width: 58ch; margin: 16px 0 44px; }
 .ruudukko { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 48px 32px; }
 .ruudukko article { scroll-margin-top: 24px; }
-.tausta { display: flex; align-items: flex-start; justify-content: center; height: 300px; overflow: hidden; padding: 28px 28px 0; border-radius: 20px; background: var(--vesi); }
+.ruudukko .tausta { display: flex; align-items: flex-start; justify-content: center; height: 300px; overflow: hidden; padding: 28px 28px 0; border-radius: 20px; background: var(--vesi); }
 .tausta img { width: min(100%, 290px); height: auto; border-radius: 14px; box-shadow: 0 8px 28px rgb(0 0 0 / 0.45); }
-.tausta.kuvake { align-items: center; padding: 0; }
+.ruudukko .tausta.kuvake { align-items: center; padding: 0; }
 .tausta.kuvake img { width: 150px; border-radius: 0; box-shadow: none; }
 .ruudukko h2 img { flex: none; }
 .ruudukko h2 { display: flex; align-items: center; gap: 12px; margin-top: 20px; font-size: 23px; font-weight: 700; letter-spacing: 0; }
@@ -97,6 +97,9 @@ html:not(.js) .piste { pointer-events: none; }
 .ruudukko a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 .ruudukko .tiedot { display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 16px; }
 .linkit { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.ruudukko h2 a { min-height: 0; color: inherit; font-weight: inherit; text-decoration: none; }
+.ruudukko h2 a:hover { color: var(--linkki); }
+.ruudukko .kevyt { font-weight: 500; }
 .ruudukko .tahti { gap: 7px; font-weight: 500; }
 .integraatiot .summa { margin: -24px 0 44px; }
 .summa strong { display: block; }
@@ -109,6 +112,65 @@ html:not(.js) .piste { pointer-events: none; }
 .tietoa { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 36px 56px; margin-top: 72px; padding-top: 44px; border-top: 1px solid var(--viiva); }
 .tietoa h2 { font-size: 23px; font-weight: 700; letter-spacing: 0; }
 .tietoa p { max-width: 46ch; margin-top: 8px; }
+.esittelysivu .tietoa h2 { font-size: 23px; line-height: 1.25; }
+
+/* Integraation esittelysivu */
+.esittelysivu h2 { font-size: clamp(27px, 3vw, 40px); line-height: 1.12; }
+.esittelysivu h3 { margin: 0; font: 700 23px/1.25 Montserrat, system-ui, sans-serif; color: var(--jaa); }
+.e-avaus { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; padding-block: 36px 88px; }
+.takaisin { display: inline-flex; align-items: center; min-height: 44px; }
+.takaisin::before { content: "←"; margin-right: 8px; }
+.e-nimi { display: flex; align-items: center; gap: 14px; margin: 28px 0 14px; color: var(--teksti); font-size: 20px; font-weight: 500; }
+.e-napit { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 32px; color: var(--himmea); }
+.e-kortti { position: relative; display: grid; place-items: center; overflow: hidden; padding: clamp(24px, 4vw, 48px); border-radius: 28px; background: var(--vesi); }
+.rengastausta { position: absolute; width: 128%; left: -14%; top: 50%; transform: translateY(-50%); opacity: 0.55; }
+.e-kortti > img { position: relative; width: 100%; max-width: 440px; height: auto; border-radius: 17px; box-shadow: 0 14px 44px rgb(0 0 0 / 0.5); }
+.e-kuvat { padding-bottom: 88px; }
+.e-kuvat h2 { max-width: 20ch; margin-bottom: 20px; }
+.e-rivi { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 20px 64px; align-items: center; padding-block: 32px; border-bottom: 1px solid var(--viiva); }
+.e-rivi p { max-width: 42ch; margin-top: 8px; }
+.e-rivi img { justify-self: end; width: 100%; max-width: 500px; height: auto; border-radius: 16px; }
+.e-huom { margin-top: 16px; font-size: 16px; }
+.e-ilmoitus { overflow: hidden; background: var(--teal); }
+.e-ilmoitus .leveys { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 64px; align-items: center; }
+.e-ilmoitus h2 { max-width: 18ch; color: var(--syvyys); }
+.e-ilmoitus h2 + p { max-width: 46ch; margin-top: 16px; color: var(--syvyys); font-size: 20px; }
+.e-puhelin { justify-self: center; align-self: end; width: 100%; max-width: 370px; min-height: 350px; margin-top: 56px; padding: 32px 14px 28px; border: 9px solid #050a12; border-bottom: 0; border-radius: 46px 46px 0 0; background: var(--vesi); }
+.e-kello { margin-bottom: 26px; color: var(--jaa); font: 700 60px/1 Montserrat, system-ui, sans-serif; text-align: center; }
+.e-viesti { display: flex; gap: 12px; align-items: flex-start; margin-top: 10px; padding: 14px; border-radius: 18px; background: var(--teksti); }
+.e-viesti img { flex: none; }
+.e-viesti p { color: #1b2a3d; font-size: 17px; line-height: 1.35; }
+.e-viesti strong { display: block; color: var(--syvyys); }
+.e-kenelle { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 20px 64px; padding-block: 88px; }
+.e-kenelle ul { display: flex; flex-wrap: wrap; gap: 4px 26px; margin: 16px 0 20px; padding: 0; list-style: none; color: var(--jaa); font: 700 clamp(20px, 2.1vw, 26px)/1.5 Montserrat, system-ui, sans-serif; }
+#kayttoon { scroll-margin-top: 24px; }
+.e-sovellus { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 270px); gap: 24px 72px; overflow: hidden; margin-bottom: 24px; padding: clamp(28px, 4vw, 52px) clamp(28px, 6vw, 96px) 0 clamp(28px, 4vw, 52px); border-radius: 28px; background: var(--varjo); }
+.e-sovellus > div:first-child { padding-bottom: clamp(28px, 4vw, 52px); }
+.e-sovellus p { max-width: 50ch; margin-top: 8px; }
+.e-sovellus h2 + p { margin-top: 16px; font-size: 20px; }
+.e-sovellus h3 { margin-top: 36px; }
+.e-sovellus .nappi { margin-top: 26px; }
+.e-sovellus .puhelin { width: 100%; height: 470px; max-height: none; aspect-ratio: auto; align-self: end; }
+.e-kayttoon { padding: clamp(28px, 4vw, 52px); border-radius: 28px; background: var(--vesi); }
+.e-kayttoon ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 28px 48px; margin: 32px 0 36px; padding: 0; list-style: none; counter-reset: vaihe; }
+.e-kayttoon li { counter-increment: vaihe; }
+.e-kayttoon li::before { content: counter(vaihe); display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 16px; border: 3px solid var(--teal); border-radius: 50%; color: var(--jaa); font: 700 20px/1 Montserrat, system-ui, sans-serif; }
+.e-kayttoon li p { margin-top: 8px; }
+.e-mika { max-width: 72ch; margin-top: 36px; }
+.e-tuki { margin: 56px 0 72px; font-size: 20px; }
+@media (max-width: 860px) {
+  .e-avaus, .e-rivi, .e-ilmoitus .leveys, .e-kenelle { grid-template-columns: minmax(0, 1fr); }
+  .e-avaus { gap: 40px; padding-block: 20px 64px; }
+  .e-rivi img { justify-self: start; }
+  .e-ilmoitus .leveys { gap: 0; }
+  .e-ilmoitus .leveys > div:last-child { order: -1; padding-top: 52px; }
+  .e-puhelin { margin-top: 36px; min-height: 0; }
+  .e-sovellus { grid-template-columns: minmax(0, 1fr); }
+  .e-sovellus > div:first-child { padding-bottom: 0; }
+  .e-sovellus .puhelin { justify-self: center; width: 100%; max-width: 270px; height: 300px; }
+  .e-kuvat, .e-kenelle { padding-bottom: 64px; }
+  .e-kenelle { padding-top: 64px; }
+}
 
 footer { border-top: 1px solid var(--viiva); color: #b9c7d8; font-size: 16px; }
 .alapalkki { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding-block: 24px 32px; }
