@@ -156,10 +156,48 @@
         "teksti": "Hall of Fame näyttää kavereiden tulokset ja sen, onko nosto vahvistettu."
       },
       {
+        "otsikko": "Noston vahvistus",
+        "teksti": "Valitset itse, ketkä kaverit vahvistavat nostosi. Punainen numero kertoo odottavat pyynnöt. Kaveri voi myös vastata ”En vahvista”."
+      },
+      {
+        "otsikko": "Kova väite 🤔",
+        "teksti": "Jos maksimi menee reilusti yli maailmanennätyksen, tulos näkyy vain nostajalle itselleen."
+      },
+      {
         "otsikko": "Vertailu",
         "teksti": "Halutessasi vertaat tulostasi muihin iän, sukupuolen ja painon mukaan."
       }
     ],
+    "ulkoasut": {
+      "otsikko": "Kolme ulkoasua",
+      "teksti": "Valitse Profiilissa se, joka näyttää omalta. Valinta koskee vain sitä laitetta, jolla teet sen.",
+      "kuvat": [
+        {
+          "nimi": "Kirkas",
+          "kuva": {
+            "tiedosto": "penkista-nousee.webp",
+            "leveys": 780,
+            "korkeus": 1690
+          }
+        },
+        {
+          "nimi": "Neonyö",
+          "kuva": {
+            "tiedosto": "penkista-neonyo.webp",
+            "leveys": 780,
+            "korkeus": 1690
+          }
+        },
+        {
+          "nimi": "Raakarauta",
+          "kuva": {
+            "tiedosto": "penkista-raakarauta.webp",
+            "leveys": 780,
+            "korkeus": 1690
+          }
+        }
+      ]
+    },
     "tietoa": [
       {
         "otsikko": "Tarvitseeko kirjautua?",

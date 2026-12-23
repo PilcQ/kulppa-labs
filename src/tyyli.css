@@ -178,6 +178,11 @@ html:not(.js) .piste { pointer-events: none; }
 .s-sisalto dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 32px 56px; margin: 32px 0 0; }
 .s-sisalto dt { color: var(--jaa); font: 700 23px/1.25 Montserrat, system-ui, sans-serif; }
 .s-sisalto dd { max-width: 42ch; margin: 8px 0 0; color: var(--himmea); }
+.s-ulkoasut { padding-bottom: 88px; }
+.s-ulkoasut > p { max-width: 54ch; margin-top: 12px; }
+.s-ulkoasut ul { display: grid; grid-template-columns: repeat(3, minmax(0, 270px)); gap: clamp(10px, 4vw, 56px); margin: 32px 0 0; padding: 0; list-style: none; text-align: center; }
+.s-ulkoasut .puhelin { max-height: none; aspect-ratio: 9 / 16; border: clamp(3px, 0.8vw, 9px) solid var(--vesi); border-radius: clamp(14px, 3.4vw, 42px); }
+.s-ulkoasut strong { display: block; margin-top: 12px; color: var(--jaa); font-size: clamp(16px, 2vw, 20px); font-weight: 600; }
 .s-asennus p { max-width: 62ch; margin-top: 10px; }
 .s-asennus h3 { margin-top: 28px; }
 .s-asennus .nappi { margin-top: 28px; }
