@@ -55,7 +55,7 @@
       "id": "penkista-nousee",
       "nimi": "Penkistä Nousee",
       "kysymys": "Paljonko penkistä nousee?",
-      "teksti": "Penkkipunnerruksen treenipäiväkirja, joka laskee maksimin, piirtää kehityskäyrän ja vertaa tuloksia kavereihin. Valittavana kolme ulkoasua.",
+      "teksti": "Penkkipunnerruksen treenipäiväkirja: maksimi, kehityskäyrä, merkit ja kuukauden kaverihaaste. Valittavana kolme ulkoasua.",
       "lyhyesti": "penkkimaksimi ja kehityskäyrä",
       "linkki": "https://www.kulppalabs.fi/penkki/",
       "kuva": {

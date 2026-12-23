@@ -160,6 +160,10 @@
         "teksti": "Valitset itse, ketkä kaverit vahvistavat nostosi. Punainen numero kertoo odottavat pyynnöt. Kaveri voi myös vastata ”En vahvista”."
       },
       {
+        "otsikko": "Tsempit 🔥 💪 👏",
+        "teksti": "Kannusta kaveria, kun hän on nostanut ennätyksen."
+      },
+      {
         "otsikko": "Kova väite 🤔",
         "teksti": "Jos maksimi menee reilusti yli maailmanennätyksen, tulos näkyy vain nostajalle itselleen."
       },
@@ -168,16 +172,49 @@
         "teksti": "Halutessasi vertaat tulostasi muihin iän, sukupuolen ja painon mukaan."
       }
     ],
-    "kuvanosto": {
-      "otsikko": "Näe, miten voima kasvaa",
-      "teksti": "Kehityskäyrä näyttää lasketun maksimin ja raskaimman noston. Katkoviiva arvioi, milloin saavutat tavoitteesi.",
-      "kuva": {
-        "tiedosto": "penkista-kehityskayra.webp",
-        "leveys": 716,
-        "korkeus": 1048,
-        "alt": "Kehityskäyrä, jossa laskettu maksimi ja raskain nosto nousevat viikosta toiseen"
+    "kuvanostot": [
+      {
+        "otsikko": "Näe, miten voima kasvaa",
+        "teksti": "Kehityskäyrä näyttää lasketun maksimin ja raskaimman noston. Katkoviiva arvioi, milloin saavutat tavoitteesi.",
+        "kuva": {
+          "tiedosto": "penkista-kehityskayra.webp",
+          "leveys": 716,
+          "korkeus": 1048,
+          "alt": "Kehityskäyrä, jossa laskettu maksimi ja raskain nosto nousevat viikosta toiseen"
+        }
+      },
+      {
+        "otsikko": "Viikkoputki ja 13 merkkiä",
+        "teksti": "Viikkoputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta ja nostetuista kiloista, vaikka norsun verran.",
+        "kuva": {
+          "tiedosto": "penkista-merkit.webp",
+          "leveys": 716,
+          "korkeus": 1050,
+          "alt": "Omat merkit: 40, 60, 80 ja 100 kg, kehitys ja viikkoputket"
+        }
+      },
+      {
+        "otsikko": "Kuukauden kaverihaaste",
+        "teksti": "Eniten kehittynyt voittaa, ei vahvin. Vertailu tehdään lasketusta maksimista, joten maksimia ei tarvitse kokeilla.",
+        "kuva": {
+          "tiedosto": "penkista-haaste.webp",
+          "leveys": 716,
+          "korkeus": 790,
+          "alt": "Joulukuun kaverihaaste, jossa neljä nostajaa on kehityksen mukaan järjestyksessä"
+        }
+      },
+      {
+        "otsikko": "Jaa ennätyksesi",
+        "teksti": "Uudesta ennätyksestä saa kuvan esimerkiksi Instagramiin, Snapchatiin tai WhatsAppiin. Nimesi näkyy siinä vain, jos valitset niin.",
+        "kuva": {
+          "tiedosto": "penkista-ennatyskortti.webp",
+          "leveys": 540,
+          "korkeus": 960,
+          "alt": "Ennätyskortti: uusi ennätys, 95 kg, raskain nosto penkissä"
+        },
+        "kapea": true
       }
-    },
+    ],
     "ulkoasut": {
       "otsikko": "Kolme ulkoasua",
       "teksti": "Valitse Profiilissa se, joka näyttää omalta. Valinta koskee vain sitä laitetta, jolla teet sen.",
