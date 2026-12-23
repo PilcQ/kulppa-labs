@@ -297,7 +297,14 @@ export function sovellussivu(s, integraatio, yritys) {
     <dl>
 ${s.sisalto.map((x) => `      <div><dt>${esc(x.otsikko)}</dt><dd>${esc(x.teksti)}</dd></div>`).join("\n")}
     </dl>
-  </section>
+  </section>${s.ulkoasut ? `
+  <section class="leveys s-ulkoasut">
+    <h2>${esc(s.ulkoasut.otsikko)}</h2>
+    <p>${esc(s.ulkoasut.teksti)}</p>
+    <ul>
+${s.ulkoasut.kuvat.map((u) => `      <li><div class="puhelin">${kuva(u.kuva, j, `${s.nimi}, ulkoasu ${u.nimi}`, ' loading="lazy"')}</div><strong>${esc(u.nimi)}</strong></li>`).join("\n")}
+    </ul>
+  </section>` : ""}
   <section class="leveys">
     <div class="e-kayttoon s-asennus">
       <h2>Näin saat sen käyttöön</h2>
