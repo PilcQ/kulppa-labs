@@ -178,6 +178,9 @@ html:not(.js) .piste { pointer-events: none; }
 .s-sisalto dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 32px 56px; margin: 32px 0 0; }
 .s-sisalto dt { color: var(--jaa); font: 700 23px/1.25 Montserrat, system-ui, sans-serif; }
 .s-sisalto dd { max-width: 42ch; margin: 8px 0 0; color: var(--himmea); }
+.s-kuvanosto { padding-bottom: 88px; }
+.s-kuvanosto .e-rivi { padding-block: 0; border-bottom: 0; }
+.s-kuvanosto .e-rivi img { max-width: 380px; border-radius: 17px; }
 .s-ulkoasut { padding-bottom: 88px; }
 .s-ulkoasut > p { max-width: 54ch; margin-top: 12px; }
 .s-ulkoasut ul { display: grid; grid-template-columns: repeat(3, minmax(0, 270px)); gap: clamp(10px, 4vw, 56px); margin: 32px 0 0; padding: 0; list-style: none; text-align: center; }

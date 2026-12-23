@@ -168,6 +168,16 @@
         "teksti": "Halutessasi vertaat tulostasi muihin iän, sukupuolen ja painon mukaan."
       }
     ],
+    "kuvanosto": {
+      "otsikko": "Näe, miten voima kasvaa",
+      "teksti": "Kehityskäyrä näyttää lasketun maksimin ja raskaimman noston. Katkoviiva arvioi, milloin saavutat tavoitteesi.",
+      "kuva": {
+        "tiedosto": "penkista-kehityskayra.webp",
+        "leveys": 716,
+        "korkeus": 1048,
+        "alt": "Kehityskäyrä, jossa laskettu maksimi ja raskain nosto nousevat viikosta toiseen"
+      }
+    },
     "ulkoasut": {
       "otsikko": "Kolme ulkoasua",
       "teksti": "Valitse Profiilissa se, joka näyttää omalta. Valinta koskee vain sitä laitetta, jolla teet sen.",
