@@ -1,0 +1,73 @@
+{
+  "suomen-hiihtoladut": {
+    "johdanto": "Näet yhdellä silmäyksellä, mitkä lähiladut ovat auki, milloin ne on viimeksi ajettu ja paljonko lunta on. Kun oma latusi kunnostetaan, puhelin kertoo sen.",
+    "kortti": { "tiedosto": "esittely-ladut-kortti.webp", "leveys": 840, "korkeus": 910, "alt": "Lähiladut-kortti: kolme latua, joista yksi on kunnostettu, yksi avoinna ja yksi suljettu. Pakkasta 9 astetta, lunta 6 senttiä." },
+    "kuvatOtsikko": "Suksille vai ei? Kortti kertoo",
+    "kuvat": [
+      { "otsikko": "Vihreä: latu on juuri ajettu", "teksti": "Latu on kunnostettu viimeisen vuorokauden aikana. Näet myös pituuden, hiihtotyylin, valaistuksen ja ladun pitäjän viestit, kuten valojen kellonajat.", "kuva": { "tiedosto": "esittely-ladut-kunnostettu.webp", "leveys": 808, "korkeus": 322, "alt": "Puijon ensilumenlatu, kunnostettu 2 tuntia sitten, 1,5 km, perinteinen ja vapaa, valaistu, kunto hyvä." } },
+      { "otsikko": "Sininen: latu on auki", "teksti": "Hiihtämään pääsee, mutta kunnostuksesta on jo aikaa. Kortti kertoo, kuinka paljon.", "kuva": { "tiedosto": "esittely-ladut-avoinna.webp", "leveys": 808, "korkeus": 173, "alt": "Malmin lentokentän latu, avoinna, kunnostettu 1 päivä sitten, 5,1 km, kunto tyydyttävä." } },
+      { "otsikko": "Punainen: latu on kiinni", "teksti": "Ei turhaa ajomatkaa suljetulle ladulle.", "kuva": { "tiedosto": "esittely-ladut-suljettu.webp", "leveys": 808, "korkeus": 172, "alt": "Ylä-Antikkala, suljettu, kunnostettu 11 päivää sitten, 3,2 km." } }
+    ],
+    "ilmoitus": {
+      "otsikko": "Puhelin kertoo, kun latu on ajettu",
+      "teksti": "Valitset ladut, joista haluat tiedon. Ilmoitus tulee, kun latu avataan tai kunnostetaan. Keväthangille saat halutessasi myös aamuisen varoituksen, jos aurinko polttaa tavallista enemmän.",
+      "kello": "6.47",
+      "viestit": [
+        { "otsikko": "Latu kunnostettu", "teksti": "Paloheinä 5 km kunnostettu klo 6.45" },
+        { "otsikko": "Latu auki", "teksti": "Riuttan kuntorata, tykkilatu auki, −4 °C" }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Löytyykö oma latusi?",
+      "teksti": "Mukana on noin 50 kuntaa ja hiihtokeskusta. Tässä niistä osa:",
+      "lista": ["Helsinki", "Espoo", "Vantaa", "Tuusula", "Vihti", "Hyvinkää", "Riihimäki", "Jyväskylä", "Kuopio", "Joensuu", "Mikkeli", "Kouvola", "Oulu", "Rovaniemi", "Ruka", "Vuokatti"],
+      "lopuksi": "Puuttuuko omasi? Kerro siitä, niin katsotaan, saako tiedot mukaan."
+    },
+    "tarvitset": [
+      { "otsikko": "Home Assistant kotona", "teksti": "Hiihtoladut on lisäosa siihen, ei erillinen sovellus." },
+      { "otsikko": "Asenna Suomen hiihtoladut", "teksti": "Se löytyy Home Assistantin Marketplacesta. Tunnuksia ei tarvita." },
+      { "otsikko": "Valitse kunta ja ladut", "teksti": "Rastita ne ladut, joilla oikeasti käyt, ja lisää kortti näkymääsi." }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-suomen-hiihtoladut#installation",
+    "tietoa": [
+      { "otsikko": "Mistä tiedot tulevat?", "teksti": "Kuntien ja hiihtokeskusten omista latupalveluista. Sää ja lumensyvyys tulevat Ilmatieteen laitokselta." },
+      { "otsikko": "Kuinka tuoreita ne ovat?", "teksti": "Tiedot haetaan puolen tunnin välein. Latu on kuitenkin vain niin ajan tasalla kuin sen ylläpitäjä sen ilmoittaa." },
+      { "otsikko": "Kuka tämän on tehnyt?", "teksti": "Kulppa Labs, harrasteena. Kunnat ja hiihtokeskukset eivät ole mukana projektissa." }
+    ]
+  },
+  "kiertokapula": {
+    "johdanto": "Näet kotinäytöltä, minä päivänä jäteauto tulee ja mitkä astiat silloin tyhjennetään. Edellisenä iltana saat muistutuksen puhelimeen.",
+    "kortti": { "tiedosto": "esittely-kiertokapula-yleiskuva.webp", "leveys": 756, "korkeus": 828, "alt": "Jätehuolto-kortti: seuraava tyhjennys tiistaina 29.12.2026, biojäte ja sekajäte. Alla muovipakkaukset ja kartonki." },
+    "kuvatOtsikko": "Valitse näkymä, joka sopii teille",
+    "kuvat": [
+      { "otsikko": "Koko kuukausi kerralla", "teksti": "Kalenterista näet, mille päiville tyhjennykset osuvat. Jokaisella jätelajilla on oma värinsä ja merkkinsä.", "kuva": { "tiedosto": "esittely-kiertokapula-kalenteri.webp", "leveys": 756, "korkeus": 860, "alt": "Joulukuun 2026 kalenteri, johon on merkitty tyhjennyspäivät 1., 11. ja 29.12." } },
+      { "otsikko": "Lista tulevista tyhjennyksistä", "teksti": "Kätevä, kun mietit, täyttyykö astia ennen seuraavaa kertaa.", "kuva": { "tiedosto": "esittely-kiertokapula-lista.webp", "leveys": 756, "korkeus": 558, "alt": "Lista neljästä seuraavasta tyhjennyksestä ja siitä, montako päivää niihin on." } },
+      { "otsikko": "Vain seuraava kerta", "teksti": "Yksi rivi riittää, jos näytöllä on jo paljon muuta.", "kuva": { "tiedosto": "esittely-kiertokapula-tiivis.webp", "leveys": 756, "korkeus": 136, "alt": "Biojäte ja sekajäte, tiistai 29.12.2026, 6 päivän päästä." } }
+    ],
+    "ilmoitus": {
+      "otsikko": "Muistutus, kun astia pitää viedä tien varteen",
+      "teksti": "Viesti kertoo, mitkä astiat tyhjennetään. Se tulee edellisenä päivänä kello 18, tai silloin kun itse haluat.",
+      "kello": "18.00",
+      "viestit": [
+        { "otsikko": "Jäteastian tyhjennys", "teksti": "Huomenna tyhjennetään: Biojäte 140 l, Sekajäte 240 l" }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Kiertokapulan asiakkaille",
+      "teksti": "Mukana ovat kaikki astiat, jotka näkyvät omassa asiakasnetissäsi:",
+      "lista": ["Sekajäte", "Biojäte", "Kartonki", "Muovi", "Lasi", "Metalli"],
+      "lopuksi": "Näet myös, jos tyhjennys on jäänyt väliin tai keskeytetty. Tyhjennyksen hinnankin saa näkyviin."
+    },
+    "tarvitset": [
+      { "otsikko": "Home Assistant kotona", "teksti": "Kiertokapula on lisäosa siihen, ei erillinen sovellus." },
+      { "otsikko": "Tunnukset Kiertokapulan asiakasnettiin", "teksti": "Ne luodaan asiakasnetissä. Tarvitset asiakasnumeron ja laskun numeron, jotka ovat viimeisimmässä laskussasi." },
+      { "otsikko": "Asenna ja kirjaudu", "teksti": "Astiat löytyvät itsestään. Lisää sitten kortti näkymääsi." }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-kiertokapula#asennus",
+    "tietoa": [
+      { "otsikko": "Mihin salasanani menee?", "teksti": "Se tallentuu vain omaan Home Assistantiisi ja lähetetään vain Kiertokapulan asiakasnettiin. Kulppa Labs ei näe sitä." },
+      { "otsikko": "Voiko tällä tilata tai perua?", "teksti": "Ei. Integraatio vain lukee tietoja, joten se ei voi muuttaa sopimustasi vahingossakaan." },
+      { "otsikko": "Onko tämä Kiertokapulan palvelu?", "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti, eikä Kiertokapula Oy tue sitä." }
+    ]
+  }
+}

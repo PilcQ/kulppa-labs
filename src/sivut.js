@@ -180,6 +180,71 @@ ${integraatiot.map((p, i) => `    <article id="${p.id}">
   });
 }
 
+const RENGASTAUSTA = `<svg class="rengastausta" viewBox="-320 -320 640 640" aria-hidden="true"><g fill="none" stroke="#00D8C0" stroke-linecap="round"><circle r="150" stroke-width="5" stroke-dasharray="760 183" transform="rotate(-30)"/><circle r="230" stroke="#00A6FF" stroke-width="4" stroke-dasharray="1050 160 150 85" transform="rotate(64)"/><circle r="308" stroke-width="3" stroke-dasharray="1380 190 280 85" transform="rotate(-40)"/></g></svg>`;
+
+/** Yhden integraation esittely tavalliselle kävijälle. Tekstit: content/esittelyt.json. */
+export function esittelysivu(p, e, yritys) {
+  const j = "../../";
+  const kahvi = yritys.some.find((s) => s.ikoni === "buymeacoffee");
+  return sivu({
+    otsikko: `${p.nimi}: ${p.kysymys} – Kulppa Labs`, kuvaus: e.johdanto,
+    polku: `home-assistant/${p.id}/`, juuri: j, yritys,
+    sisalto: `<article class="esittelysivu">
+  <section class="leveys e-avaus">
+    <div>
+      <a class="takaisin" href="${j}home-assistant/">Kaikki integraatiot</a>
+      <p class="e-nimi"><img src="${j}kuvat/ikoni-${p.id}.webp" alt="" width="48" height="48">${esc(p.nimi)}</p>
+      <h1>${esc(p.kysymys)}</h1>
+      <p class="johdanto">${esc(e.johdanto)}</p>
+      <div class="e-napit"><a class="nappi" href="#kayttoon">Näin saat sen käyttöön</a><span>Maksuton lisäosa Home Assistantiin</span></div>
+    </div>
+    <div class="e-kortti">${RENGASTAUSTA}${kuva(e.kortti, j, e.kortti.alt)}</div>
+  </section>
+  <section class="leveys e-kuvat">
+    <h2>${esc(e.kuvatOtsikko)}</h2>
+${e.kuvat.map((k) => `    <div class="e-rivi">
+      <div><h3>${esc(k.otsikko)}</h3><p>${esc(k.teksti)}</p></div>
+      ${kuva(k.kuva, j, k.kuva.alt, ' loading="lazy"')}
+    </div>`).join("\n")}
+    <p class="e-huom">Kuvissa on esimerkkitietoja.</p>
+  </section>
+  <section class="e-ilmoitus">
+    <div class="leveys">
+      <div class="e-puhelin">
+        <p class="e-kello">${esc(e.ilmoitus.kello)}</p>
+${e.ilmoitus.viestit.map((v) => `        <div class="e-viesti"><img src="${j}kuvat/ikoni-${p.id}.webp" alt="" width="36" height="36"><p><strong>${esc(v.otsikko)}</strong>${esc(v.teksti)}</p></div>`).join("\n")}
+      </div>
+      <div><h2>${esc(e.ilmoitus.otsikko)}</h2><p>${esc(e.ilmoitus.teksti)}</p></div>
+    </div>
+  </section>
+  <section class="leveys e-kenelle">
+    <h2>${esc(e.kenelle.otsikko)}</h2>
+    <div>
+      <p>${esc(e.kenelle.teksti)}</p>
+      <ul>${e.kenelle.lista.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+      <p>${esc(e.kenelle.lopuksi)}</p>
+    </div>
+  </section>
+  <section class="leveys" id="kayttoon">
+    <div class="e-kayttoon">
+      <h2>Näin saat sen käyttöön</h2>
+      <ol>
+${e.tarvitset.map((t) => `        <li><h3>${esc(t.otsikko)}</h3><p>${esc(t.teksti)}</p></li>`).join("\n")}
+      </ol>
+      <a class="nappi" href="${esc(e.ohje)}">Asennusohje GitHubissa</a>
+      <p class="e-mika"><strong>Mikä Home Assistant?</strong> Maksuton ohjelma, joka kokoaa kodin laitteet ja arjen tiedot samaan näkymään puhelimeen, tietokoneelle tai seinänäytölle. Se pyörii omassa kodissasi pienellä tietokoneella. <a href="https://www.home-assistant.io/">Tutustu Home Assistantiin</a></p>
+    </div>
+  </section>
+  <section class="leveys">
+    <div class="tietoa">
+${e.tietoa.map((t) => `      <div><h2>${esc(t.otsikko)}</h2><p>${esc(t.teksti)}</p></div>`).join("\n")}
+    </div>
+    <p class="e-tuki">Kysyttävää tai idea? <a href="mailto:${esc(yritys.sahkoposti)}">Kirjoita Kulppa Labsille</a>. Jos tästä on sinulle iloa, voit <a href="${esc(kahvi.linkki)}">tarjota kahvit</a>.</p>
+  </section>
+</article>`,
+  });
+}
+
 export function infosivu(info, yritys) {
   const johdanto = Object.entries(info.linkit ?? {}).reduce((t, [nimi, osoite]) => t.replace(esc(nimi), () => `<a class="yhdessa" href="${esc(osoite)}">${esc(nimi)}</a>`), esc(info.johdanto));
   return sivu({
