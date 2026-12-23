@@ -399,8 +399,8 @@
     "kortti": {
       "tiedosto": "esittely-kala-kortti.webp",
       "leveys": 900,
-      "korkeus": 715,
-      "alt": "Mökki-kortti: syönti-indeksi 72, erinomainen, paras aika kello 21. Alla tänään rauhoitetut lajit."
+      "korkeus": 839,
+      "alt": "Mökki-kortti: syönti-indeksi 77, erinomainen, paras aika kello 21. Alla kuhan, hauen ja ahvenen indeksit sekä tänään rauhoitetut lajit."
     },
     "kuvatOtsikko": "Säännöt ja syönti samassa näkymässä",
     "kuvat": [
@@ -410,8 +410,8 @@
         "kuva": {
           "tiedosto": "esittely-kala-syonti.webp",
           "leveys": 900,
-          "korkeus": 307,
-          "alt": "Syönti-indeksi 72, paras aika kello 21, tunnittainen pylväskuva."
+          "korkeus": 420,
+          "alt": "Syönti-indeksi 77, paras aika kello 21, tunnittainen pylväskuva sekä kuhan, hauen ja ahvenen omat indeksit."
         }
       },
       {
@@ -420,7 +420,7 @@
         "kuva": {
           "tiedosto": "esittely-kala-rauhoitus.webp",
           "leveys": 900,
-          "korkeus": 309,
+          "korkeus": 270,
           "alt": "Rauhoitettu tänään: ankerias, harjus, nahkiainen ja rasvaevällinen taimen."
         }
       },
@@ -430,7 +430,7 @@
         "kuva": {
           "tiedosto": "esittely-kala-alamitat.webp",
           "leveys": 900,
-          "korkeus": 350,
+          "korkeus": 330,
           "alt": "Alamitat: harjus 35, järvilohi 60, kuha 42, lohi 60 ja taimen 60 senttiä."
         }
       }
