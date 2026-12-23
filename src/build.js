@@ -1,7 +1,7 @@
 // Kokoaa sivuston kansioon dist/.
 import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { eiLoydy, esittelysivu, etusivu, infosivu, integraatiosivu, ohjaus, paikka } from "./sivut.js";
+import { eiLoydy, esittelysivu, etusivu, infosivu, integraatiosivu, ohjaus, paikka, sovellussivu } from "./sivut.js";
 
 const ULOS = "dist";
 const json = (f) => JSON.parse(readFileSync(f, "utf8"));
@@ -11,6 +11,9 @@ const ikonit = json("content/ikonit.json");
 yritys.some = yritys.some.map((s) => ({ ...s, polku: ikonit[s.ikoni] }));
 const esittelyt = json("content/esittelyt.json");
 const info = json("content/info.json");
+yritys.tekija = info.nimi;
+const sovellustekstit = json("content/sovellukset.json");
+projektit.sovellukset = projektit.sovellukset.map((s) => ({ ...s, ...sovellustekstit[s.id] }));
 const oikopolut = json("content/oikopolut.json");
 // GitHub-luvut haetaan julkaisussa (src/hae-luvut.js). Ilman niitä sivu kootaan ilman lukuja.
 const luvut = existsSync("content/luvut.json") ? json("content/luvut.json") : {};
@@ -47,6 +50,12 @@ for (const [id, e] of Object.entries(esittelyt)) {
   mkdirSync(`${ULOS}/home-assistant/${id}`);
   writeFileSync(`${ULOS}/home-assistant/${id}/index.html`, versioi(esittelysivu(projektit.integraatiot.find((p) => p.id === id), e, yritys, projektit.sovellukset.find((s) => s.integraatio === id))));
 }
+mkdirSync(`${ULOS}/sovellukset`);
+for (const s of projektit.sovellukset) {
+  mkdirSync(`${ULOS}/sovellukset/${s.polku}`);
+  writeFileSync(`${ULOS}/sovellukset/${s.polku}/index.html`, versioi(sovellussivu(s, projektit.integraatiot.find((p) => p.id === s.integraatio), yritys)));
+}
+writeFileSync(`${ULOS}/robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${new URL("sitemap.xml", yritys.osoite).href}\n`);
 writeFileSync(`${ULOS}/info/index.html`, versioi(infosivu(info, yritys)));
 writeFileSync(`${ULOS}/404.html`, versioi(eiLoydy(yritys)));
 // Lyhyet osoitteet sovelluksiin, esim. www.kulppalabs.fi/antell/ → sovelluksen oma osoite.
@@ -54,5 +63,5 @@ for (const [polku, kohde] of Object.entries(oikopolut)) {
   mkdirSync(`${ULOS}/${polku}`);
   writeFileSync(`${ULOS}/${polku}/index.html`, ohjaus(kohde));
 }
-writeFileSync(`${ULOS}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["", "home-assistant/", ...Object.keys(esittelyt).map((id) => `home-assistant/${id}/`), "info/"].map((p) => `  <url><loc>${new URL(p, yritys.osoite).href}</loc></url>`).join("\n")}\n</urlset>\n`);
+writeFileSync(`${ULOS}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["", "home-assistant/", ...Object.keys(esittelyt).map((id) => `home-assistant/${id}/`), ...projektit.sovellukset.map((s) => `sovellukset/${s.polku}/`), "info/"].map((p) => `  <url><loc>${new URL(p, yritys.osoite).href}</loc></url>`).join("\n")}\n</urlset>\n`);
 console.log(`Valmis: ${projektit.sovellukset.length} sovellus, ${projektit.integraatiot.length} integraatiota`);
