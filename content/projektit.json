@@ -50,6 +50,23 @@
         "kulma": 140
       },
       "integraatio": "mroom"
+    },
+    {
+      "id": "penkista-nousee",
+      "nimi": "Penkistä Nousee",
+      "kysymys": "Paljonko penkistä nousee?",
+      "teksti": "Penkkipunnerruksen treenipäiväkirja, joka laskee maksimin, piirtää kehityskäyrän ja vertaa tuloksia kavereihin.",
+      "lyhyesti": "penkkimaksimi ja kehityskäyrä",
+      "linkki": "https://www.kulppalabs.fi/penkki/",
+      "kuva": {
+        "tiedosto": "penkista-nousee.webp",
+        "leveys": 780,
+        "korkeus": 1690
+      },
+      "rengas": {
+        "kerros": 1,
+        "kulma": -40
+      }
     }
   ],
   "integraatiot": [

@@ -88,7 +88,7 @@ test("jokaisella integraatiolla on esittelysivu, joka mainitsee myös puhelinsov
     const s = projektit.sovellukset.find((x) => x.integraatio === p.id);
     if (s) assert.ok(sivu.includes(`href="${s.linkki}"`), `${p.nimi}: ${s.nimi}`);
   }
-  for (const s of projektit.sovellukset) assert.ok(projektit.integraatiot.some((p) => p.id === s.integraatio), s.nimi);
+  for (const s of projektit.sovellukset) if (s.integraatio) assert.ok(projektit.integraatiot.some((p) => p.id === s.integraatio), s.nimi);
 });
 
 test("lyhyet osoitteet ohjaavat sovelluksiin", () => {
