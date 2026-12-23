@@ -152,6 +152,10 @@
         "teksti": "Sarjat, treenifiilis ja muistiinpanot. Treeniä voi muokata jälkikäteen."
       },
       {
+        "otsikko": "Lepoajastin",
+        "teksti": "Halutessasi 2 minuutin ajastin käynnistyy, kun lisäät treeniin sarjan."
+      },
+      {
         "otsikko": "Kaverit",
         "teksti": "Hall of Fame näyttää kavereiden tulokset ja sen, onko nosto vahvistettu."
       },
@@ -173,6 +177,16 @@
       }
     ],
     "kuvanostot": [
+      {
+        "otsikko": "Päivän treeni valmiina",
+        "teksti": "Sovellus ehdottaa sarjat ja painon viime viikkojen tulostesi mukaan. Näet myös lämmittelyn ja sen, mitkä levyt tankoon tulevat.",
+        "kuva": {
+          "tiedosto": "penkista-treeniehdotus.webp",
+          "leveys": 704,
+          "korkeus": 1332,
+          "alt": "Treeniehdotus: kolme lämmittelysarjaa, 3 × 8 toistoa 75 kilolla ja tangon levyt"
+        }
+      },
       {
         "otsikko": "Näe, miten voima kasvaa",
         "teksti": "Kehityskäyrä näyttää lasketun maksimin ja raskaimman noston. Katkoviiva arvioi, milloin saavutat tavoitteesi.",
@@ -211,6 +225,17 @@
           "leveys": 540,
           "korkeus": 960,
           "alt": "Ennätyskortti: uusi ennätys, 95 kg, raskain nosto penkissä"
+        },
+        "kapea": true
+      },
+      {
+        "otsikko": "Penkkivuosi",
+        "teksti": "Vuodenvaihteessa saat vuotesi yhtenä jaettavana kuvana: kilot, treenit, viikkoputki ja kehitys. Kortti näkyy sovelluksessa 27.12.–15.1.",
+        "kuva": {
+          "tiedosto": "penkista-penkkivuosi.webp",
+          "leveys": 540,
+          "korkeus": 960,
+          "alt": "Penkkivuosi 2026: nostetut kilot, treenit kuukausittain, viikkoputki, raskain nosto ja kehitys"
         },
         "kapea": true
       }
