@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join, normalize } from "node:path";
 import { test } from "node:test";
 
-const sivut = ["index.html", "home-assistant/index.html", ...Object.keys(JSON.parse(readFileSync("content/esittelyt.json", "utf8"))).map((id) => `home-assistant/${id}/index.html`), "info/index.html", "404.html"];
+const sivut = ["index.html", "home-assistant/index.html", ...Object.keys(JSON.parse(readFileSync("content/esittelyt.json", "utf8"))).map((id) => `home-assistant/${id}/index.html`), ...Object.values(JSON.parse(readFileSync("content/sovellukset.json", "utf8"))).map((s) => `sovellukset/${s.polku}/index.html`), "info/index.html", "404.html"];
 const lue = (f) => readFileSync(`dist/${f}`, "utf8");
 const projektit = JSON.parse(readFileSync("content/projektit.json", "utf8"));
 const yritys = JSON.parse(readFileSync("content/yritys.json", "utf8"));
@@ -89,6 +89,24 @@ test("jokaisella integraatiolla on esittelysivu, joka mainitsee myös puhelinsov
     if (s) assert.ok(sivu.includes(`href="${s.linkki}"`), `${p.nimi}: ${s.nimi}`);
   }
   for (const s of projektit.sovellukset) if (s.integraatio) assert.ok(projektit.integraatiot.some((p) => p.id === s.integraatio), s.nimi);
+});
+
+test("hakukoneet: oma otsikko, kuvaus, jakokuva ja sivukartta jokaisella sivulla", () => {
+  const nahdyt = new Set();
+  const kartta = lue("sitemap.xml");
+  for (const s of sivut.filter((x) => x !== "404.html")) {
+    const html = lue(s), hae = (re) => html.match(re)?.[1] ?? "";
+    const otsikko = hae(/<title>(.*)<\/title>/), kuvaus = hae(/name="description" content="([^"]*)"/), jako = hae(/og:image" content="([^"]*)"/), osoite = hae(/rel="canonical" href="([^"]*)"/);
+    assert.ok(otsikko.length > 20 && otsikko.length <= 62, `${s}: ${otsikko.length} ${otsikko}`);
+    assert.ok(kuvaus.length > 60 && kuvaus.length <= 170, `${s}: ${kuvaus.length}`);
+    assert.ok(!nahdyt.has(otsikko) && !nahdyt.has(kuvaus), s);
+    nahdyt.add(otsikko).add(kuvaus);
+    assert.ok(existsSync(`dist/${new URL(jako).pathname.slice(1)}`), `${s}: ${jako}`);
+    assert.ok(kartta.includes(`<loc>${osoite}</loc>`), s);
+    assert.doesNotMatch(html, /noindex/);
+    for (const [, data] of html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) assert.equal(JSON.parse(data)["@context"], "https://schema.org");
+  }
+  assert.match(lue("robots.txt"), /^User-agent: \*\nAllow: \/\n\nSitemap: https:/);
 });
 
 test("lyhyet osoitteet ohjaavat sovelluksiin", () => {

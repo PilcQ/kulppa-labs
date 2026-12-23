@@ -1,0 +1,174 @@
+{
+  "sveitsin-rinteet-nyt": {
+    "polku": "sveitsin-rinteet",
+    "kategoria": "SportsApplication",
+    "haku": {
+      "otsikko": "Sveitsin rinteet nyt: Hyvinkään rinnetilanne puhelimeen",
+      "kuvaus": "Näe puhelimesta, montako hissiä ja rinnettä Hyvinkään Sveitsissä on auki, sekä aukioloajat, sää ja bussit. Maksuton, ei sovelluskauppaa."
+    },
+    "kysymys": "Ovatko Sveitsin rinteet auki?",
+    "johdanto": "Sveitsin rinteet nyt näyttää Hyvinkään Sveitsin avoimet hissit ja rinteet, aukioloajat, rinnesään ja bussit yhdellä napautuksella.",
+    "sisalto": [
+      {
+        "otsikko": "Hissit ja rinteet",
+        "teksti": "Montako viidestä hissistä ja kymmenestä rinteestä on auki juuri nyt."
+      },
+      {
+        "otsikko": "Aukioloajat",
+        "teksti": "Tämä päivä, huominen ja koko viikko. Myös pyhien poikkeukset."
+      },
+      {
+        "otsikko": "Rinnesää",
+        "teksti": "Lämpötila, tuuli ja sade rinteiden kohdalta Ilmatieteen laitokselta."
+      },
+      {
+        "otsikko": "Bussit",
+        "teksti": "Linjan 8 vuorot rautatieaseman ja hiihtokeskuksen välillä arkisin."
+      },
+      {
+        "otsikko": "Kutsu kaveri",
+        "teksti": "Lähdetäänkö laskemaan? -rivi lähettää rinnetilanteen kaverille."
+      }
+    ],
+    "tietoa": [
+      {
+        "otsikko": "Kuinka tuoreita tiedot ovat?",
+        "teksti": "Tiedot haetaan noin vartin välein hiihtokeskuksen sivuilta."
+      },
+      {
+        "otsikko": "Kenen sovellus tämä on?",
+        "teksti": "Kulppa Labsin epävirallinen harrasteprojekti. Sveitsin hiihtokeskus ei ole tehnyt sitä."
+      }
+    ]
+  },
+  "antell-lounas-nyt": {
+    "polku": "antell-lounas",
+    "kategoria": "LifestyleApplication",
+    "haku": {
+      "otsikko": "Antell-lounas nyt: lounaslista puhelimeen",
+      "kuvaus": "Antell-ravintolan päivän lounaslista, hinta ja viikon ruoat puhelimen aloitusnäytöltä. Maksuton, ei sovelluskauppaa eikä kirjautumista."
+    },
+    "kysymys": "Mitä Antellissa on tänään lounaaksi?",
+    "johdanto": "Antell-lounas nyt avaa oman Antell-ravintolasi päivän lounaslistan suoraan puhelimen aloitusnäytöltä. Valitset ravintolan kerran, ja sovellus muistaa sen.",
+    "sisalto": [
+      {
+        "otsikko": "Päivän lista",
+        "teksti": "Pääruoat, lisukkeet ja jälkiruoat sekä hinta ja lounasaika."
+      },
+      {
+        "otsikko": "Ruokavaliot",
+        "teksti": "Merkinnät, kuten laktoositon, maidoton ja gluteeniton, jokaisen ruoan perässä."
+      },
+      {
+        "otsikko": "Koko viikko",
+        "teksti": "Napauta päivää, niin näet sen lounaan."
+      },
+      {
+        "otsikko": "Kutsu kaveri",
+        "teksti": "Lähdetäänkö lounaalle? -rivi lähettää päivän ruoat kaverille."
+      },
+      {
+        "otsikko": "Myös ilman verkkoa",
+        "teksti": "Viimeksi haettu lista näkyy, vaikka yhteys katkeaisi."
+      }
+    ],
+    "tietoa": [
+      {
+        "otsikko": "Mitkä ravintolat ovat mukana?",
+        "teksti": "Antellin lounasravintolat, jotka julkaisevat listansa Antellin sivuilla. Lista haetaan neljästi päivässä."
+      },
+      {
+        "otsikko": "Kenen sovellus tämä on?",
+        "teksti": "Kulppa Labsin epävirallinen harrasteprojekti. Antell ei ole tehnyt sitä. Varmista allergia-asiat aina ravintolasta."
+      }
+    ]
+  },
+  "mroom-jono-nyt": {
+    "polku": "mroom-jono",
+    "kategoria": "LifestyleApplication",
+    "haku": {
+      "otsikko": "M Room -jono nyt: odotusaika puhelimeen",
+      "kuvaus": "M Room -liikkeen odotusaika, jono, parturit ja aukioloajat puhelimen aloitusnäytöltä. Maksuton, ei sovelluskauppaa eikä kirjautumista."
+    },
+    "kysymys": "Paljonko M Roomissa on jonoa?",
+    "johdanto": "M Room -jono nyt näyttää oman M Room -liikkeesi odotusajan heti, kun avaat sen. Valitset liikkeen kerran, ja kuvake avaa aina saman liikkeen.",
+    "sisalto": [
+      {
+        "otsikko": "Odotusaika isolla",
+        "teksti": "Vihreä alle 20 minuuttia, keltainen alle tunnin, punainen sitä pidempi."
+      },
+      {
+        "otsikko": "Parturit",
+        "teksti": "Ketkä ovat töissä ja paljonko kullakin on jonoa."
+      },
+      {
+        "otsikko": "Liity jonoon",
+        "teksti": "Painike vie M Roomin omaan jonotukseen."
+      },
+      {
+        "otsikko": "Aukioloajat",
+        "teksti": "Seuraavat seitsemän päivää."
+      },
+      {
+        "otsikko": "Lähin liike",
+        "teksti": "Sovellus voi valita lähimmän liikkeen puhelimen sijainnin mukaan."
+      },
+      {
+        "otsikko": "Palvelut ja hinnat",
+        "teksti": "Sekä osoite, reittiohjeet ja puhelinnumero."
+      }
+    ],
+    "tietoa": [
+      {
+        "otsikko": "Kuinka tuore jonotieto on?",
+        "teksti": "Se päivittyy minuutin välein. Odotusaika on M Roomin oma arvio."
+      },
+      {
+        "otsikko": "Kenen sovellus tämä on?",
+        "teksti": "Kulppa Labsin epävirallinen harrasteprojekti. M Room ei ole tehnyt sitä."
+      }
+    ]
+  },
+  "penkista-nousee": {
+    "polku": "penkista-nousee",
+    "kategoria": "HealthApplication",
+    "haku": {
+      "otsikko": "Penkistä Nousee: penkkimaksimi ja treenipäiväkirja",
+      "kuvaus": "Penkkipunnerruksen treenipäiväkirja puhelimeen: laskee 1RM-maksimin ja piirtää kehityskäyrän. Maksuton, ei sovelluskauppaa."
+    },
+    "kysymys": "Paljonko penkistä nousee?",
+    "johdanto": "Penkistä Nousee on penkkipunnerruksen treenipäiväkirja. Kirjaa paino ja toistot, niin sovellus laskee maksimisi ja piirtää kehityskäyrän.",
+    "sisalto": [
+      {
+        "otsikko": "Penkkimaksimi",
+        "teksti": "Laskee yhden toiston maksimin (1RM) mistä tahansa sarjasta."
+      },
+      {
+        "otsikko": "Kehityskäyrä",
+        "teksti": "Näet kehityksen, oman ennätyksen ja arvion siitä, milloin tavoite täyttyy."
+      },
+      {
+        "otsikko": "Treenipäiväkirja",
+        "teksti": "Sarjat, treenifiilis ja muistiinpanot. Treeniä voi muokata jälkikäteen."
+      },
+      {
+        "otsikko": "Kaverit",
+        "teksti": "Hall of Fame näyttää kavereiden tulokset ja sen, onko nosto vahvistettu."
+      },
+      {
+        "otsikko": "Vertailu",
+        "teksti": "Halutessasi vertaat tulostasi muihin iän, sukupuolen ja painon mukaan."
+      }
+    ],
+    "tietoa": [
+      {
+        "otsikko": "Tarvitseeko kirjautua?",
+        "teksti": "Ei. Ilman tiliä treenit tallentuvat vain omaan puhelimeesi. Tilillä ne näkyvät kaikilla laitteillasi."
+      },
+      {
+        "otsikko": "Kuinka tarkka maksimi on?",
+        "teksti": "Se on laskennallinen arvio, joka on tarkin lyhyissä sarjoissa. Kokeile oikeaa maksimia vain varmistajan kanssa."
+      }
+    ]
+  }
+}

@@ -1,5 +1,9 @@
 {
   "sveitsin-rinteet": {
+    "haku": {
+      "otsikko": "Hyvinkään Sveitsin rinteet: hissit ja aukiolot nyt",
+      "kuvaus": "Montako hissiä ja rinnettä Hyvinkään Sveitsissä on auki, aukioloajat ja sää. Maksuton puhelinsovellus ja Home Assistant -integraatio."
+    },
     "johdanto": "Näet yhdellä silmäyksellä, montako hissiä ja rinnettä Hyvinkään Sveitsissä on auki, mihin asti laskea voi ja millainen keli mäessä on.",
     "kortti": {
       "tiedosto": "esittely-sveitsi-kortti.webp",
@@ -97,6 +101,10 @@
     ]
   },
   "jatskiauto": {
+    "haku": {
+      "otsikko": "Jätskiauton aikataulu Home Assistantiin",
+      "kuvaus": "Milloin jäätelöauto tulee omalle pysäkille? Maksuton Home Assistant -integraatio: kortti, kalenteri ja ilmoitus puhelimeen ennen auton tuloa."
+    },
     "johdanto": "Kortti laskee päivät ja lopulta minuutit siihen, kun jäätelöauto pysähtyy omalla pysäkilläsi. Musiikkia ei tarvitse enää kuunnella ikkuna auki.",
     "kortti": {
       "tiedosto": "esittely-jatski-kortti.webp",
@@ -179,6 +187,10 @@
     ]
   },
   "foraging-conditions": {
+    "haku": {
+      "otsikko": "Sienikeli ja marjakeli Home Assistantiin",
+      "kuvaus": "Onko metsässä kantarelleja, tatteja tai mustikoita? Maksuton Home Assistant -integraatio antaa sieni- ja marjakelille arvosanan sateen ja lämmön perusteella."
+    },
     "johdanto": "Saat metsän kelistä arvosanan nollasta sataan: erikseen kantarelleille, tateille, rouskuille, mustikoille ja muille. Lähdet metsään silloin, kun siellä todennäköisimmin on jotain.",
     "kortti": {
       "tiedosto": "esittely-metsa-kortti.webp",
@@ -266,6 +278,10 @@
     ]
   },
   "suomen-hiihtoladut": {
+    "haku": {
+      "otsikko": "Latutilanne Home Assistantiin: Suomen hiihtoladut",
+      "kuvaus": "Onko lähilatu ajettu? Latujen kunto, viimeisin kunnostus ja lumensyvyys noin 50 kunnasta ja hiihtokeskuksesta. Maksuton Home Assistant -integraatio."
+    },
     "johdanto": "Näet yhdellä silmäyksellä, mitkä lähiladut ovat auki, milloin ne on viimeksi ajettu ja paljonko lunta on. Kun oma latusi kunnostetaan, puhelin kertoo sen.",
     "kortti": {
       "tiedosto": "esittely-ladut-kortti.webp",
@@ -375,6 +391,10 @@
     ]
   },
   "kalavahti": {
+    "haku": {
+      "otsikko": "Kalojen rauhoitusajat ja alamitat: Kalavahti",
+      "kuvaus": "Mitä kalaa saa tänään pyytää? Rauhoitusajat, alamitat ja kalan syönti omalle kalapaikallesi. Maksuton Home Assistant -integraatio Suomen vesille."
+    },
     "johdanto": "Näet omalle kalapaikallesi, mitkä lajit ovat tänään rauhoitettuja, mitkä ovat alamitat ja mihin aikaan kala todennäköisimmin syö.",
     "kortti": {
       "tiedosto": "esittely-kala-kortti.webp",
@@ -468,6 +488,10 @@
     ]
   },
   "antell-lounas": {
+    "haku": {
+      "otsikko": "Antell-lounaslista puhelimeen ja Home Assistantiin",
+      "kuvaus": "Antell-ravintolan päivän lounas, hinta, ruokavaliot ja viikon lista. Maksuton puhelinsovellus ja Home Assistant -integraatio."
+    },
     "johdanto": "Päivän lounaslista hintoineen ja lisukkeineen valmiina, ennen kuin kukaan ehtii kysyä, mitä tänään syötäisiin.",
     "kortti": {
       "tiedosto": "esittely-antell-kortti.webp",
@@ -553,6 +577,10 @@
     ]
   },
   "baltic-marine": {
+    "haku": {
+      "otsikko": "Laivat, vedenkorkeus ja merisää Home Assistantiin",
+      "kuvaus": "Mikä laiva tuolla menee? Alukset, tuuli, aallot, vedenkorkeus ja sinilevä omalla rannallasi. Maksuton Home Assistant -integraatio."
+    },
     "johdanto": "Laiturilta näkyy laiva. Kortti kertoo sen nimen ja määränpään, mutta myös tuulen, aallot, veden korkeuden ja sinilevätilanteen omalla rannallasi.",
     "kortti": {
       "tiedosto": "esittely-meri-kortti.webp",
@@ -651,6 +679,10 @@
     ]
   },
   "digitraffic": {
+    "haku": {
+      "otsikko": "Liikennehäiriöt ja onnettomuudet Home Assistantiin",
+      "kuvaus": "Lähiteiden onnettomuudet, tietyöt ja suljetut tiet kartalla ja ilmoituksena puhelimeen. Maksuton Home Assistant -integraatio, tiedot Fintrafficilta."
+    },
     "johdanto": "Näet lähiteiden onnettomuudet, tietyöt ja sulut ennen kuin istut autoon. Kartta kertoo missä, lista kertoo mitä.",
     "kortti": {
       "tiedosto": "esittely-tie-kortti.webp",
@@ -737,6 +769,10 @@
     ]
   },
   "srva-finland": {
+    "haku": {
+      "otsikko": "Hirvikolarit kartalla Home Assistantissa: SRVA",
+      "kuvaus": "Missä lähelläsi on sattunut hirvi-, peura- ja villisikakolareita? Kartta, lista ja varoitus hämärän aikaan. Maksuton Home Assistant -integraatio."
+    },
     "johdanto": "Näet, missä lähelläsi on törmätty hirveen, peuraan tai villisikaan, ja saat varoituksen, kun riski hämärässä kasvaa.",
     "kortti": {
       "tiedosto": "esittely-riista-kortti.webp",
@@ -826,6 +862,10 @@
     ]
   },
   "eduskunta": {
+    "haku": {
+      "otsikko": "Kansanedustajien äänestykset Home Assistantiin",
+      "kuvaus": "Miten oma kansanedustajasi äänesti ja oliko hän paikalla? Äänestykset, puheet ja suorat lähetykset. Maksuton Home Assistant -integraatio."
+    },
     "johdanto": "Valitse kansanedustajat, jotka sinua kiinnostavat. Näet, miten he äänestivät, olivatko he paikalla ja mistä he viimeksi puhuivat.",
     "kortti": {
       "tiedosto": "esittely-eduskunta-kortti.webp",
@@ -922,6 +962,10 @@
     ]
   },
   "nimipaivat": {
+    "haku": {
+      "otsikko": "Nimipäivät ja liputuspäivät Home Assistantiin",
+      "kuvaus": "Kenellä on tänään nimipäivä? Suomalaiset, ruotsinkieliset ja lemmikkien nimipäivät sekä liputuspäivät. Maksuton Home Assistant -integraatio."
+    },
     "johdanto": "Päivän ja huomisen nimipäivät, liputuspäivät ja juhlapyhät keittiön näytöllä. Seinäkalenteri, jota ei tarvitse kääntää.",
     "kortti": {
       "tiedosto": "esittely-nimi-kortti.webp",
@@ -1013,6 +1057,10 @@
     ]
   },
   "mroom": {
+    "haku": {
+      "otsikko": "M Room -jonotilanne puhelimeen ja Home Assistantiin",
+      "kuvaus": "Paljonko M Roomissa on jonoa? Odotusaika, parturit ja aukioloajat. Maksuton puhelinsovellus ja Home Assistant -integraatio."
+    },
     "johdanto": "Näet kotoa käsin, montako minuuttia M Roomissa odottaa ja missä lähiliikkeessä pääset tuoliin nopeimmin.",
     "kortti": {
       "tiedosto": "esittely-mroom-kortti.webp",
@@ -1101,6 +1149,10 @@
     ]
   },
   "suomen-ilmatila": {
+    "haku": {
+      "otsikko": "Drone-alueet ja ilmatila Home Assistantiin",
+      "kuvaus": "Voiko tänään lennättää dronea? Rajoitusalueet, tilapäiset rajoitukset ja lähellä lentävät koneet kartalla. Maksuton Home Assistant -integraatio."
+    },
     "johdanto": "Yksi sana kertoo tilanteen: vapaa, huomio tai rajoitettu. Kartalla näet lisäksi, mitkä koneet, helikopterit ja linnut ovat lähellä.",
     "kortti": {
       "tiedosto": "esittely-ilma-kortti.webp",
@@ -1200,6 +1252,10 @@
     ]
   },
   "riihimaki": {
+    "haku": {
+      "otsikko": "Riihimäen kaupunginvaltuusto Home Assistantiin",
+      "kuvaus": "Riihimäen valtuuston kokoukset, esityslistat ja päätökset sekä ilmoitus, kun oma katusi on listalla. Maksuton Home Assistant -integraatio."
+    },
     "johdanto": "Seuraa, mitä Riihimäen kaupunginvaltuusto päättää: seuraava kokous, esityslista selkeänä luettelona ja ilmoitus, kun oma kotikulmasi on esillä.",
     "kortti": {
       "tiedosto": "esittely-riihimaki-kortti.webp",
@@ -1300,6 +1356,10 @@
     ]
   },
   "postin-jakopaivat": {
+    "haku": {
+      "otsikko": "Postin jakopäivät postinumerolla Home Assistantiin",
+      "kuvaus": "Tuleeko tänään postia? Postin jakopäivät postinumerosi mukaan, pakettien seuranta ja muistutus puhelimeen. Maksuton Home Assistant -integraatio."
+    },
     "johdanto": "Posti ei tule enää joka päivä. Kortti kertoo postinumerosi perusteella, minä päivinä laatikolle kannattaa kävellä.",
     "kortti": {
       "tiedosto": "esittely-posti-kortti.webp",
@@ -1382,6 +1442,10 @@
     ]
   },
   "kiertokapula": {
+    "haku": {
+      "otsikko": "Kiertokapulan tyhjennyspäivät Home Assistantiin",
+      "kuvaus": "Milloin roskis tyhjennetään? Kiertokapulan tyhjennyspäivät kalenterissa ja muistutus puhelimeen edellisenä iltana. Maksuton Home Assistant -integraatio."
+    },
     "johdanto": "Näet kotinäytöltä, minä päivänä jäteauto tulee ja mitkä astiat silloin tyhjennetään. Edellisenä iltana saat muistutuksen puhelimeen.",
     "kortti": {
       "tiedosto": "esittely-kiertokapula-yleiskuva.webp",

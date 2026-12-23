@@ -15,7 +15,15 @@ export function paikka({ kerros, kulma }) {
 const kuva = (k, juuri, alt, muut = "") =>
   `<img src="${juuri}kuvat/${k.tiedosto}" alt="${esc(alt)}" width="${k.leveys}" height="${k.korkeus}"${muut}>`;
 
-function sivu({ otsikko, kuvaus, polku, juuri, yritys, skripti = "", sisalto }) {
+const asennus = `<h3>Lisää se aloitusnäytölle</h3>
+        <p><strong>iPhone ja iPad:</strong> avaa sovellus Safarissa ja valitse Jaa → Lisää Koti-valikkoon.</p>
+        <p><strong>Android:</strong> avaa sovellus Chromessa ja valitse Asenna, tai valikosta ⋮ Lisää aloitusnäytölle.</p>`;
+
+/** Hakukoneille: kuka on tekijä ja mitä sivulla on (schema.org). */
+const tekija = (yritys) => ({ "@type": "Organization", "@id": `${yritys.osoite}#kulppalabs`, name: "Kulppa Labs", url: yritys.osoite, logo: `${yritys.osoite}apple-touch-icon.png`, email: yritys.sahkoposti, founder: { "@type": "Person", name: yritys.tekija }, sameAs: [yritys.github, ...yritys.some.map((s) => s.linkki)] });
+const murupolku = (yritys, osat) => ({ "@type": "BreadcrumbList", itemListElement: osat.map(([name, polku], i) => ({ "@type": "ListItem", position: i + 1, name, item: new URL(polku, yritys.osoite).href })) });
+
+function sivu({ otsikko, kuvaus, polku, juuri, yritys, skripti = "", tiedot = [], jako = "jako.jpg", jakoteksti = "Kulppa Labs", sisalto }) {
   const url = new URL(polku, yritys.osoite).href;
   const some = yritys.some.map((s) => `
       <li><a href="${esc(s.linkki)}" title="${esc(s.nimi)}" aria-label="${esc(s.nimi)}" rel="me noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="${s.polku}"/></svg></a></li>`).join("");
@@ -35,15 +43,16 @@ function sivu({ otsikko, kuvaus, polku, juuri, yritys, skripti = "", sisalto }) 
 <meta property="og:title" content="${esc(otsikko)}">
 <meta property="og:description" content="${esc(kuvaus)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${new URL("jako.jpg", yritys.osoite).href}">
+<meta property="og:image" content="${new URL(jako, yritys.osoite).href}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kulppa Labs">
+<meta property="og:image:alt" content="${esc(jakoteksti)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${juuri}logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${juuri}apple-touch-icon.png">
 <link rel="preload" href="${juuri}fontit/montserrat-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${juuri}tyyli.css">${skripti}
+<link rel="stylesheet" href="${juuri}tyyli.css">${skripti}${tiedot.length ? `
+<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": tiedot }).replace(/</g, "\\u003c")}</script>` : ""}
 </head>
 <body>
 <a class="ohita" href="#sisalto">Siirry sisältöön</a>
@@ -85,8 +94,9 @@ export function etusivu({ sovellukset, integraatiot, etusivunKortit }, yritys) {
   const yhteys = `<a class="nappi" href="${esc(yritys.sahkoposti ? `mailto:${yritys.sahkoposti}` : yritys.github)}">Ota yhteyttä</a>`;
   return sivu({
     otsikko: "Kulppa Labs – ohjelmistoja suomalaiseen arkeen",
-    kuvaus: "Home Assistant -integraatioita ja puhelinsovelluksia, jotka kertovat mitä lähellä tapahtuu.",
+    kuvaus: "Maksuttomia Home Assistant -integraatioita ja puhelinsovelluksia Suomeen: ladut, rinteet, lounas, liikenne, posti ja paljon muuta.",
     polku: "", juuri: "./", yritys,
+    tiedot: [{ "@type": "WebSite", name: "Kulppa Labs", url: yritys.osoite, inLanguage: "fi", publisher: { "@id": `${yritys.osoite}#kulppalabs` } }, tekija(yritys)],
     skripti: `\n<script type="module" src="./renkaat.js"></script>`,
     sisalto: `<section class="leveys avaus">
   <div>
@@ -123,7 +133,7 @@ ${etusivunKortit.map((k, i) => `      <div class="kortti k${i + 1}">${kuva(k, ".
       <h2 id="sov-otsikko">Puhelinsovellukset</h2>
       <p>Suoraan puhelimen aloitusnäytölle, ilman sovelluskauppaa.</p>
       <ul class="sovellukset">
-${sovellukset.map((s) => `        <li><a href="${esc(s.linkki)}">Avaa ${esc(s.nimi)}</a><span>${esc(s.lyhyesti)}</span></li>`).join("\n")}
+${sovellukset.map((s) => `        <li><a href="${esc(s.linkki)}">Avaa ${esc(s.nimi)}</a><span>${esc(s.lyhyesti)} · <a class="lue" href="./sovellukset/${s.polku}/" aria-label="Lue lisää: ${esc(s.nimi)}">Lue lisää</a></span></li>`).join("\n")}
       </ul>
     </div>
     <div class="puhelimet" aria-hidden="true">
@@ -161,7 +171,7 @@ export function integraatiosivu({ integraatiot }, yritys, luvut = {}) {
   const yhteensa = Object.values(luvut).reduce((n, l) => n + l.lataukset, 0);
   const uusimmat = Object.values(luvut).reduce((n, l) => n + (l.uusimmanLataukset ?? 0), 0);
   return sivu({
-    otsikko: "Home Assistant -integraatiot – Kulppa Labs",
+    otsikko: "Suomalaiset Home Assistant -integraatiot – Kulppa Labs",
     kuvaus: `${iso(luku(integraatiot.length))} avointa ja maksutonta Home Assistant -integraatiota: rinteet, ladut, lounas, kalastus, liikenne, meri, eduskunta ja muuta.`,
     polku: "home-assistant/", juuri: "../", yritys,
     sisalto: `<div class="leveys integraatiot">
@@ -187,8 +197,13 @@ export function esittelysivu(p, e, yritys, sovellus) {
   const j = "../../";
   const kahvi = yritys.some.find((s) => s.ikoni === "buymeacoffee");
   return sivu({
-    otsikko: `${p.nimi}: ${p.kysymys} – Kulppa Labs`, kuvaus: e.johdanto,
-    polku: `home-assistant/${p.id}/`, juuri: j, yritys,
+    otsikko: e.haku.otsikko, kuvaus: e.haku.kuvaus,
+    polku: `home-assistant/${p.id}/`, juuri: j, yritys, jako: `jako/${p.id}.jpg`, jakoteksti: `${p.nimi}: ${p.kysymys}`,
+    tiedot: [
+      { "@type": "SoftwareApplication", name: p.nimi, description: e.haku.kuvaus, applicationCategory: "HomeAutomationApplication", operatingSystem: "Home Assistant", url: new URL(`home-assistant/${p.id}/`, yritys.osoite).href, image: new URL(`jako/${p.id}.jpg`, yritys.osoite).href, inLanguage: "fi", isAccessibleForFree: true, offers: { "@type": "Offer", price: 0, priceCurrency: "EUR" }, sameAs: p.linkki, author: { "@id": `${yritys.osoite}#kulppalabs` } },
+      tekija(yritys),
+      murupolku(yritys, [["Home Assistant", "home-assistant/"], [p.nimi, `home-assistant/${p.id}/`]]),
+    ],
     sisalto: `<article class="esittelysivu">
   <section class="leveys e-avaus">
     <div>
@@ -231,9 +246,8 @@ ${sovellus ? `    <div class="e-sovellus">
         <h2>Helpoin tapa: avaa se puhelimessa</h2>
         <p>${esc(sovellus.nimi)} on maksuton puhelinsovellus. Et tarvitse Home Assistantia, sovelluskauppaa etkä tunnuksia.</p>
         <a class="nappi" href="${esc(sovellus.linkki)}">Avaa ${esc(sovellus.nimi)}</a>
-        <h3>Lisää se aloitusnäytölle</h3>
-        <p><strong>iPhone ja iPad:</strong> avaa sivu Safarissa ja valitse Jaa → Lisää Koti-valikkoon.</p>
-        <p><strong>Android:</strong> avaa sivu Chromessa ja valitse Asenna, tai valikosta ⋮ Lisää aloitusnäytölle.</p>
+        ${asennus}
+        <p><a href="${j}sovellukset/${sovellus.polku}/">Lue lisää sovelluksesta</a></p>
       </div>
       <div class="puhelin">${kuva(sovellus.kuva, j, `${sovellus.nimi} puhelimessa`, ' loading="lazy"')}</div>
     </div>
@@ -256,10 +270,57 @@ ${e.tietoa.map((t) => `      <div><h2>${esc(t.otsikko)}</h2><p>${esc(t.teksti)}<
   });
 }
 
+/** Puhelinsovelluksen esittely. Tekstit: content/sovellukset.json. */
+export function sovellussivu(s, integraatio, yritys) {
+  const j = "../../", polku = `sovellukset/${s.polku}/`;
+  const kahvi = yritys.some.find((x) => x.ikoni === "buymeacoffee");
+  return sivu({
+    otsikko: s.haku.otsikko, kuvaus: s.haku.kuvaus, polku, juuri: j, yritys, jako: `jako/${s.id}.jpg`, jakoteksti: `${s.nimi}: ${s.kysymys}`,
+    tiedot: [
+      { "@type": "WebApplication", name: s.nimi, description: s.haku.kuvaus, applicationCategory: s.kategoria, operatingSystem: "iOS, Android", browserRequirements: "Selain", url: new URL(polku, yritys.osoite).href, image: new URL(`jako/${s.id}.jpg`, yritys.osoite).href, inLanguage: "fi", isAccessibleForFree: true, offers: { "@type": "Offer", price: 0, priceCurrency: "EUR" }, sameAs: s.linkki, author: { "@id": `${yritys.osoite}#kulppalabs` } },
+      tekija(yritys),
+      murupolku(yritys, [["Kulppa Labs", ""], [s.nimi, polku]]),
+    ],
+    sisalto: `<article class="esittelysivu">
+  <section class="leveys e-avaus sovellusavaus">
+    <div>
+      <a class="takaisin" href="${j}#sovellukset">Kaikki puhelinsovellukset</a>
+      <p class="e-nimi">${esc(s.nimi)}</p>
+      <h1>${esc(s.kysymys)}</h1>
+      <p class="johdanto">${esc(s.johdanto)}</p>
+      <div class="e-napit"><a class="nappi" href="${esc(s.linkki)}">Avaa ${esc(s.nimi)}</a><span>Maksuton, ilman sovelluskauppaa</span></div>
+    </div>
+    <div class="e-kortti">${RENGASTAUSTA}<div class="puhelin">${kuva(s.kuva, j, `${s.nimi} puhelimessa`)}</div></div>
+  </section>
+  <section class="leveys s-sisalto">
+    <h2>Mitä sovellus näyttää</h2>
+    <dl>
+${s.sisalto.map((x) => `      <div><dt>${esc(x.otsikko)}</dt><dd>${esc(x.teksti)}</dd></div>`).join("\n")}
+    </dl>
+  </section>
+  <section class="leveys">
+    <div class="e-kayttoon s-asennus">
+      <h2>Näin saat sen käyttöön</h2>
+      <p>Avaa sovellus puhelimen selaimessa. Se toimii heti, eikä mitään tarvitse ladata.</p>
+      ${asennus}
+      <a class="nappi" href="${esc(s.linkki)}">Avaa ${esc(s.nimi)}</a>${integraatio ? `
+      <p class="e-mika"><strong>Onko sinulla Home Assistant?</strong> Saat samat tiedot myös kodin näytölle ja ilmoituksina puhelimeen. <a href="${j}home-assistant/${integraatio.id}/">Tutustu: ${esc(integraatio.nimi)} Home Assistantiin</a></p>` : ""}
+    </div>
+  </section>
+  <section class="leveys">
+    <div class="tietoa">
+${s.tietoa.map((t) => `      <div><h2>${esc(t.otsikko)}</h2><p>${esc(t.teksti)}</p></div>`).join("\n")}
+    </div>
+    <p class="e-tuki">Kysyttävää tai idea? <a href="mailto:${esc(yritys.sahkoposti)}">Kirjoita Kulppa Labsille</a>. Jos tästä on sinulle iloa, voit <a href="${esc(kahvi.linkki)}">tarjota kahvit</a>.</p>
+  </section>
+</article>`,
+  });
+}
+
 export function infosivu(info, yritys) {
   const johdanto = Object.entries(info.linkit ?? {}).reduce((t, [nimi, osoite]) => t.replace(esc(nimi), () => `<a class="yhdessa" href="${esc(osoite)}">${esc(nimi)}</a>`), esc(info.johdanto));
   return sivu({
-    otsikko: "Info – Kulppa Labs",
+    otsikko: "Info: kuka Kulppa Labsin takana on",
     kuvaus: `Kuka Kulppa Labsin takana on ja miten täällä tehdään ohjelmia. ${info.nimi}.`,
     polku: "info/", juuri: "../", yritys,
     sisalto: `<div class="leveys info">

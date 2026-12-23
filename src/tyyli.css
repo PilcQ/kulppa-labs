@@ -172,6 +172,18 @@ html:not(.js) .piste { pointer-events: none; }
   .e-kenelle { padding-top: 64px; }
 }
 
+.sovellusavaus .e-kortti { padding-bottom: 0; }
+.sovellusavaus .puhelin { position: relative; width: 100%; max-width: 290px; height: 500px; max-height: none; aspect-ratio: auto; border-width: 9px; border-bottom: 0; border-radius: 42px 42px 0 0; }
+.s-sisalto { padding-bottom: 88px; }
+.s-sisalto dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 32px 56px; margin: 32px 0 0; }
+.s-sisalto dt { color: var(--jaa); font: 700 23px/1.25 Montserrat, system-ui, sans-serif; }
+.s-sisalto dd { max-width: 42ch; margin: 8px 0 0; color: var(--himmea); }
+.s-asennus p { max-width: 62ch; margin-top: 10px; }
+.s-asennus h3 { margin-top: 28px; }
+.s-asennus .nappi { margin-top: 28px; }
+.s-asennus .e-mika { margin-top: 32px; }
+.sovellukset .lue { display: inline; min-height: 0; font-size: inherit; font-weight: 500; }
+
 footer { border-top: 1px solid var(--viiva); color: #b9c7d8; font-size: 16px; }
 .alapalkki { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding-block: 24px 32px; }
 .some { display: flex; gap: 4px; margin: 0; padding: 0; list-style: none; }
