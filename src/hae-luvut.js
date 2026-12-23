@@ -40,7 +40,7 @@ for (const p of integraatiot) {
   const tiedot = nimi && (await hae(nimi));
   if (!tiedot) { console.warn(`::warning::${p.nimi}: repoa ei löydy, kortti jää ilman lukuja`); continue; }
   luvut[p.id] = tiivista(tiedot, await julkaisut(nimi));
-  const { tahdet, lataukset, versio } = luvut[p.id];
-  console.log(`${p.nimi}: ${versio ?? "ei julkaisua"}, tähtiä ${tahdet}, latauksia ${lataukset}`);
+  const { tahdet, lataukset, uusimmanLataukset, versio } = luvut[p.id];
+  console.log(`${p.nimi}: ${versio ?? "ei julkaisua"}, tähtiä ${tahdet}, latauksia ${lataukset}, uusimmalla ${uusimmanLataukset}`);
 }
 writeFileSync("content/luvut.json", `${JSON.stringify(luvut, null, 2)}\n`);

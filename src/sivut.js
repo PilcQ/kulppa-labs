@@ -159,6 +159,7 @@ function tahtilinkki(p, l) {
 
 export function integraatiosivu({ integraatiot }, yritys, luvut = {}) {
   const yhteensa = Object.values(luvut).reduce((n, l) => n + l.lataukset, 0);
+  const uusimmat = Object.values(luvut).reduce((n, l) => n + (l.uusimmanLataukset ?? 0), 0);
   return sivu({
     otsikko: "Home Assistant -integraatiot – Kulppa Labs",
     kuvaus: `${iso(luku(integraatiot.length))} avointa ja maksutonta Home Assistant -integraatiota: rinteet, ladut, lounas, kalastus, liikenne, meri, eduskunta ja muuta.`,
@@ -166,7 +167,7 @@ export function integraatiosivu({ integraatiot }, yritys, luvut = {}) {
     sisalto: `<div class="leveys integraatiot">
   <h1>Home Assistant <span class="yhdessa">-integraatiot</span></h1>
   <p class="johdanto">Kaikki ovat avointa lähdekoodia ja maksuttomia. Asennusohje on kunkin integraation GitHub-sivulla.</p>${yhteensa >= RAJAT.lataukset ? `
-  <p class="summa"><strong>${integraatiot.length} integraatiota · yhteensä ${numero(yhteensa)} latausta</strong> Luvut ovat asennuspakettien latauskertoja, eivät käyttäjämääriä.</p>` : ""}
+  <p class="summa"><strong>${integraatiot.length} integraatiota · yhteensä ${numero(yhteensa)} latausta, joista uusimmilla versioilla ${numero(uusimmat)}</strong> Latausmäärissä ovat mukana kaikki versiot, myös päivitykset. Ne eivät siis kerro käyttäjien määrää.</p>` : ""}
   <div class="ruudukko">
 ${integraatiot.map((p, i) => `    <article id="${p.id}">
       <div class="tausta${p.kuva.kuvake ? " kuvake" : ""}">${kuva(p.kuva, "../", p.kuva.kuvake ? "" : `${p.nimi}: kortti Home Assistantissa`, i > 2 ? ' loading="lazy"' : "")}</div>

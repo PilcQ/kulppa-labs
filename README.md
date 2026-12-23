@@ -24,6 +24,7 @@ toisen päälle.
 
 **GitHub-luvut:** integraatiosivun versiot, päivät, tähdet ja lataukset haetaan GitHubista jokaisessa julkaisussa ja kerran
 päivässä (`npm run luvut`). Tähdet näkyvät 10:stä ja lataukset 100:sta ylöspäin; rajat ovat tiedostossa `src/luvut.js`.
+Yhteissumman vieressä on uusimpien versioiden osuus, joka alkaa nollasta, kun integraatiosta julkaistaan uusi versio.
 Kävijän selain ei ota yhteyttä GitHubiin. Jos GitHub ei vastaa, julkaisu keskeytyy ja edellinen sivu jää voimaan. GitHub
 pysäyttää ajastuksen, jos repoon ei tule muutoksia 60 päivään: **Actions → Sivusto → Enable workflow**.
 
