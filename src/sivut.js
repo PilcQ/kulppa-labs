@@ -91,7 +91,7 @@ export function etusivu({ sovellukset, integraatiot, etusivunKortit }, yritys) {
     sisalto: `<section class="leveys avaus">
   <div>
     <h1>Koodia, joka kertoo mitä lähellä tapahtuu</h1>
-    <p class="johdanto">Kulppa Labs tekee Home Assistant <span class="yhdessa">-integraatioita</span> ja puhelinsovelluksia suomalaiseen arkeen. <span class="vain-js">Valitse piste renkaalta.</span></p>
+    <p class="johdanto">Kulppa Labs tekee Home Assistant <span class="yhdessa">-integraatioita</span> ja puhelinsovelluksia suomalaiseen arkeen. Jokainen niistä syntyi omaan tarpeeseen, kun valmista ei ollut. Ehkä sinäkin olet etsinyt samaa. <span class="vain-js">Valitse piste renkaalta.</span></p>
     <div class="esittely" id="esittely" aria-live="polite">
       <div class="esikuva${eka.kuva.kuvake ? " kuvake" : ""}">${kuva(eka.kuva, "./", "")}</div>
       <div>
