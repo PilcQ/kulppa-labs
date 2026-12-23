@@ -289,6 +289,22 @@
         "kerros": 3,
         "kulma": -42
       }
+    },
+    {
+      "id": "kiertokapula",
+      "nimi": "Kiertokapula",
+      "kysymys": "Milloin roskis tyhjennetään?",
+      "teksti": "Kiertokapulan jäteastioiden tyhjennyspäivät kortilla ja kalenterissa sekä muistutus puhelimeen.",
+      "linkki": "https://github.com/PilcQ/ha-kiertokapula",
+      "kuva": {
+        "tiedosto": "kiertokapula.webp",
+        "leveys": 600,
+        "korkeus": 693
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": 102
+      }
     }
   ],
   "etusivunKortit": [
