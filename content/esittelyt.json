@@ -1266,6 +1266,16 @@
     "kuvatOtsikko": "Kaupungin päätökset kotinäytöllä",
     "kuvat": [
       {
+        "otsikko": "Mitä päätettiin?",
+        "teksti": "Kokouksen jälkeen näet jokaisen asian päätöksen ja äänestystuloksen. Napauta, niin luet lisää.",
+        "kuva": {
+          "tiedosto": "esittely-riihimaki-paatos.webp",
+          "leveys": 720,
+          "korkeus": 784,
+          "alt": "Keksitty esimerkki: veroprosentti hyväksyttiin äänestyksessä 25 jaa, 16 ei ja 2 tyhjää."
+        }
+      },
+      {
         "otsikko": "Ketkä päättävät?",
         "teksti": "Paikkajako puolueittain koko valtuustokaudelta.",
         "kuva": {
