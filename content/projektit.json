@@ -273,6 +273,22 @@
         "kerros": 3,
         "kulma": 30
       }
+    },
+    {
+      "id": "postin-jakopaivat",
+      "nimi": "Postin jakopäivät",
+      "kysymys": "Tuleeko tänään postia?",
+      "teksti": "Postin jakopäivät postinumerosi mukaan ja omien pakettien seuranta.",
+      "linkki": "https://github.com/PilcQ/ha-posti-jakopaivat",
+      "kuva": {
+        "tiedosto": "postin-jakopaivat.webp",
+        "leveys": 600,
+        "korkeus": 618
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": -42
+      }
     }
   ],
   "etusivunKortit": [
