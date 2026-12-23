@@ -14,7 +14,8 @@
       "rengas": {
         "kerros": 1,
         "kulma": 90
-      }
+      },
+      "integraatio": "sveitsin-rinteet"
     },
     {
       "id": "antell-lounas-nyt",
@@ -30,7 +31,8 @@
       "rengas": {
         "kerros": 1,
         "kulma": 200
-      }
+      },
+      "integraatio": "antell-lounas"
     },
     {
       "id": "mroom-jono-nyt",
@@ -46,7 +48,8 @@
       "rengas": {
         "kerros": 1,
         "kulma": 140
-      }
+      },
+      "integraatio": "mroom"
     }
   ],
   "integraatiot": [
@@ -90,8 +93,8 @@
       "linkki": "https://github.com/PilcQ/ha-foraging-conditions",
       "kuva": {
         "tiedosto": "foraging.webp",
-        "leveys": 452,
-        "korkeus": 608
+        "leveys": 800,
+        "korkeus": 1336
       },
       "rengas": {
         "kerros": 2,
@@ -154,8 +157,8 @@
       "linkki": "https://github.com/PilcQ/ha-baltic-marine",
       "kuva": {
         "tiedosto": "baltic-marine.webp",
-        "leveys": 440,
-        "korkeus": 607
+        "leveys": 800,
+        "korkeus": 1390
       },
       "rengas": {
         "kerros": 3,
@@ -186,8 +189,8 @@
       "linkki": "https://github.com/PilcQ/ha-srva-finland",
       "kuva": {
         "tiedosto": "srva.webp",
-        "leveys": 492,
-        "korkeus": 850
+        "leveys": 800,
+        "korkeus": 1020
       },
       "rengas": {
         "kerros": 3,

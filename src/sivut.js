@@ -80,7 +80,7 @@ ${sisalto}
 const RENKAAT = `<svg viewBox="-320 -320 640 640" aria-hidden="true"><defs><linearGradient id="vesi" gradientUnits="userSpaceOnUse" x1="80" y1="-300" x2="-80" y2="300"><stop offset="0" stop-color="#00D8C0"/><stop offset="1" stop-color="#00A6FF"/></linearGradient></defs><g fill="none" stroke="url(#vesi)" stroke-linecap="round"><circle r="104" stroke-width="5" stroke-dasharray="520 134" transform="rotate(-30)"/><circle r="190" stroke-width="4" stroke-dasharray="900 120 120 54" transform="rotate(64)"/><circle r="272" stroke-width="3" stroke-dasharray="1180 180 260 89" transform="rotate(-40)"/><circle r="316" stroke-width="1.5" opacity=".35"/></g></svg>`;
 
 export function etusivu({ sovellukset, integraatiot, etusivunKortit }, yritys) {
-  const pisteet = [...sovellukset.map((s) => ({ ...s, linkkiteksti: "Avaa sovellus", sovellus: true })), ...integraatiot.map((i) => ({ ...i, linkkiteksti: "Katso GitHubissa" }))];
+  const pisteet = [...sovellukset.map((s) => ({ ...s, linkkiteksti: "Avaa sovellus", sovellus: true })), ...integraatiot.map((i) => ({ ...i, linkki: `./home-assistant/${i.id}/`, linkkiteksti: "Lue lisää" }))];
   const eka = pisteet[0];
   const yhteys = `<a class="nappi" href="${esc(yritys.sahkoposti ? `mailto:${yritys.sahkoposti}` : yritys.github)}">Ota yhteyttä</a>`;
   return sivu({
@@ -166,14 +166,14 @@ export function integraatiosivu({ integraatiot }, yritys, luvut = {}) {
     polku: "home-assistant/", juuri: "../", yritys,
     sisalto: `<div class="leveys integraatiot">
   <h1>Home Assistant <span class="yhdessa">-integraatiot</span></h1>
-  <p class="johdanto">Kaikki ovat avointa lähdekoodia ja maksuttomia. Asennusohje on kunkin integraation GitHub-sivulla.</p>${yhteensa >= RAJAT.lataukset ? `
+  <p class="johdanto">Kaikki ovat maksuttomia ja avointa lähdekoodia. Avaa esittely, niin näet, mitä integraatio tekee ja miten saat sen käyttöön.</p>${yhteensa >= RAJAT.lataukset ? `
   <p class="summa"><strong>${integraatiot.length} integraatiota · yhteensä ${numero(yhteensa)} latausta, joista uusimmilla versioilla ${numero(uusimmat)}</strong> Latausmäärissä ovat mukana kaikki versiot, myös päivitykset. Ne eivät siis kerro käyttäjien määrää.</p>` : ""}
   <div class="ruudukko">
 ${integraatiot.map((p, i) => `    <article id="${p.id}">
-      <div class="tausta${p.kuva.kuvake ? " kuvake" : ""}">${kuva(p.kuva, "../", p.kuva.kuvake ? "" : `${p.nimi}: kortti Home Assistantissa`, i > 2 ? ' loading="lazy"' : "")}</div>
-      <h2><img src="../kuvat/ikoni-${p.id}.webp" alt="" width="36" height="36"${i > 2 ? ' loading="lazy"' : ""}>${esc(p.nimi)}</h2>
+      <a class="tausta${p.kuva.kuvake ? " kuvake" : ""}" href="./${p.id}/" tabindex="-1" aria-hidden="true">${kuva(p.kuva, "../", "", i > 2 ? ' loading="lazy"' : "")}</a>
+      <h2><img src="../kuvat/ikoni-${p.id}.webp" alt="" width="36" height="36"${i > 2 ? ' loading="lazy"' : ""}><a href="./${p.id}/">${esc(p.nimi)}</a></h2>
       <p><strong>${esc(p.kysymys)}</strong> ${esc(p.teksti)}</p>${tiedot(luvut[p.id])}
-      <div class="linkit"><a href="${esc(p.linkki)}">${esc(p.nimi)} GitHubissa</a>${tahtilinkki(p, luvut[p.id])}</div>
+      <div class="linkit"><a href="./${p.id}/" aria-label="Lue lisää: ${esc(p.nimi)}">Lue lisää</a><a class="kevyt" href="${esc(p.linkki)}" aria-label="${esc(p.nimi)} GitHubissa">GitHub</a>${tahtilinkki(p, luvut[p.id])}</div>
     </article>`).join("\n")}
   </div>
 </div>`,
@@ -183,7 +183,7 @@ ${integraatiot.map((p, i) => `    <article id="${p.id}">
 const RENGASTAUSTA = `<svg class="rengastausta" viewBox="-320 -320 640 640" aria-hidden="true"><g fill="none" stroke="#00D8C0" stroke-linecap="round"><circle r="150" stroke-width="5" stroke-dasharray="760 183" transform="rotate(-30)"/><circle r="230" stroke="#00A6FF" stroke-width="4" stroke-dasharray="1050 160 150 85" transform="rotate(64)"/><circle r="308" stroke-width="3" stroke-dasharray="1380 190 280 85" transform="rotate(-40)"/></g></svg>`;
 
 /** Yhden integraation esittely tavalliselle kävijälle. Tekstit: content/esittelyt.json. */
-export function esittelysivu(p, e, yritys) {
+export function esittelysivu(p, e, yritys, sovellus) {
   const j = "../../";
   const kahvi = yritys.some.find((s) => s.ikoni === "buymeacoffee");
   return sivu({
@@ -196,7 +196,7 @@ export function esittelysivu(p, e, yritys) {
       <p class="e-nimi"><img src="${j}kuvat/ikoni-${p.id}.webp" alt="" width="48" height="48">${esc(p.nimi)}</p>
       <h1>${esc(p.kysymys)}</h1>
       <p class="johdanto">${esc(e.johdanto)}</p>
-      <div class="e-napit"><a class="nappi" href="#kayttoon">Näin saat sen käyttöön</a><span>Maksuton lisäosa Home Assistantiin</span></div>
+      <div class="e-napit"><a class="nappi" href="#kayttoon">Näin saat sen käyttöön</a><span>${sovellus ? "Maksuton, myös suoraan puhelimeen" : "Maksuton lisäosa Home Assistantiin"}</span></div>
     </div>
     <div class="e-kortti">${RENGASTAUSTA}${kuva(e.kortti, j, e.kortti.alt)}</div>
   </section>
@@ -226,8 +226,19 @@ ${e.ilmoitus.viestit.map((v) => `        <div class="e-viesti"><img src="${j}kuv
     </div>
   </section>
   <section class="leveys" id="kayttoon">
-    <div class="e-kayttoon">
-      <h2>Näin saat sen käyttöön</h2>
+${sovellus ? `    <div class="e-sovellus">
+      <div>
+        <h2>Helpoin tapa: avaa se puhelimessa</h2>
+        <p>${esc(sovellus.nimi)} on maksuton puhelinsovellus. Et tarvitse Home Assistantia, sovelluskauppaa etkä tunnuksia.</p>
+        <a class="nappi" href="${esc(sovellus.linkki)}">Avaa ${esc(sovellus.nimi)}</a>
+        <h3>Lisää se aloitusnäytölle</h3>
+        <p><strong>iPhone ja iPad:</strong> avaa sivu Safarissa ja valitse Jaa → Lisää Koti-valikkoon.</p>
+        <p><strong>Android:</strong> avaa sivu Chromessa ja valitse Asenna, tai valikosta ⋮ Lisää aloitusnäytölle.</p>
+      </div>
+      <div class="puhelin">${kuva(sovellus.kuva, j, `${sovellus.nimi} puhelimessa`, ' loading="lazy"')}</div>
+    </div>
+` : ""}    <div class="e-kayttoon">
+      <h2>${sovellus ? "Tai lisää se Home Assistantiin" : "Näin saat sen käyttöön"}</h2>
       <ol>
 ${e.tarvitset.map((t) => `        <li><h3>${esc(t.otsikko)}</h3><p>${esc(t.teksti)}</p></li>`).join("\n")}
       </ol>

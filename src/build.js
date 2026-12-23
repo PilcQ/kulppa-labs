@@ -45,7 +45,7 @@ writeFileSync(`${ULOS}/index.html`, versioi(etusivu(projektit, yritys)));
 writeFileSync(`${ULOS}/home-assistant/index.html`, versioi(integraatiosivu(projektit, yritys, luvut)));
 for (const [id, e] of Object.entries(esittelyt)) {
   mkdirSync(`${ULOS}/home-assistant/${id}`);
-  writeFileSync(`${ULOS}/home-assistant/${id}/index.html`, versioi(esittelysivu(projektit.integraatiot.find((p) => p.id === id), e, yritys)));
+  writeFileSync(`${ULOS}/home-assistant/${id}/index.html`, versioi(esittelysivu(projektit.integraatiot.find((p) => p.id === id), e, yritys, projektit.sovellukset.find((s) => s.integraatio === id))));
 }
 writeFileSync(`${ULOS}/info/index.html`, versioi(infosivu(info, yritys)));
 writeFileSync(`${ULOS}/404.html`, versioi(eiLoydy(yritys)));

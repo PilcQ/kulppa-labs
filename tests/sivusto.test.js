@@ -79,6 +79,18 @@ test("jokaisella integraatiolla on kuvake nimen edessä", () => {
   }
 });
 
+test("jokaisella integraatiolla on esittelysivu, joka mainitsee myös puhelinsovelluksen", () => {
+  const lista = lue("home-assistant/index.html");
+  for (const p of projektit.integraatiot) {
+    const sivu = lue(`home-assistant/${p.id}/index.html`);
+    assert.ok(sivu.includes(p.kysymys) && sivu.includes(`${p.linkki}#`), p.nimi);
+    assert.ok(lista.includes(`href="./${p.id}/"`), p.nimi);
+    const s = projektit.sovellukset.find((x) => x.integraatio === p.id);
+    if (s) assert.ok(sivu.includes(`href="${s.linkki}"`), `${p.nimi}: ${s.nimi}`);
+  }
+  for (const s of projektit.sovellukset) assert.ok(projektit.integraatiot.some((p) => p.id === s.integraatio), s.nimi);
+});
+
 test("lyhyet osoitteet ohjaavat sovelluksiin", () => {
   const oikopolut = JSON.parse(readFileSync("content/oikopolut.json", "utf8"));
   assert.ok(oikopolut.antell);

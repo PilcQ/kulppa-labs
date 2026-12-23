@@ -10,6 +10,7 @@ Kulppa Labsin kotisivut: Home Assistant -integraatiot, puhelinsovellukset sekä 
 |---|---|
 | Integraatiot ja sovellukset (nimi, kysymys, teksti, linkki, kuva) | `content/projektit.json` |
 | Some-linkit, sähköposti, yritysmuoto, Y-tunnus ja sivuston osoite | `content/yritys.json` |
+| Integraatioiden esittelysivut (tekstit, kuvat, ilmoitukset, käyttöönotto) | `content/esittelyt.json` |
 | Info-sivun tekstit ja kuva | `content/info.json` |
 | Lyhyet osoitteet sovelluksiin (`www.kulppalabs.fi/antell/`) | `content/oikopolut.json` |
 | Kuvat (WebP) | `public/kuvat/` |
@@ -19,6 +20,10 @@ Kulppa Labsin kotisivut: Home Assistant -integraatiot, puhelinsovellukset sekä 
 **Uusi integraatio:** lisää kansioon `public/kuvat/` kuva ja kuvake (`ikoni-<id>.webp`, 108 × 108 px) ja projekti tiedostoon `content/projektit.json`. `rengas` kertoo pisteen
 paikan etusivulla: `kerros` on 1–3 (3 on uloin) ja `kulma` asteina (0 = oikealla, 90 = alhaalla). Testi kertoo, jos piste osuu
 toisen päälle.
+
+**Esittelysivu:** jokaisella integraatiolla on oma sivu `/home-assistant/<id>/`. Kirjoita se tavalliselle kävijälle tiedostoon
+`content/esittelyt.json` ja lisää kuvat nimellä `esittely-….webp`. Kuvissa on vain esimerkkitietoja. Jos integraatiolla on
+puhelinsovellus, sovelluksen `integraatio`-kenttä (`content/projektit.json`) tuo sen itsestään kohtaan *Näin saat sen käyttöön*.
 
 **Ota yhteyttä** -nappi avaa sähköpostin, ja osoite näkyy myös alareunassa. Jos `sahkoposti` on tyhjä (`null`), nappi vie GitHubiin. Yritysmuoto ja Y-tunnus näkyvät alareunassa, kun ne on täytetty.
 

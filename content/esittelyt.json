@@ -1,73 +1,1479 @@
 {
+  "sveitsin-rinteet": {
+    "johdanto": "Näet yhdellä silmäyksellä, montako hissiä ja rinnettä Hyvinkään Sveitsissä on auki, mihin asti laskea voi ja millainen keli mäessä on.",
+    "kortti": {
+      "tiedosto": "esittely-sveitsi-kortti.webp",
+      "leveys": 720,
+      "korkeus": 728,
+      "alt": "Sveitsi-kortti: 3 hissiä viidestä ja 4 rinnettä kymmenestä auki, tänään auki 16–20, huomenna jouluaattona suljettu."
+    },
+    "kuvatOtsikko": "Kannattaako lähteä mäkeen?",
+    "kuvat": [
+      {
+        "otsikko": "Hissit ja rinteet",
+        "teksti": "Palkki näyttää, kuinka suuri osa on auki. Lukemat tulevat hiihtokeskuksen omilta sivuilta.",
+        "kuva": {
+          "tiedosto": "esittely-sveitsi-hissit.webp",
+          "leveys": 722,
+          "korkeus": 200,
+          "alt": "Hissit 3/5 ja rinteet 4/10."
+        }
+      },
+      {
+        "otsikko": "Koko viikon aukiolot",
+        "teksti": "Poikkeuspäivät, kuten joulunpyhät, on merkitty pisteellä. Et aja turhaan suljetulle mäelle.",
+        "kuva": {
+          "tiedosto": "esittely-sveitsi-viikko.webp",
+          "leveys": 722,
+          "korkeus": 210,
+          "alt": "Viikon aukiolot keskiviikosta tiistaihin, torstai ja perjantai kiinni."
+        }
+      },
+      {
+        "otsikko": "Sää rinteessä",
+        "teksti": "Lämpötila, tuuli ja sade juuri rinteiden kohdalta. Tiedät, montako kerrosta puet.",
+        "kuva": {
+          "tiedosto": "esittely-sveitsi-saa.webp",
+          "leveys": 722,
+          "korkeus": 216,
+          "alt": "Tuntuu kuin −9 astetta, tuuli 3 metriä sekunnissa, sateen todennäköisyys 60 prosenttia, luonnonlunta 8 senttiä."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Tieto uusista tiedotteista",
+      "teksti": "Kun hiihtokeskus julkaisee tiedotteen, saat sen otsikon puhelimeesi. Napautus avaa koko tiedotteen.",
+      "kello": "15.02",
+      "viestit": [
+        {
+          "otsikko": "Sveitsin hiihtokeskus",
+          "teksti": "Isomäki ja alppimaa auki 16.12."
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Hyvinkään Sveitsissä laskeville",
+      "teksti": "Yhdestä näkymästä selviää:",
+      "lista": [
+        "Hissit",
+        "Rinteet",
+        "Aukioloajat",
+        "Poikkeuspäivät",
+        "Lämpötila",
+        "Tuuli",
+        "Sade",
+        "Lumi"
+      ],
+      "lopuksi": "Pienten laskijoiden vanhemmille, kausikortin haltijoille ja kaikille, jotka miettivät, ehtiikö vielä illaksi mäkeen."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Sen kautta kortti näkyy seinänäytöllä ja ilmoitukset tulevat puhelimeen."
+      },
+      {
+        "otsikko": "Asenna Sveitsin rinteet",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Lisää kortti näkymään",
+        "teksti": "Asetuksia ei ole. Rinteet ja sää näkyvät heti."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-sveitsi-rinteet#asennus",
+    "tietoa": [
+      {
+        "otsikko": "Kuinka tuoreita tiedot ovat?",
+        "teksti": "Hissit ja rinteet tarkistetaan vartin välein, sää puolen tunnin välein. Tieto on niin tuore kuin hiihtokeskuksen sivuilla."
+      },
+      {
+        "otsikko": "Mistä sää tulee?",
+        "teksti": "Ilmatieteen laitoksen ennusteesta. Luonnonlumi mitataan noin viiden kilometrin päässä, joten se ei kerro rinteiden lumesta."
+      },
+      {
+        "otsikko": "Onko tämä hiihtokeskuksen palvelu?",
+        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti."
+      }
+    ]
+  },
+  "jatskiauto": {
+    "johdanto": "Kortti laskee päivät ja lopulta minuutit siihen, kun jäätelöauto pysähtyy omalla pysäkilläsi. Musiikkia ei tarvitse enää kuunnella ikkuna auki.",
+    "kortti": {
+      "tiedosto": "esittely-jatski-kortti.webp",
+      "leveys": 462,
+      "korkeus": 508,
+      "alt": "Vaaleanpunainen jäätelöauto: Eprantie 2, tänään 15:35, saapuu 45 minuutin päästä."
+    },
+    "kuvatOtsikko": "Kuva vaihtuu tilanteen mukaan",
+    "kuvat": [
+      {
+        "otsikko": "Sininen auto on matkalla",
+        "teksti": "Näet, montako päivää seuraavaan käyntiin on, ja myös sitä seuraavan kerran.",
+        "kuva": {
+          "tiedosto": "esittely-jatski-tulossa.webp",
+          "leveys": 462,
+          "korkeus": 508,
+          "alt": "Sininen jäätelöauto: 6 päivän päästä, keskiviikkona 14.4. kello 15:35."
+        }
+      },
+      {
+        "otsikko": "Talvella auto nukkuu",
+        "teksti": "Silloin kortti kertoo, että auto ei liikennöi, ja odottaa kevättä kanssasi.",
+        "kuva": {
+          "tiedosto": "esittely-jatski-talvi.webp",
+          "leveys": 462,
+          "korkeus": 508,
+          "alt": "Lumen peittämä jäätelöauto: talvitauolla, palataan keväällä."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Ehdit etsiä lompakon",
+      "teksti": "Aamulla kello 8 tulee tieto, jos auto käy tänään. Toinen ilmoitus tulee varttia ennen, ja aikaa voi muuttaa.",
+      "kello": "15.20",
+      "viestit": [
+        {
+          "otsikko": "Jätskiauto tulossa!",
+          "teksti": "Eprantie 2 klo 15:35"
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Kaikille, joiden kadulla auto pysähtyy",
+      "teksti": "Valitset oman pysäkkisi postinumeron perusteella. Voit seurata useaa:",
+      "lista": [
+        "Koti",
+        "Mökki",
+        "Mummola"
+      ],
+      "lopuksi": "Käynnit näkyvät myös Home Assistantin kalenterissa."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Jätskiauto on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna Jätskiauto",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Anna postinumero",
+        "teksti": "Valitse listasta pysäkkisi ja lisää kortti näkymään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-jatskiauto#asennus",
+    "tietoa": [
+      {
+        "otsikko": "Näkeekö tästä, missä auto on nyt?",
+        "teksti": "Ei. Ajat tulevat reitin aikataulusta, joten auto voi tulla hieman etuajassa tai myöhässä."
+      },
+      {
+        "otsikko": "Milloin auto taas liikkuu?",
+        "teksti": "Kausi alkaa keväällä. Talvella kortti näyttää, että auto on tauolla."
+      },
+      {
+        "otsikko": "Onko tämä Jätskiauton palvelu?",
+        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti, joka lukee Jätskiauton julkista reittiaikataulua."
+      }
+    ]
+  },
+  "foraging-conditions": {
+    "johdanto": "Saat metsän kelistä arvosanan nollasta sataan: erikseen kantarelleille, tateille, rouskuille, mustikoille ja muille. Lähdet metsään silloin, kun siellä todennäköisimmin on jotain.",
+    "kortti": {
+      "tiedosto": "esittely-metsa-kortti.webp",
+      "leveys": 800,
+      "korkeus": 915,
+      "alt": "Kotimetsä-kortti: kantarelli 84, tatit 67, syyssienet 18, rouskut 52, mustikka 73, sato 2 vuorokauden päästä."
+    },
+    "kuvatOtsikko": "Sää kertoo, milloin kannattaa lähteä",
+    "kuvat": [
+      {
+        "otsikko": "Jokaiselle lajille oma arvosana",
+        "teksti": "Mitä pidempi vihreä palkki, sitä parempi keli. Alla näkyy viikon paras päivä.",
+        "kuva": {
+          "tiedosto": "esittely-metsa-kantarelli.webp",
+          "leveys": 800,
+          "korkeus": 282,
+          "alt": "Kantarelli 84, paras lauantai 22.8. Tatit 67, paras maanantai 24.8."
+        }
+      },
+      {
+        "otsikko": "Kahden viikon sateet",
+        "teksti": "Sienet nousevat noin kymmenen päivää kunnon sateen jälkeen. Kortti laskee päivät puolestasi.",
+        "kuva": {
+          "tiedosto": "esittely-metsa-sade.webp",
+          "leveys": 800,
+          "korkeus": 170,
+          "alt": "Pylväskuva sateesta 14 vuorokauden ajalta."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Aamulla tieto hyvästä kelistä",
+      "teksti": "Viesti tulee kello 8, kun jonkin lajin arvosana nousee vähintään 70:een. Rajaa ja kellonaikaa voi muuttaa.",
+      "kello": "8.00",
+      "viestit": [
+        {
+          "otsikko": "Hyvä keli metsässä",
+          "teksti": "Kotimetsä: Kantarelli 84, Mustikka 73"
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Sienestäjille ja marjastajille",
+      "teksti": "Mukana ovat:",
+      "lista": [
+        "Kantarelli",
+        "Tatit",
+        "Syyssienet",
+        "Rouskut",
+        "Huhtasieni",
+        "Mustikka",
+        "Puolukka",
+        "Lakka"
+      ],
+      "lopuksi": "Voit lisätä monta metsää, esimerkiksi kodin ja mökin lähellä."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Foraging Conditions on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna Foraging Conditions",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Merkitse metsäsi kartalle",
+        "teksti": "Valitse lajit, jotka sinua kiinnostavat, ja lisää kortti näkymään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-foraging-conditions#installation",
+    "tietoa": [
+      {
+        "otsikko": "Löydänkö varmasti sieniä?",
+        "teksti": "Et. Arvosana kertoo, onko sää ollut suotuisa. Paikat pitää edelleen tietää itse."
+      },
+      {
+        "otsikko": "Mihin arvosana perustuu?",
+        "teksti": "Sateeseen, maan lämpöön ja hallaan. Suomessa käytetään Ilmatieteen laitoksen mittauksia ja Open-Meteon säätietoja."
+      },
+      {
+        "otsikko": "Muista turvallisuus",
+        "teksti": "Syö vain sieniä, jotka tunnistat varmasti. Huhtasienen aikaan metsässä kasvaa myös myrkyllinen korvasieni."
+      }
+    ]
+  },
   "suomen-hiihtoladut": {
     "johdanto": "Näet yhdellä silmäyksellä, mitkä lähiladut ovat auki, milloin ne on viimeksi ajettu ja paljonko lunta on. Kun oma latusi kunnostetaan, puhelin kertoo sen.",
-    "kortti": { "tiedosto": "esittely-ladut-kortti.webp", "leveys": 840, "korkeus": 910, "alt": "Lähiladut-kortti: kolme latua, joista yksi on kunnostettu, yksi avoinna ja yksi suljettu. Pakkasta 9 astetta, lunta 6 senttiä." },
+    "kortti": {
+      "tiedosto": "esittely-ladut-kortti.webp",
+      "leveys": 840,
+      "korkeus": 910,
+      "alt": "Lähiladut-kortti: kolme latua, joista yksi on kunnostettu, yksi avoinna ja yksi suljettu. Pakkasta 9 astetta, lunta 6 senttiä."
+    },
     "kuvatOtsikko": "Suksille vai ei? Kortti kertoo",
     "kuvat": [
-      { "otsikko": "Vihreä: latu on juuri ajettu", "teksti": "Latu on kunnostettu viimeisen vuorokauden aikana. Näet myös pituuden, hiihtotyylin, valaistuksen ja ladun pitäjän viestit, kuten valojen kellonajat.", "kuva": { "tiedosto": "esittely-ladut-kunnostettu.webp", "leveys": 808, "korkeus": 322, "alt": "Puijon ensilumenlatu, kunnostettu 2 tuntia sitten, 1,5 km, perinteinen ja vapaa, valaistu, kunto hyvä." } },
-      { "otsikko": "Sininen: latu on auki", "teksti": "Hiihtämään pääsee, mutta kunnostuksesta on jo aikaa. Kortti kertoo, kuinka paljon.", "kuva": { "tiedosto": "esittely-ladut-avoinna.webp", "leveys": 808, "korkeus": 173, "alt": "Malmin lentokentän latu, avoinna, kunnostettu 1 päivä sitten, 5,1 km, kunto tyydyttävä." } },
-      { "otsikko": "Punainen: latu on kiinni", "teksti": "Ei turhaa ajomatkaa suljetulle ladulle.", "kuva": { "tiedosto": "esittely-ladut-suljettu.webp", "leveys": 808, "korkeus": 172, "alt": "Ylä-Antikkala, suljettu, kunnostettu 11 päivää sitten, 3,2 km." } }
+      {
+        "otsikko": "Vihreä: latu on juuri ajettu",
+        "teksti": "Latu on kunnostettu viimeisen vuorokauden aikana. Näet myös pituuden, hiihtotyylin, valaistuksen ja ladun pitäjän viestit, kuten valojen kellonajat.",
+        "kuva": {
+          "tiedosto": "esittely-ladut-kunnostettu.webp",
+          "leveys": 808,
+          "korkeus": 322,
+          "alt": "Puijon ensilumenlatu, kunnostettu 2 tuntia sitten, 1,5 km, perinteinen ja vapaa, valaistu, kunto hyvä."
+        }
+      },
+      {
+        "otsikko": "Sininen: latu on auki",
+        "teksti": "Hiihtämään pääsee, mutta kunnostuksesta on jo aikaa. Kortti kertoo, kuinka paljon.",
+        "kuva": {
+          "tiedosto": "esittely-ladut-avoinna.webp",
+          "leveys": 808,
+          "korkeus": 173,
+          "alt": "Malmin lentokentän latu, avoinna, kunnostettu 1 päivä sitten, 5,1 km, kunto tyydyttävä."
+        }
+      },
+      {
+        "otsikko": "Punainen: latu on kiinni",
+        "teksti": "Ei turhaa ajomatkaa suljetulle ladulle.",
+        "kuva": {
+          "tiedosto": "esittely-ladut-suljettu.webp",
+          "leveys": 808,
+          "korkeus": 172,
+          "alt": "Ylä-Antikkala, suljettu, kunnostettu 11 päivää sitten, 3,2 km."
+        }
+      }
     ],
     "ilmoitus": {
       "otsikko": "Puhelin kertoo, kun latu on ajettu",
       "teksti": "Valitset ladut, joista haluat tiedon. Ilmoitus tulee, kun latu avataan tai kunnostetaan. Keväthangille saat halutessasi myös aamuisen varoituksen, jos aurinko polttaa tavallista enemmän.",
       "kello": "6.47",
       "viestit": [
-        { "otsikko": "Latu kunnostettu", "teksti": "Paloheinä 5 km kunnostettu klo 6.45" },
-        { "otsikko": "Latu auki", "teksti": "Riuttan kuntorata, tykkilatu auki, −4 °C" }
+        {
+          "otsikko": "Latu kunnostettu",
+          "teksti": "Paloheinä 5 km kunnostettu klo 6.45"
+        },
+        {
+          "otsikko": "Latu auki",
+          "teksti": "Riuttan kuntorata, tykkilatu auki, −4 °C"
+        }
       ]
     },
     "kenelle": {
       "otsikko": "Löytyykö oma latusi?",
       "teksti": "Mukana on noin 50 kuntaa ja hiihtokeskusta. Tässä niistä osa:",
-      "lista": ["Helsinki", "Espoo", "Vantaa", "Tuusula", "Vihti", "Hyvinkää", "Riihimäki", "Jyväskylä", "Kuopio", "Joensuu", "Mikkeli", "Kouvola", "Oulu", "Rovaniemi", "Ruka", "Vuokatti"],
+      "lista": [
+        "Helsinki",
+        "Espoo",
+        "Vantaa",
+        "Tuusula",
+        "Vihti",
+        "Hyvinkää",
+        "Riihimäki",
+        "Jyväskylä",
+        "Kuopio",
+        "Joensuu",
+        "Mikkeli",
+        "Kouvola",
+        "Oulu",
+        "Rovaniemi",
+        "Ruka",
+        "Vuokatti"
+      ],
       "lopuksi": "Puuttuuko omasi? Kerro siitä, niin katsotaan, saako tiedot mukaan."
     },
     "tarvitset": [
-      { "otsikko": "Home Assistant kotona", "teksti": "Hiihtoladut on lisäosa siihen, ei erillinen sovellus." },
-      { "otsikko": "Asenna Suomen hiihtoladut", "teksti": "Se löytyy Home Assistantin Marketplacesta. Tunnuksia ei tarvita." },
-      { "otsikko": "Valitse kunta ja ladut", "teksti": "Rastita ne ladut, joilla oikeasti käyt, ja lisää kortti näkymääsi." }
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Hiihtoladut on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna Suomen hiihtoladut",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Valitse kunta ja ladut",
+        "teksti": "Rastita ne ladut, joilla oikeasti käyt, ja lisää kortti näkymääsi."
+      }
     ],
     "ohje": "https://github.com/PilcQ/ha-suomen-hiihtoladut#installation",
     "tietoa": [
-      { "otsikko": "Mistä tiedot tulevat?", "teksti": "Kuntien ja hiihtokeskusten omista latupalveluista. Sää ja lumensyvyys tulevat Ilmatieteen laitokselta." },
-      { "otsikko": "Kuinka tuoreita ne ovat?", "teksti": "Tiedot haetaan puolen tunnin välein. Latu on kuitenkin vain niin ajan tasalla kuin sen ylläpitäjä sen ilmoittaa." },
-      { "otsikko": "Kuka tämän on tehnyt?", "teksti": "Kulppa Labs, harrasteena. Kunnat ja hiihtokeskukset eivät ole mukana projektissa." }
+      {
+        "otsikko": "Mistä tiedot tulevat?",
+        "teksti": "Kuntien ja hiihtokeskusten omista latupalveluista. Sää ja lumensyvyys tulevat Ilmatieteen laitokselta."
+      },
+      {
+        "otsikko": "Kuinka tuoreita ne ovat?",
+        "teksti": "Tiedot haetaan puolen tunnin välein. Latu on kuitenkin vain niin ajan tasalla kuin sen ylläpitäjä sen ilmoittaa."
+      },
+      {
+        "otsikko": "Kuka tämän on tehnyt?",
+        "teksti": "Kulppa Labs, harrasteena. Kunnat ja hiihtokeskukset eivät ole mukana projektissa."
+      }
+    ]
+  },
+  "kalavahti": {
+    "johdanto": "Näet omalle kalapaikallesi, mitkä lajit ovat tänään rauhoitettuja, mitkä ovat alamitat ja mihin aikaan kala todennäköisimmin syö.",
+    "kortti": {
+      "tiedosto": "esittely-kala-kortti.webp",
+      "leveys": 900,
+      "korkeus": 715,
+      "alt": "Mökki-kortti: syönti-indeksi 72, erinomainen, paras aika kello 21. Alla tänään rauhoitetut lajit."
+    },
+    "kuvatOtsikko": "Säännöt ja syönti samassa näkymässä",
+    "kuvat": [
+      {
+        "otsikko": "Milloin kala syö?",
+        "teksti": "Arvio perustuu ilmanpaineeseen, tuuleen, valoon, kuuhun ja veden lämpöön. Pylväät näyttävät seuraavat kaksi vuorokautta.",
+        "kuva": {
+          "tiedosto": "esittely-kala-syonti.webp",
+          "leveys": 900,
+          "korkeus": 307,
+          "alt": "Syönti-indeksi 72, paras aika kello 21, tunnittainen pylväskuva."
+        }
+      },
+      {
+        "otsikko": "Mitä saa pitää?",
+        "teksti": "Tänään rauhoitetut lajit ja päivä, johon asti rauhoitus kestää.",
+        "kuva": {
+          "tiedosto": "esittely-kala-rauhoitus.webp",
+          "leveys": 900,
+          "korkeus": 309,
+          "alt": "Rauhoitettu tänään: ankerias, harjus, nahkiainen ja rasvaevällinen taimen."
+        }
+      },
+      {
+        "otsikko": "Riittääkö mitta?",
+        "teksti": "Alamitat lajeittain, ilman että etsit niitä kännykällä märin käsin.",
+        "kuva": {
+          "tiedosto": "esittely-kala-alamitat.webp",
+          "leveys": 900,
+          "korkeus": 350,
+          "alt": "Alamitat: harjus 35, järvilohi 60, kuha 42, lohi 60 ja taimen 60 senttiä."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Tieto, kun sääntö vaihtuu",
+      "teksti": "Saat aamulla viestin, kun jonkin lajin rauhoitus alkaa tai päättyy omalla kalapaikallasi.",
+      "kello": "8.00",
+      "viestit": [
+        {
+          "otsikko": "Mökki",
+          "teksti": "Rauhoitus päättyi: Harjus"
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Järville, joille ja merelle",
+      "teksti": "Paikan voi hakea nimellä lähes 30 000 järvestä tai merkitä kartalle:",
+      "lista": [
+        "Kotijärvi",
+        "Mökkiranta",
+        "Joki",
+        "Meri"
+      ],
+      "lopuksi": "Jokaiselle paikalle tulee oma kortti ja sen vesistön säännöt."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Kalavahti on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna Kalavahti",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Valitse kalapaikka",
+        "teksti": "Hae järvi nimellä tai merkitse paikka kartalle ja lisää kortti näkymään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-kalavahti#asennus",
+    "tietoa": [
+      {
+        "otsikko": "Voinko luottaa sääntöihin?",
+        "teksti": "Kortti näyttää valtakunnalliset vähimmäissäännöt. Alueelliset rajoitukset voivat olla tiukempia, joten tarkista ne aina osoitteesta kalastusrajoitus.fi."
+      },
+      {
+        "otsikko": "Mistä tiedot tulevat?",
+        "teksti": "Suomenkalat.fi:stä, Kalastusrajoitus.fi:stä, Suomen ympäristökeskukselta ja Open-Meteosta."
+      },
+      {
+        "otsikko": "Takaako indeksi saaliin?",
+        "teksti": "Ei. Se on nyrkkisääntö, joka auttaa valitsemaan kellonajan."
+      }
+    ]
+  },
+  "antell-lounas": {
+    "johdanto": "Päivän lounaslista hintoineen ja lisukkeineen valmiina, ennen kuin kukaan ehtii kysyä, mitä tänään syötäisiin.",
+    "kortti": {
+      "tiedosto": "esittely-antell-kortti.webp",
+      "leveys": 800,
+      "korkeus": 1098,
+      "alt": "Antell Akavatalon lounaskortti: pääruoat, lisukkeet, jälkiruoat, hinta 13,90 euroa ja viikon päivät."
+    },
+    "kuvatOtsikko": "Lista, hinta ja viikko samassa",
+    "kuvat": [
+      {
+        "otsikko": "Ruoat ja ruokavaliot",
+        "teksti": "Kirjaimista näet, onko ruoka esimerkiksi laktoositon, maidoton tai gluteeniton. Kasvisruoat erottuvat vihreällä.",
+        "kuva": {
+          "tiedosto": "esittely-antell-ruoat.webp",
+          "leveys": 800,
+          "korkeus": 271,
+          "alt": "Pääruoat: riistapyöryköitä, lohipastaa ja itse tehtyjä kukkakaaliwingsejä ruokavaliomerkintöineen."
+        }
+      },
+      {
+        "otsikko": "Kurkista loppuviikkoon",
+        "teksti": "Napauta päivää, niin näet sen listan. Lohikeittopäivä ei pääse yllättämään.",
+        "kuva": {
+          "tiedosto": "esittely-antell-viikko.webp",
+          "leveys": 800,
+          "korkeus": 188,
+          "alt": "Viikon 51 päivät maanantaista perjantaihin."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Lounaslista puhelimeen kello 11",
+      "teksti": "Viesti tulee vain, kun olet töissä. Kotipäivinä, viikonloppuina ja lomalla puhelin on hiljaa.",
+      "kello": "11.00",
+      "viestit": [
+        {
+          "otsikko": "Lounas tänään – Antell Akavatalo",
+          "teksti": "Riistapyöryköitä, Lohipastaa, Itte tehtyjä kukkakaaliwingsejä. Hinta: 13,90 €"
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Antellin lounasravintoloissa syöville",
+      "teksti": "Valitset kaupungin ja ravintolan. Kortti kertoo:",
+      "lista": [
+        "Pääruoat",
+        "Lisukkeet",
+        "Jälkiruoat",
+        "Hinta",
+        "Lounasaika",
+        "Ruokavaliot"
+      ],
+      "lopuksi": "Voit seurata useaa ravintolaa."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Sen kautta kortti näkyy seinänäytöllä ja ilmoitukset tulevat puhelimeen."
+      },
+      {
+        "otsikko": "Asenna Antell lounaslista",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Valitse ravintola",
+        "teksti": "Valitse ensin kaupunki ja sitten ravintola. Lisää lopuksi kortti näkymään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-antell-lounas#asennus",
+    "tietoa": [
+      {
+        "otsikko": "Mistä lista tulee?",
+        "teksti": "Antellin omilta verkkosivuilta. Jos ravintola muuttaa listaa, muutos näkyy myös täällä."
+      },
+      {
+        "otsikko": "Entä allergiat?",
+        "teksti": "Merkinnät ovat samat kuin Antellin listalla. Jos sinulla on allergia, varmista asia aina ravintolasta."
+      },
+      {
+        "otsikko": "Onko tämä Antellin palvelu?",
+        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti."
+      }
+    ]
+  },
+  "baltic-marine": {
+    "johdanto": "Laiturilta näkyy laiva. Kortti kertoo sen nimen ja määränpään, mutta myös tuulen, aallot, veden korkeuden ja sinilevätilanteen omalla rannallasi.",
+    "kortti": {
+      "tiedosto": "esittely-meri-kortti.webp",
+      "leveys": 800,
+      "korkeus": 838,
+      "alt": "Mökki-kortti: veneilykeli tuulinen, tuuli 7,2 metriä sekunnissa, aallot 0,6 metriä, vesi 16,2 astetta, seuraava ohittaja Viking Grace 5 minuutin päästä."
+    },
+    "kuvatOtsikko": "Mitä vesillä tapahtuu juuri nyt?",
+    "kuvat": [
+      {
+        "otsikko": "Kuka sieltä tulee?",
+        "teksti": "Seuraavaksi ohittavan aluksen nimi, tyyppi, nopeus ja määränpää sekä minuutit ohitukseen.",
+        "kuva": {
+          "tiedosto": "esittely-meri-ohittaja.webp",
+          "leveys": 806,
+          "korkeus": 226,
+          "alt": "Seuraava ohittaja Viking Grace, matkustaja-alus, 5 minuutin päästä."
+        }
+      },
+      {
+        "otsikko": "Pysyykö laituri kuivana?",
+        "teksti": "Vedenkorkeus nyt ja ennuste lähipäiville. Punainen viiva on oman laiturisi kansi.",
+        "kuva": {
+          "tiedosto": "esittely-meri-laituri.webp",
+          "leveys": 800,
+          "korkeus": 320,
+          "alt": "Vedenkorkeus plus 23 senttiä, laituri 57 senttiä veden yläpuolella, sinilevää vähän."
+        }
+      },
+      {
+        "otsikko": "Lähialueen alukset kartalla",
+        "teksti": "Laivat, veneet, hinaajat ja luotsit liikkuvat kartalla. Napauta alusta, niin näet lisää.",
+        "kuva": {
+          "tiedosto": "esittely-meri-kartta.webp",
+          "leveys": 900,
+          "korkeus": 591,
+          "alt": "Kartta Helsingin edustalta, alusten merkit saaristossa ja satamassa."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Kun jotain kiinnostavaa on tulossa",
+      "teksti": "Viesti laivasta, joka tulee lähelle, tai vedestä, joka uhkaa nousta laiturille. Voit rajata, millaisista aluksista haluat kuulla.",
+      "kello": "18.24",
+      "viestit": [
+        {
+          "otsikko": "Viking Grace",
+          "teksti": "Mökki: 1.1 km, 12.3 kn → FI TKU"
+        },
+        {
+          "otsikko": "Vesi nousee lähelle laituria",
+          "teksti": "Laiturin kansi on nyt 24 cm vedenpinnan yläpuolella."
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Mökille, laiturille ja veneeseen",
+      "teksti": "Toimii Suomen vesillä ja lähimerillä:",
+      "lista": [
+        "Suomenlahti",
+        "Saaristomeri",
+        "Ahvenanmaa",
+        "Pohjanlahti",
+        "Järvet"
+      ],
+      "lopuksi": "Voit lisätä useita paikkoja, esimerkiksi mökin ja kotisataman. Järvillä näytetään tietoja sen mukaan, mitä sieltä mitataan."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Baltic Marine on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna Baltic Marine",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Merkitse rantasi kartalle",
+        "teksti": "Halutessasi mittaa, montako senttiä laituri on nyt vedestä."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-baltic-marine#-installation",
+    "tietoa": [
+      {
+        "otsikko": "Voinko navigoida tällä?",
+        "teksti": "Et. Tarkista aina virallinen merisää ja varoitukset ennen lähtöä."
+      },
+      {
+        "otsikko": "Näkyvätkö kaikki veneet?",
+        "teksti": "Vain ne, jotka lähettävät sijaintinsa. Pienissä veneissä lähetintä ei usein ole."
+      },
+      {
+        "otsikko": "Mistä tiedot tulevat?",
+        "teksti": "Fintrafficin, Ilmatieteen laitoksen ja Suomen ympäristökeskuksen avoimesta datasta sekä Ruotsin ja Viron mittausasemilta."
+      }
+    ]
+  },
+  "digitraffic": {
+    "johdanto": "Näet lähiteiden onnettomuudet, tietyöt ja sulut ennen kuin istut autoon. Kartta kertoo missä, lista kertoo mitä.",
+    "kortti": {
+      "tiedosto": "esittely-tie-kortti.webp",
+      "leveys": 600,
+      "korkeus": 680,
+      "alt": "Liikenne kotona -kortti: kartta Riihimäen seudulta ja lista häiriöistä, 1 onnettomuus, 1 sulku ja 4 muuta."
+    },
+    "kuvatOtsikko": "Ennen kuin lähdet ajamaan",
+    "kuvat": [
+      {
+        "otsikko": "Häiriöt kartalla",
+        "teksti": "Punainen on onnettomuus, oranssi suljettu tie tai kaista, keltainen muu häiriö. Katkoviiva rajaa valitsemasi alueen.",
+        "kuva": {
+          "tiedosto": "esittely-tie-kartta.webp",
+          "leveys": 600,
+          "korkeus": 300,
+          "alt": "Kuvitteellinen kartta, jossa häiriöt on merkitty värillisin kuvakkein."
+        }
+      },
+      {
+        "otsikko": "Lähin ensin",
+        "teksti": "Napauta riviä, niin näet tarkemman paikan, arvioidun keston ja mahdollisen kiertotien.",
+        "kuva": {
+          "tiedosto": "esittely-tie-lista.webp",
+          "leveys": 600,
+          "korkeus": 290,
+          "alt": "Onnettomuus Hämeenlinnanväylällä 4,2 kilometrin päässä, kaista suljettu Hausjärvellä, tietyö Hyvinkäällä ja huono keli Hausjärvellä."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Tieto onnettomuudesta heti",
+      "teksti": "Saat viestin, kun alueellesi tulee uusi liikennetiedote. Oletuksena vain onnettomuuksista, mutta voit valita muutkin.",
+      "kello": "16.05",
+      "viestit": [
+        {
+          "otsikko": "Tie 3, eli Hämeenlinnanväylä, Riihimäki",
+          "teksti": "Koti: 4.2 km · Onnettomuus · Ajokaista suljettu liikenteeltä"
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Työmatkalaisille ja mökkiläisille",
+      "teksti": "Valitse alue kartalta tai seuraa tiettyjä teitä. Mukana ovat:",
+      "lista": [
+        "Onnettomuudet",
+        "Suljetut tiet",
+        "Tietyöt",
+        "Eläimet tiellä",
+        "Huono keli",
+        "Lautat",
+        "Ruuhkat"
+      ],
+      "lopuksi": "Toimii koko Suomessa. Kodille, työpaikalle ja mökille voi tehdä omat kortit."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Digitraffic on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna Digitraffic Traffic Messages",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Valitse alue",
+        "teksti": "Valmiina on 20 kilometriä kodin ympäriltä. Lisää sitten kortti näkymään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-digitraffic#installation",
+    "tietoa": [
+      {
+        "otsikko": "Mistä tiedot tulevat?",
+        "teksti": "Fintrafficin liikennetiedotteista. Tämä ei ole Fintrafficin oma palvelu."
+      },
+      {
+        "otsikko": "Kuinka nopeasti häiriö näkyy?",
+        "teksti": "Tiedotteet tarkistetaan viiden minuutin välein. Väliä voi muuttaa."
+      },
+      {
+        "otsikko": "Näkyvätkö kaikki ruuhkat?",
+        "teksti": "Vain ne, joista on tehty tiedote. Tavallinen aamuruuhka ei yleensä näy."
+      }
+    ]
+  },
+  "srva-finland": {
+    "johdanto": "Näet, missä lähelläsi on törmätty hirveen, peuraan tai villisikaan, ja saat varoituksen, kun riski hämärässä kasvaa.",
+    "kortti": {
+      "tiedosto": "esittely-riista-kortti.webp",
+      "leveys": 800,
+      "korkeus": 1020,
+      "alt": "Mökki-kortti: kohonnut riski, 3 riistaonnettomuutta viikossa ja 11 kuukaudessa, viimeisin hirvikolari 3,4 kilometrin päässä."
+    },
+    "kuvatOtsikko": "Tunne kotiteidesi riskipaikat",
+    "kuvat": [
+      {
+        "otsikko": "Missä on sattunut?",
+        "teksti": "Jokaisella eläinlajilla on oma merkkinsä. Kartalta näet, mille tieosuuksille kolarit kasautuvat.",
+        "kuva": {
+          "tiedosto": "esittely-riista-kartta.webp",
+          "leveys": 703,
+          "korkeus": 406,
+          "alt": "Esimerkkikartta Jyväskylän seudulta, johon on merkitty hirvi-, peura- ja villisikakolareita."
+        }
+      },
+      {
+        "otsikko": "Mitä ja milloin?",
+        "teksti": "Listassa ovat laji, etäisyys ja aika. Tien nimenkin saa näkyviin.",
+        "kuva": {
+          "tiedosto": "esittely-riista-lista.webp",
+          "leveys": 800,
+          "korkeus": 511,
+          "alt": "Viimeisimmät onnettomuudet: hirvi, valkohäntäpeura, metsäkauris, valkohäntäpeura ja villisika."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Muistutus ennen ajoa",
+      "teksti": "Viesti uudesta kolarista lähellä tai muistutus ennen työmatkaa, jos viikon aikana on sattunut useita.",
+      "kello": "6.45",
+      "viestit": [
+        {
+          "otsikko": "Varo eläimiä tiellä",
+          "teksti": "Lähialueen riistaonnettomuudet viikon aikana: 3. Viimeisin: Hirvi (kolari) – 3,4 km."
+        },
+        {
+          "otsikko": "Riistaonnettomuus lähellä",
+          "teksti": "Hirvi (kolari) – 3,4 km, Esimerkkitie 12"
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Hämärässä ajaville",
+      "teksti": "Valitset alueen ja lajit, joita seuraat:",
+      "lista": [
+        "Hirvi",
+        "Valkohäntäpeura",
+        "Metsäkauris",
+        "Kuusipeura",
+        "Metsäpeura",
+        "Villisika"
+      ],
+      "lopuksi": "Toimii koko Suomessa. Voit seurata erikseen kotia ja mökkiä."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "SRVA Finland on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna SRVA Finland",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Merkitse alue kartalle",
+        "teksti": "Valmiina on 15 kilometriä kodin ympäriltä. Lisää sitten kortti näkymään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-srva-finland#installation",
+    "tietoa": [
+      {
+        "otsikko": "Mitä SRVA tarkoittaa?",
+        "teksti": "Suurriistavirka-apua. Metsästäjät auttavat poliisia, kun iso eläin on loukkaantunut tai jäänyt auton alle, ja kirjaavat tapauksen."
+      },
+      {
+        "otsikko": "Kuinka nopeasti kolari näkyy?",
+        "teksti": "Yleensä tunnissa tai parissa. Tiedot tulevat Suomen riistakeskuksen avoimesta datasta."
+      },
+      {
+        "otsikko": "Onko tie turvallinen, jos riski on normaali?",
+        "teksti": "Ei välttämättä. Eläin voi tulla tielle milloin vain, joten seuraa aina myös tienreunoja."
+      }
+    ]
+  },
+  "eduskunta": {
+    "johdanto": "Valitse kansanedustajat, jotka sinua kiinnostavat. Näet, miten he äänestivät, olivatko he paikalla ja mistä he viimeksi puhuivat.",
+    "kortti": {
+      "tiedosto": "esittely-eduskunta-kortti.webp",
+      "leveys": 840,
+      "korkeus": 1004,
+      "alt": "Esimerkkikortti keksitystä kansanedustajasta Matti Meikäläisestä: äänesti jaa, läsnäolo 91,4 prosenttia, valiokunnat."
+    },
+    "kuvatOtsikko": "Eduskunta ilman, että etsit tietoa itse",
+    "kuvat": [
+      {
+        "otsikko": "Pintaa syvemmälle",
+        "teksti": "Avaa rivi, niin näet aloitteet, sidonnaisuudet, vaalirahoituksen ja lobbausyhteydenotot.",
+        "kuva": {
+          "tiedosto": "esittely-eduskunta-taustat.webp",
+          "leveys": 840,
+          "korkeus": 394,
+          "alt": "Avattavat rivit: aloitteet ja kysymykset, tausta, sidonnaisuudet, vaalirahoitus ja lobbausyhteydenotot."
+        }
+      },
+      {
+        "otsikko": "Miten koko sali äänesti?",
+        "teksti": "Viimeisin äänestystulos ja jokaisen ryhmän kanta väreinä. Tauolla näet, milloin istunnot jatkuvat.",
+        "kuva": {
+          "tiedosto": "esittely-eduskunta-sali.webp",
+          "leveys": 840,
+          "korkeus": 998,
+          "alt": "Eduskunnan salikortti: joulutauko, viimeisin äänestys 97–84 hyväksytty, ryhmien kannat."
+        }
+      },
+      {
+        "otsikko": "Suora lähetys kotinäytöllä",
+        "teksti": "Istunto käynnistyy kortista, ja näet, kuka puhuu ja mistä asiasta.",
+        "kuva": {
+          "tiedosto": "esittely-eduskunta-tv.webp",
+          "leveys": 840,
+          "korkeus": 878,
+          "alt": "Eduskunta TV -kortti: suora lähetys täysistunnosta ja puhujan nimi."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Kuulet äänestyksestä heti",
+      "teksti": "Valitset, haluatko tiedon kaikista äänestyksistä vai vain silloin, kun edustajasi äänestää ryhmänsä linjaa vastaan. Tiedon saa myös puheenvuoroista ja lähetyksistä.",
+      "kello": "10.35",
+      "viestit": [
+        {
+          "otsikko": "Matti Meikäläinen äänesti Jaa",
+          "teksti": "Tulos 123–64, hyväksytty. Äänesti ryhmänsä linjan mukaan."
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Äänestäjille, puolueesta riippumatta",
+      "teksti": "Voit seurata ketä tahansa istuvaa kansanedustajaa. Kortti kertoo:",
+      "lista": [
+        "Äänestykset",
+        "Läsnäolot",
+        "Puheenvuorot",
+        "Aloitteet",
+        "Valiokunnat",
+        "Sidonnaisuudet",
+        "Vaalirahoitus"
+      ],
+      "lopuksi": "Tiedot näytetään kaikista samalla tavalla, ilman arvioita."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Eduskunta on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna Eduskunta",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Valitse edustajat",
+        "teksti": "Kirjoita nimi ja valitse listasta. Lisää sitten kortti näkymään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-eduskunta#installation",
+    "tietoa": [
+      {
+        "otsikko": "Mistä tiedot tulevat?",
+        "teksti": "Eduskunnan avoimesta datasta, avoimuusrekisteristä ja vaalirahoituksen valvonnasta. Kaikki on julkista tietoa."
+      },
+      {
+        "otsikko": "Miksi edustaja on merkitty poissa olevaksi?",
+        "teksti": "Syy voi olla työmatka, sairaus tai valiokuntatehtävä. Kortti näyttää syyn, jos eduskunta on ilmoittanut sen."
+      },
+      {
+        "otsikko": "Onko tämä eduskunnan palvelu?",
+        "teksti": "Ei. Tämä on Kulppa Labsin harrasteprojekti. Kuvien Matti Meikäläinen ja luvut ovat esimerkkejä."
+      }
+    ]
+  },
+  "nimipaivat": {
+    "johdanto": "Päivän ja huomisen nimipäivät, liputuspäivät ja juhlapyhät keittiön näytöllä. Seinäkalenteri, jota ei tarvitse kääntää.",
+    "kortti": {
+      "tiedosto": "esittely-nimi-kortti.webp",
+      "leveys": 800,
+      "korkeus": 772,
+      "alt": "Nimipäivät 6.12.2026: Niko, Niilo, Niklas ja muita, huomenna Sampsa. Itsenäisyyspäivä."
+    },
+    "kuvatOtsikko": "Muutakin kuin tavallinen nimipäiväkalenteri",
+    "kuvat": [
+      {
+        "otsikko": "Kaikkien nimet, koiraa myöten",
+        "teksti": "Suomalaisten nimien lisäksi voit valita ruotsinkieliset, saamelaiset ja ortodoksiset nimet sekä koirat, kissat ja hevoset.",
+        "kuva": {
+          "tiedosto": "esittely-nimi-kalenterit.webp",
+          "leveys": 796,
+          "korkeus": 596,
+          "alt": "Tumma kortti 18.12.: nimipäivät kahdeksasta kalenterista, mukana koirat, kissat ja hevoset."
+        }
+      },
+      {
+        "otsikko": "Liputuspäivät",
+        "teksti": "Lippu kortissa kertoo, että salkoon on asiaa.",
+        "kuva": {
+          "tiedosto": "esittely-nimi-liputus.webp",
+          "leveys": 810,
+          "korkeus": 98,
+          "alt": "Lipun kuva ja teksti Itsenäisyyspäivä."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Et unohda anopin nimipäivää",
+      "teksti": "Kirjoita nimet, jotka haluat muistaa. Saat viestin samana päivänä, edellisenä päivänä tai molempina.",
+      "kello": "8.00",
+      "viestit": [
+        {
+          "otsikko": "Nimipäivämuistutus",
+          "teksti": "Huomenna on nimipäivä: Sampsa"
+        },
+        {
+          "otsikko": "Liputuspäivä",
+          "teksti": "Tänään liputetaan: Itsenäisyyspäivä"
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Jokaiseen kotiin",
+      "teksti": "Valitse yksi kalenteri tai vaikka kaikki:",
+      "lista": [
+        "Suomalainen",
+        "Suomenruotsalainen",
+        "Saamelainen",
+        "Ortodoksinen",
+        "Historiallinen",
+        "Koirat",
+        "Kissat",
+        "Hevoset"
+      ],
+      "lopuksi": "Kortti vaihtaa päivän itse keskiyöllä."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Nimipäivät on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Pyydä maksuton avain",
+        "teksti": "Nimipäivät omistaa Helsingin yliopiston almanakkatoimisto. Se lähettää sinulle henkilökohtaisen avaimen sähköpostilla."
+      },
+      {
+        "otsikko": "Asenna Nimipäivät",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Syötä avain, valitse kalenterit ja lisää kortti."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-nimipaivat#asennus",
+    "tietoa": [
+      {
+        "otsikko": "Miksi tarvitaan avain?",
+        "teksti": "Nimipäiväluettelot ovat almanakkatoimiston omia. Kotikäytössä avain on maksuton."
+      },
+      {
+        "otsikko": "Ovatko nimet viralliset?",
+        "teksti": "Kyllä. Ne tulevat suoraan almanakkatoimistolta."
+      },
+      {
+        "otsikko": "Voiko avaimen antaa kaverille?",
+        "teksti": "Ei. Jokainen koti pyytää oman avaimen."
+      }
+    ]
+  },
+  "mroom": {
+    "johdanto": "Näet kotoa käsin, montako minuuttia M Roomissa odottaa ja missä lähiliikkeessä pääset tuoliin nopeimmin.",
+    "kortti": {
+      "tiedosto": "esittely-mroom-kortti.webp",
+      "leveys": 840,
+      "korkeus": 990,
+      "alt": "M Room -kortti: Hyvinkää 12 minuuttia, Riihimäki 137 minuuttia, Järvenpää jono täynnä, Kerava 35 minuuttia."
+    },
+    "kuvatOtsikko": "Väri kertoo, kannattaako lähteä",
+    "kuvat": [
+      {
+        "otsikko": "Vihreä: lähde nyt",
+        "teksti": "Lyhin jono on merkitty valmiiksi. Näet myös, montako parturia on töissä, ja pääset liittymään jonoon.",
+        "kuva": {
+          "tiedosto": "esittely-mroom-lyhin.webp",
+          "leveys": 775,
+          "korkeus": 267,
+          "alt": "Hyvinkää, Uudenmaankatu: lyhin jono, odotus 12 minuuttia."
+        }
+      },
+      {
+        "otsikko": "Punainen: juo vielä kahvit",
+        "teksti": "Kun odotusta on yli kaksi tuntia, naapurikaupungin liike voi olla nopeampi.",
+        "kuva": {
+          "tiedosto": "esittely-mroom-pitka.webp",
+          "leveys": 775,
+          "korkeus": 189,
+          "alt": "Riihimäki, Keskuskatu: odotus 137 minuuttia, 7 jonossa."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Viesti, kun jono on lyhyt",
+      "teksti": "Saat tiedon, kun odotus putoaa valitsemasi rajan alle ja olet lähellä. Toinen muistutus kertoo, kun edellisestä leikkuusta on viisi viikkoa.",
+      "kello": "16.12",
+      "viestit": [
+        {
+          "otsikko": "Nyt ei ole jonoa",
+          "teksti": "Hyvinkää, Uudenmaankatu: odotus 8 min"
+        },
+        {
+          "otsikko": "Parturin aika",
+          "teksti": "Edellisestä käynnistä on 36 päivää. Hyvinkää, Uudenmaankatu: odotus 12 min."
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "M Roomin asiakkaille",
+      "teksti": "Valitset yhden tai useamman liikkeen. Jokaisesta näet:",
+      "lista": [
+        "Odotusaika",
+        "Jono",
+        "Parturit",
+        "Aukioloajat",
+        "Etäisyys"
+      ],
+      "lopuksi": "Lähin liike on ylimpänä. Järjestyksen voi vaihtaa lyhimmän odotuksen mukaan."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Sen kautta kortti näkyy seinänäytöllä ja ilmoitukset tulevat puhelimeen."
+      },
+      {
+        "otsikko": "Asenna M Room",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Valitse liikkeet",
+        "teksti": "Valitse ne, joissa voisit käydä, ja lisää kortti näkymään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-mroom#asennus",
+    "tietoa": [
+      {
+        "otsikko": "Varaako tämä ajan?",
+        "teksti": "Ei. M Roomissa ei ole ajanvarausta. Kortin linkistä pääset liittymään jonoon M Roomin omassa palvelussa."
+      },
+      {
+        "otsikko": "Kuinka tuore jonotieto on?",
+        "teksti": "Se päivittyy minuutin välein, kun liike on auki. Odotusaika on M Roomin oma arvio."
+      },
+      {
+        "otsikko": "Onko tämä M Roomin palvelu?",
+        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti."
+      }
+    ]
+  },
+  "suomen-ilmatila": {
+    "johdanto": "Yksi sana kertoo tilanteen: vapaa, huomio tai rajoitettu. Kartalla näet lisäksi, mitkä koneet, helikopterit ja linnut ovat lähellä.",
+    "kortti": {
+      "tiedosto": "esittely-ilma-kortti.webp",
+      "leveys": 900,
+      "korkeus": 912,
+      "alt": "Ilmatila-kortti: tila huomio, kartta Helsingistä, jossa rajoitusalueita, lentokoneita ja lintuhavaintoja."
+    },
+    "kuvatOtsikko": "Mitä pään yläpuolella tapahtuu?",
+    "kuvat": [
+      {
+        "otsikko": "Tila yhdellä silmäyksellä",
+        "teksti": "Näet, mikä alue rajoittaa lennättämistä, kuinka lähellä se on ja mihin asti se on voimassa.",
+        "kuva": {
+          "tiedosto": "esittely-ilma-tila.webp",
+          "leveys": 900,
+          "korkeus": 253,
+          "alt": "Tila huomio: tilapäinen rajoitusalue 24.12.2026 kello 18 asti."
+        }
+      },
+      {
+        "otsikko": "Mikä kone tuo on?",
+        "teksti": "Koneen tunnus, tyyppi, korkeus ja reitti. Helikopterit on merkitty erikseen.",
+        "kuva": {
+          "tiedosto": "esittely-ilma-koneet.webp",
+          "leveys": 900,
+          "korkeus": 330,
+          "alt": "Lista lähellä lentävistä koneista: helikopteri 5,5 kilometrin päässä ja kaksi reittikonetta."
+        }
+      },
+      {
+        "otsikko": "Lähialueen lintuhavainnot",
+        "teksti": "Halutessasi näet, mitä lajeja lähellä on viime päivinä havaittu.",
+        "kuva": {
+          "tiedosto": "esittely-ilma-linnut.webp",
+          "leveys": 900,
+          "korkeus": 467,
+          "alt": "Lintuhavainnot: laulujoutsen, tilhi, merikotka ja käpytikka."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Tieto, kun jokin muuttuu",
+      "teksti": "Voit saada viestin rajoituksesta kotisi kohdalla, matalalla lentävästä helikopterista tai uudesta lintulajista.",
+      "kello": "12.40",
+      "viestit": [
+        {
+          "otsikko": "Ilmatilarajoitus voimassa",
+          "teksti": "Sijainnissa on nyt voimassa rajoitus: EFR90 Tilapäinen rajoitusalue. Lennättäminen vaatii luvan."
+        },
+        {
+          "otsikko": "Kone lähellä",
+          "teksti": "FHM10 (AIRBUS HELICOPTERS H-145), 350 m, 3.0 km Koti-sijainnista."
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Lennättäjille ja taivaan tarkkailijoille",
+      "teksti": "Valitset itse, mitä seuraat:",
+      "lista": [
+        "Drone-alueet",
+        "Kieltoalueet",
+        "Tilapäiset rajoitukset",
+        "Lentokoneet",
+        "Helikopterit",
+        "Linnut"
+      ],
+      "lopuksi": "Toimii koko Suomessa. Kodille ja mökille voi tehdä omat kortit."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Suomen ilmatila on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna Suomen ilmatila",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Merkitse paikka kartalle",
+        "teksti": "Lisää kortti näkymään. Lintuhavaintoihin tarvitset maksuttoman avaimen laji.fi:stä."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-fi-airspace#installation",
+    "tietoa": [
+      {
+        "otsikko": "Riittääkö tämä ennen lennätystä?",
+        "teksti": "Ei. Tieto on suuntaa antava. Tarkista aina Fintrafficin ja Traficomin viralliset tiedot ennen lentoa."
+      },
+      {
+        "otsikko": "Mistä tiedot tulevat?",
+        "teksti": "Rajoitukset Traficomilta ja Fintrafficilta, koneet adsb.fi-verkosta ja linnut laji.fi:stä."
+      },
+      {
+        "otsikko": "Näkyvätkö kaikki koneet?",
+        "teksti": "Eivät. Osa koneista ei lähetä sijaintiaan, eikä vastaanottimia ole joka paikassa."
+      }
+    ]
+  },
+  "riihimaki": {
+    "johdanto": "Seuraa, mitä Riihimäen kaupunginvaltuusto päättää: seuraava kokous, esityslista selkeänä luettelona ja ilmoitus, kun oma kotikulmasi on esillä.",
+    "kortti": {
+      "tiedosto": "esittely-riihimaki-kortti.webp",
+      "leveys": 720,
+      "korkeus": 815,
+      "alt": "Riihimäki-kortti: seuraava valtuusto maanantaina 1.2. kello 18 ja esityslistan asiat."
+    },
+    "kuvatOtsikko": "Kaupungin päätökset kotinäytöllä",
+    "kuvat": [
+      {
+        "otsikko": "Ketkä päättävät?",
+        "teksti": "Paikkajako puolueittain koko valtuustokaudelta.",
+        "kuva": {
+          "tiedosto": "esittely-riihimaki-paikat.webp",
+          "leveys": 720,
+          "korkeus": 254,
+          "alt": "Valtuustoryhmät: SDP 14, Kokoomus 11, Vasemmistoliitto 7, Vihreät 3, Perussuomalaiset 3, Kristillisdemokraatit 3 ja Keskusta 2 paikkaa."
+        }
+      },
+      {
+        "otsikko": "Mitä he lupasivat?",
+        "teksti": "Jokaisesta valtuutetusta näet yhteystiedot ja äänimäärän sekä vaalilupaukset, jos hän on antanut ne vaalikoneeseen.",
+        "kuva": {
+          "tiedosto": "esittely-riihimaki-valtuutettu.webp",
+          "leveys": 900,
+          "korkeus": 488,
+          "alt": "Keksitty esimerkkivaltuutettu Esimerkki Aino ja hänen kolme vaalilupaustaan."
+        }
+      },
+      {
+        "otsikko": "Kokous suorana",
+        "teksti": "Kun lähetys alkaa, kortissa on nappi, josta pääset katsomaan.",
+        "kuva": {
+          "tiedosto": "esittely-riihimaki-live.webp",
+          "leveys": 446,
+          "korkeus": 216,
+          "alt": "Kortti lähetyksen aikana: live-merkki ja nappi Katso suoraa lähetystä."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Kun oma katusi on listalla",
+      "teksti": "Kirjoita sanat, joita haluat seurata: asuinalue, koulu tai katu. Saat viestin, kun sana on esityslistalla.",
+      "kello": "9.14",
+      "viestit": [
+        {
+          "otsikko": "Kaupunginvaltuusto: «koulu»",
+          "teksti": "§ 3 Esimerkkikoulun peruskorjaus"
+        },
+        {
+          "otsikko": "Riihimäki: suora lähetys",
+          "teksti": "Kaupunginvaltuuston kokous"
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Riihimäkeläisille",
+      "teksti": "Valtuuston lisäksi voit seurata lautakuntia. Mukana ovat:",
+      "lista": [
+        "Kokoukset",
+        "Esityslistat",
+        "Päätökset",
+        "Valtuutetut",
+        "Tallenteet",
+        "Kaupunginhallitus",
+        "Lautakunnat"
+      ],
+      "lopuksi": "Toimii vain Riihimäellä. Kiinnostaisiko sama omassa kunnassasi? Kerro siitä."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Riihimäki on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna Riihimäki",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Kirjoita omat avainsanasi",
+        "teksti": "Valitse seurattavat lautakunnat ja lisää kortti näkymään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-riihimaki#asennus-marketplacesta",
+    "tietoa": [
+      {
+        "otsikko": "Mistä tiedot tulevat?",
+        "teksti": "Kaupungin omista julkaisuista, oikeusministeriön vaalituloksista ja Ylen vaalikoneesta. Kaikki on julkista tietoa."
+      },
+      {
+        "otsikko": "Milloin esityslista ilmestyy?",
+        "teksti": "Yleensä noin viikkoa ennen kokousta. Kortti näyttää sen, kun kaupunki on julkaissut sen."
+      },
+      {
+        "otsikko": "Onko tämä kaupungin palvelu?",
+        "teksti": "Ei. Tämä on Kulppa Labsin harrasteprojekti. Kuvien valtuutetut ja asiat ovat esimerkkejä."
+      }
+    ]
+  },
+  "postin-jakopaivat": {
+    "johdanto": "Posti ei tule enää joka päivä. Kortti kertoo postinumerosi perusteella, minä päivinä laatikolle kannattaa kävellä.",
+    "kortti": {
+      "tiedosto": "esittely-posti-kortti.webp",
+      "leveys": 796,
+      "korkeus": 526,
+      "alt": "Postin jakopäivät -kortti: seuraava jakopäivä tänään keskiviikkona 23.12.2026, jakopäivät merkitty kalenteriin."
+    },
+    "kuvatOtsikko": "Kirjeet ja paketit samassa näkymässä",
+    "kuvat": [
+      {
+        "otsikko": "Jakopäivät listana",
+        "teksti": "Seuraavat noin kaksi viikkoa, jos lista sopii sinulle kalenteria paremmin.",
+        "kuva": {
+          "tiedosto": "esittely-posti-lista.webp",
+          "leveys": 796,
+          "korkeus": 456,
+          "alt": "Lista kuudesta seuraavasta jakopäivästä."
+        }
+      },
+      {
+        "otsikko": "Missä pakettini on?",
+        "teksti": "Lisää seurantakoodi ja anna paketille nimi. Näet, milloin se on noudettavissa ja mihin asti.",
+        "kuva": {
+          "tiedosto": "esittely-posti-paketit.webp",
+          "leveys": 796,
+          "korkeus": 534,
+          "alt": "Kolme pakettia: joululahja noudettavissa, talvikengät kuljetuksessa ja yksi ilman seurantatietoja."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Muistutus jakopäivästä",
+      "teksti": "Viesti tulee joko jakopäivän aamuna tai edellisenä päivänä. Kellonajan valitset itse.",
+      "kello": "7.30",
+      "viestit": [
+        {
+          "otsikko": "Posti",
+          "teksti": "Posti jaetaan tänään."
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Kaikille, joilla on postilaatikko",
+      "teksti": "Toimii koko Suomessa postinumerolla. Voit seurata useaa osoitetta:",
+      "lista": [
+        "Koti",
+        "Mökki",
+        "Vanhempien talo"
+      ],
+      "lopuksi": "Kätevä myös silloin, kun haet naapurin postin loman aikana."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Postin jakopäivät on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna Postin jakopäivät",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Anna postinumero",
+        "teksti": "Lisää kortti näkymään. Pakettien seurannan voi ottaa käyttöön asetuksista."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-posti-jakopaivat#asennus",
+    "tietoa": [
+      {
+        "otsikko": "Mistä jakopäivät tulevat?",
+        "teksti": "Postin omasta palvelusta. Poikkeukset näkyvät silloin, kun Posti ilmoittaa ne."
+      },
+      {
+        "otsikko": "Näkeekö joku pakettini?",
+        "teksti": "Seurantakoodit tallentuvat omaan Home Assistantiisi. Ne näkyvät kaikille, jotka näkevät kortin kotonasi."
+      },
+      {
+        "otsikko": "Onko tämä Postin palvelu?",
+        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti."
+      }
     ]
   },
   "kiertokapula": {
     "johdanto": "Näet kotinäytöltä, minä päivänä jäteauto tulee ja mitkä astiat silloin tyhjennetään. Edellisenä iltana saat muistutuksen puhelimeen.",
-    "kortti": { "tiedosto": "esittely-kiertokapula-yleiskuva.webp", "leveys": 756, "korkeus": 828, "alt": "Jätehuolto-kortti: seuraava tyhjennys tiistaina 29.12.2026, biojäte ja sekajäte. Alla muovipakkaukset ja kartonki." },
+    "kortti": {
+      "tiedosto": "esittely-kiertokapula-yleiskuva.webp",
+      "leveys": 756,
+      "korkeus": 828,
+      "alt": "Jätehuolto-kortti: seuraava tyhjennys tiistaina 29.12.2026, biojäte ja sekajäte. Alla muovipakkaukset ja kartonki."
+    },
     "kuvatOtsikko": "Valitse näkymä, joka sopii teille",
     "kuvat": [
-      { "otsikko": "Koko kuukausi kerralla", "teksti": "Kalenterista näet, mille päiville tyhjennykset osuvat. Jokaisella jätelajilla on oma värinsä ja merkkinsä.", "kuva": { "tiedosto": "esittely-kiertokapula-kalenteri.webp", "leveys": 756, "korkeus": 860, "alt": "Joulukuun 2026 kalenteri, johon on merkitty tyhjennyspäivät 1., 11. ja 29.12." } },
-      { "otsikko": "Lista tulevista tyhjennyksistä", "teksti": "Kätevä, kun mietit, täyttyykö astia ennen seuraavaa kertaa.", "kuva": { "tiedosto": "esittely-kiertokapula-lista.webp", "leveys": 756, "korkeus": 558, "alt": "Lista neljästä seuraavasta tyhjennyksestä ja siitä, montako päivää niihin on." } },
-      { "otsikko": "Vain seuraava kerta", "teksti": "Yksi rivi riittää, jos näytöllä on jo paljon muuta.", "kuva": { "tiedosto": "esittely-kiertokapula-tiivis.webp", "leveys": 756, "korkeus": 136, "alt": "Biojäte ja sekajäte, tiistai 29.12.2026, 6 päivän päästä." } }
+      {
+        "otsikko": "Koko kuukausi kerralla",
+        "teksti": "Kalenterista näet, mille päiville tyhjennykset osuvat. Jokaisella jätelajilla on oma värinsä ja merkkinsä.",
+        "kuva": {
+          "tiedosto": "esittely-kiertokapula-kalenteri.webp",
+          "leveys": 756,
+          "korkeus": 860,
+          "alt": "Joulukuun 2026 kalenteri, johon on merkitty tyhjennyspäivät 1., 11. ja 29.12."
+        }
+      },
+      {
+        "otsikko": "Lista tulevista tyhjennyksistä",
+        "teksti": "Kätevä, kun mietit, täyttyykö astia ennen seuraavaa kertaa.",
+        "kuva": {
+          "tiedosto": "esittely-kiertokapula-lista.webp",
+          "leveys": 756,
+          "korkeus": 558,
+          "alt": "Lista neljästä seuraavasta tyhjennyksestä ja siitä, montako päivää niihin on."
+        }
+      },
+      {
+        "otsikko": "Vain seuraava kerta",
+        "teksti": "Yksi rivi riittää, jos näytöllä on jo paljon muuta.",
+        "kuva": {
+          "tiedosto": "esittely-kiertokapula-tiivis.webp",
+          "leveys": 756,
+          "korkeus": 136,
+          "alt": "Biojäte ja sekajäte, tiistai 29.12.2026, 6 päivän päästä."
+        }
+      }
     ],
     "ilmoitus": {
       "otsikko": "Muistutus, kun astia pitää viedä tien varteen",
       "teksti": "Viesti kertoo, mitkä astiat tyhjennetään. Se tulee edellisenä päivänä kello 18, tai silloin kun itse haluat.",
       "kello": "18.00",
       "viestit": [
-        { "otsikko": "Jäteastian tyhjennys", "teksti": "Huomenna tyhjennetään: Biojäte 140 l, Sekajäte 240 l" }
+        {
+          "otsikko": "Jäteastian tyhjennys",
+          "teksti": "Huomenna tyhjennetään: Biojäte 140 l, Sekajäte 240 l"
+        }
       ]
     },
     "kenelle": {
       "otsikko": "Kiertokapulan asiakkaille",
       "teksti": "Mukana ovat kaikki astiat, jotka näkyvät omassa asiakasnetissäsi:",
-      "lista": ["Sekajäte", "Biojäte", "Kartonki", "Muovi", "Lasi", "Metalli"],
+      "lista": [
+        "Sekajäte",
+        "Biojäte",
+        "Kartonki",
+        "Muovi",
+        "Lasi",
+        "Metalli"
+      ],
       "lopuksi": "Näet myös, jos tyhjennys on jäänyt väliin tai keskeytetty. Tyhjennyksen hinnankin saa näkyviin."
     },
     "tarvitset": [
-      { "otsikko": "Home Assistant kotona", "teksti": "Kiertokapula on lisäosa siihen, ei erillinen sovellus." },
-      { "otsikko": "Tunnukset Kiertokapulan asiakasnettiin", "teksti": "Ne luodaan asiakasnetissä. Tarvitset asiakasnumeron ja laskun numeron, jotka ovat viimeisimmässä laskussasi." },
-      { "otsikko": "Asenna ja kirjaudu", "teksti": "Astiat löytyvät itsestään. Lisää sitten kortti näkymääsi." }
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Kiertokapula on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Tunnukset Kiertokapulan asiakasnettiin",
+        "teksti": "Ne luodaan asiakasnetissä. Tarvitset asiakasnumeron ja laskun numeron, jotka ovat viimeisimmässä laskussasi."
+      },
+      {
+        "otsikko": "Asenna ja kirjaudu",
+        "teksti": "Astiat löytyvät itsestään. Lisää sitten kortti näkymääsi."
+      }
     ],
     "ohje": "https://github.com/PilcQ/ha-kiertokapula#asennus",
     "tietoa": [
-      { "otsikko": "Mihin salasanani menee?", "teksti": "Se tallentuu vain omaan Home Assistantiisi ja lähetetään vain Kiertokapulan asiakasnettiin. Kulppa Labs ei näe sitä." },
-      { "otsikko": "Voiko tällä tilata tai perua?", "teksti": "Ei. Integraatio vain lukee tietoja, joten se ei voi muuttaa sopimustasi vahingossakaan." },
-      { "otsikko": "Onko tämä Kiertokapulan palvelu?", "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti, eikä Kiertokapula Oy tue sitä." }
+      {
+        "otsikko": "Mihin salasanani menee?",
+        "teksti": "Se tallentuu vain omaan Home Assistantiisi ja lähetetään vain Kiertokapulan asiakasnettiin. Kulppa Labs ei näe sitä."
+      },
+      {
+        "otsikko": "Voiko tällä tilata tai perua?",
+        "teksti": "Ei. Integraatio vain lukee tietoja, joten se ei voi muuttaa sopimustasi vahingossakaan."
+      },
+      {
+        "otsikko": "Onko tämä Kiertokapulan palvelu?",
+        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti, eikä Kiertokapula Oy tue sitä."
+      }
     ]
   }
 }
