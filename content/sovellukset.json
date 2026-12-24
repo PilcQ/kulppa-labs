@@ -302,12 +302,12 @@
       },
       {
         "otsikko": "Penkkisynttärit",
-        "teksti": "Kun ensimmäisestä kirjauksestasi on kulunut vuosi, on Penkkisynttärien 🎂 aika. Merkin saa penkkitreenistä synttäripäivänä tai kuutena seuraavana päivänä, ja uudelleen joka vuosi. Samalla näet, paljonko olet treenannut, nostanut ja kehittynyt, ja voit jakaa sen kuvana.",
+        "teksti": "Kun ensimmäisestä kirjauksestasi on kulunut vuosi, on Penkkisynttärien 🎂 aika. Merkin saa penkkitreenistä synttäripäivänä tai kuutena seuraavana päivänä, ja uudelleen joka vuosi. Samalla näet, paljonko olet treenannut, nostanut ja kehittynyt sekä montako huoltoa ja aerobista olet tehnyt. Yhteenvedon voi jakaa kuvana.",
         "kuva": {
           "tiedosto": "penkista-penkkisynttarit.webp",
           "leveys": 540,
           "korkeus": 960,
-          "alt": "Penkkisynttärit: 1 vuosi täynnä, 250 160 kg nostettu penkistä, 106 treeniä ja arvioitu maksimi +9,5 kg"
+          "alt": "Penkkisynttärit: 1 vuosi täynnä, 250 160 kg nostettu penkistä, 106 treeniä, arvioitu maksimi +9,5 kg, 48 välipäivän huoltoa ja 37 aerobista"
         },
         "kapea": true
       },
