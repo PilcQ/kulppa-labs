@@ -61,7 +61,11 @@
       },
       {
         "otsikko": "Koko viikko",
-        "teksti": "Napauta päivää, niin näet sen lounaan."
+        "teksti": "Napauta päivää, niin näet sen lounaan. Lounaattomana päivänä näet listan seuraavan lounaspäivän."
+      },
+      {
+        "otsikko": "Lähin ravintola",
+        "teksti": "Sovellus voi valita lähimmän ravintolan puhelimen sijainnin mukaan. Sijainti pysyy puhelimessa."
       },
       {
         "otsikko": "Kutsu kaveri",
@@ -114,6 +118,10 @@
         "teksti": "Sovellus voi valita lähimmän liikkeen puhelimen sijainnin mukaan."
       },
       {
+        "otsikko": "Suosikkiliikkeet",
+        "teksti": "Merkitse liikkeet tähdellä, niin näet niiden odotusajat vierekkäin."
+      },
+      {
         "otsikko": "Palvelut ja hinnat",
         "teksti": "Sekä osoite, reittiohjeet ja puhelinnumero."
       }
@@ -160,6 +168,10 @@
         "teksti": "Halutessasi 2 minuutin ajastin käynnistyy, kun lisäät treeniin sarjan."
       },
       {
+        "otsikko": "Myös ilman verkkoa",
+        "teksti": "Treenin kirjaaminen onnistuu salilla, vaikka yhteys katkeaisi."
+      },
+      {
         "otsikko": "Kaverit",
         "teksti": "Hall of Fame näyttää kavereiden tulokset ja sen, onko nosto vahvistettu."
       },
@@ -185,6 +197,16 @@
       }
     ],
     "kuvanostot": [
+      {
+        "otsikko": "Kirjaa sarja muutamalla napautuksella",
+        "teksti": "Plus-nappi avaa kirjauksen miltä välilehdeltä tahansa. Isot napit osuvat kohdalleen myös treenin keskellä, ja kesken jäänyt treeni säilyy.",
+        "kuva": {
+          "tiedosto": "penkista-kirjaus.webp",
+          "leveys": 780,
+          "korkeus": 1690,
+          "alt": "Kirjaa treeni: paino 85 kiloa, viisi toistoa ja kaksi lisättyä sarjaa"
+        }
+      },
       {
         "otsikko": "Päivän treeni valmiina",
         "teksti": "Sovellus ehdottaa sarjat ja painon viime viikkojen tulostesi mukaan. Näet myös lämmittelyn, kevyemmän loppusarjan ja sen, mitkä levyt tankoon tulevat.",
@@ -333,7 +355,7 @@
           "tiedosto": "mukimuisti-kauppatila.webp",
           "leveys": 780,
           "korkeus": 1690,
-          "alt": "Kauppatila, jossa lukee: Löytyy jo kokoelmastasi! Pikku Myy punainen, 2 kpl"
+          "alt": "Kauppatila, jossa lukee: Sinulla on jo tämä. Pikku Myy punainen, 2 kpl"
         }
       },
       {
@@ -358,7 +380,7 @@
       },
       {
         "otsikko": "Tunnistaako sovellus mukin kuvasta?",
-        "teksti": "Ei vielä luotettavasti. Kokeiluversio ehdottaa mukia vain kuvan värien perusteella."
+        "teksti": "Ei. Sovellus ehdottaa kuvasta vain samanvärisiä mukeja, joten tarkista muki aina itse."
       },
       {
         "otsikko": "Kenen sovellus tämä on?",

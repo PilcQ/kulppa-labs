@@ -27,6 +27,10 @@ function sivu({ otsikko, kuvaus, polku, juuri, yritys, skripti = "", tiedot = []
   const url = new URL(polku, yritys.osoite).href;
   const some = yritys.some.map((s) => `
       <li><a href="${esc(s.linkki)}" title="${esc(s.nimi)}" aria-label="${esc(s.nimi)}" rel="me noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="${s.polku}"/></svg></a></li>`).join("");
+  const linkit = `<a href="${juuri}home-assistant/"${polku === "home-assistant/" ? ' aria-current="page"' : ""}>Home Assistant</a>
+    <a href="${juuri}#sovellukset">Puhelinsovellukset</a>
+    <a href="${juuri}#projektit">Konsultointi ja projektit</a>
+    <a href="${juuri}info/"${polku === "info/" ? ' aria-current="page"' : ""}>Info</a>`;
   return `<!doctype html>
 <html lang="fi">
 <head>
@@ -58,12 +62,15 @@ function sivu({ otsikko, kuvaus, polku, juuri, yritys, skripti = "", tiedot = []
 <a class="ohita" href="#sisalto">Siirry sisältöön</a>
 <header class="leveys ylapalkki">
   <a class="logo" href="${juuri}"><img src="${juuri}logo.svg" alt="" width="44" height="44">KULPPA LABS</a>
-  <nav aria-label="Päävalikko">
-    <a href="${juuri}home-assistant/"${polku === "home-assistant/" ? ' aria-current="page"' : ""}>Home Assistant</a>
-    <a href="${juuri}#sovellukset">Puhelinsovellukset</a>
-    <a href="${juuri}#projektit">Konsultointi ja projektit</a>
-    <a href="${juuri}info/"${polku === "info/" ? ' aria-current="page"' : ""}>Info</a>
+  <nav class="leveana" aria-label="Päävalikko">
+    ${linkit}
   </nav>
+  <details class="valikko">
+    <summary>Valikko</summary>
+    <nav aria-label="Päävalikko">
+    ${linkit}
+    </nav>
+  </details>
 </header>
 <main id="sisalto">
 ${sisalto}
@@ -102,6 +109,12 @@ export function etusivu({ sovellukset, integraatiot, etusivunKortit }, yritys) {
   <div>
     <h1>Koodia, joka kertoo mitä lähellä tapahtuu</h1>
     <p class="johdanto">Kulppa Labs tekee Home Assistant <span class="yhdessa">-integraatioita</span> ja puhelinsovelluksia suomalaiseen arkeen. Jokainen niistä syntyi omaan tarpeeseen, kun valmista ei ollut. Ehkä sinäkin olet etsinyt samaa. <span class="vain-js">Valitse piste renkaalta.</span></p>
+    <nav class="pikalinkit" aria-labelledby="pika-otsikko">
+      <h2 id="pika-otsikko">Avaa puhelinsovellus</h2>
+      <ul>
+${sovellukset.map((s) => `        <li><a href="${esc(s.linkki)}">${esc(s.nimi)}</a></li>`).join("\n")}
+      </ul>
+    </nav>
     <div class="esittely" id="esittely" aria-live="polite">
       <div class="esikuva${eka.kuva.kuvake ? " kuvake" : ""}">${kuva(eka.kuva, "./", "")}</div>
       <div>
