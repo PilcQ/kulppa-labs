@@ -165,7 +165,11 @@
       },
       {
         "otsikko": "Noston vahvistus",
-        "teksti": "Valitset itse, ketkä kaverit vahvistavat nostosi. Punainen numero kertoo odottavat pyynnöt. Kaveri voi myös vastata ”En vahvista”."
+        "teksti": "Valitset itse, ketkä kaverit vahvistavat nostosi. Kun usea vahvistaa saman noston, siinä lukee esimerkiksi ”Vahvistettu ✓ ×3”. Punainen numero kertoo odottavat pyynnöt, ja kaveri voi myös vastata ”En vahvista”."
+      },
+      {
+        "otsikko": "Kaverimerkit 🤝",
+        "teksti": "Merkin saat 1, 5 ja 10 kaverista, vahvistetusta tuloksesta, kaverin tuloksen vahvistamisesta ja kaverihaasteen voitosta. Kaverimerkit vaativat kirjautumisen."
       },
       {
         "otsikko": "Tsempit 🔥 💪 👏",
@@ -213,14 +217,15 @@
         "kapea": true
       },
       {
-        "otsikko": "Viikkoputki ja 13 merkkiä",
-        "teksti": "Viikkoputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta ja nostetuista kiloista, vaikka norsun verran.",
+        "otsikko": "Viikkoputki ja 21 merkkiä",
+        "teksti": "Viikkoputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista ja nostetuista kiloista, vaikka norsun verran. Kehitys- ja putkimerkit saa monta kertaa, ja numero merkin kulmassa kertoo kerrat.",
         "kuva": {
           "tiedosto": "penkista-merkit.webp",
           "leveys": 716,
-          "korkeus": 1050,
-          "alt": "Omat merkit: 40, 60, 80 ja 100 kg, kehitys ja viikkoputket"
-        }
+          "korkeus": 2222,
+          "alt": "Omat merkit, 15 ansaittu 21:stä: painot, kehitys, viikkoputket, nostetut kilot, kaverit ja vahvistukset"
+        },
+        "pitka": true
       },
       {
         "otsikko": "Kuukauden kaverihaaste",

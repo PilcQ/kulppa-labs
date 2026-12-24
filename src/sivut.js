@@ -299,7 +299,7 @@ ${s.sisalto.map((x) => `      <div><dt>${esc(x.otsikko)}</dt><dd>${esc(x.teksti)
     </dl>
   </section>${s.kuvanostot ? `
   <section class="leveys s-kuvanostot">
-${s.kuvanostot.map((k) => `    <div class="e-rivi${k.kapea ? " kapea" : ""}">
+${s.kuvanostot.map((k) => `    <div class="e-rivi${k.kapea ? " kapea" : ""}${k.pitka ? " pitka" : ""}">
       <div><h2>${esc(k.otsikko)}</h2><p>${esc(k.teksti)}</p></div>
       ${kuva(k.kuva, j, k.kuva.alt, ' loading="lazy"')}
     </div>`).join("\n")}

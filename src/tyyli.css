@@ -182,6 +182,7 @@ html:not(.js) .piste { pointer-events: none; }
 .s-kuvanostot .e-rivi:first-child { padding-top: 0; }
 .s-kuvanostot .e-rivi img { max-width: 380px; border-radius: 17px; }
 .s-kuvanostot .kapea img { max-width: 270px; }
+.s-kuvanostot .pitka img { max-width: 320px; }
 .s-ulkoasut { padding-bottom: 88px; }
 .s-ulkoasut > p { max-width: 54ch; margin-top: 12px; }
 .s-ulkoasut ul { display: grid; grid-template-columns: repeat(3, minmax(0, 270px)); gap: clamp(10px, 4vw, 56px); margin: 32px 0 0; padding: 0; list-style: none; text-align: center; }
