@@ -67,6 +67,23 @@
         "kerros": 1,
         "kulma": -40
       }
+    },
+    {
+      "id": "mukimuisti",
+      "nimi": "MukiMuisti",
+      "kysymys": "Onko minulla jo tämä muki?",
+      "teksti": "Muumimukien keräilijän muistiapu: oma kokoelma, hintahaarukka ja kauppatila, joka varoittaa tuplaostoksesta.",
+      "lyhyesti": "muumimukit, viivakoodi ja kokoelman arvo",
+      "linkki": "https://www.kulppalabs.fi/mukit/",
+      "kuva": {
+        "tiedosto": "mukimuisti.webp",
+        "leveys": 780,
+        "korkeus": 1690
+      },
+      "rengas": {
+        "kerros": 2,
+        "kulma": -15
+      }
     }
   ],
   "integraatiot": [
