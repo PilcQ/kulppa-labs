@@ -270,13 +270,13 @@
         "kapea": true
       },
       {
-        "otsikko": "Treeniputki ja 34 merkkiä",
+        "otsikko": "Treeniputki ja 40 merkkiä",
         "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista, vaikka norsun verran. Aamuvirkku 🐦 tulee treenistä, jonka aloitat ennen klo 10. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
         "kuva": {
           "tiedosto": "penkista-merkit.webp",
           "leveys": 716,
           "korkeus": 3024,
-          "alt": "Omat merkit, 21 ansaittu 34:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset ja Aamuvirkku"
+          "alt": "Omat merkit, 21 ansaittu 40:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset ja Aamuvirkku"
         },
         "pitka": true
       },
@@ -288,6 +288,16 @@
           "leveys": 716,
           "korkeus": 760,
           "alt": "Juhlapyhien merkit: Uuden vuoden startti, Pääsiäismuna, Vappupumppi, Juhannusnosto, Itsenäinen suoritus ja Joulupunnerrus"
+        }
+      },
+      {
+        "otsikko": "Merkit teemapäivistä",
+        "teksti": "Kun treenaat penkkiä juuri oikeana päivänä, saat teemapäivän merkin. Niitä on kuusi: Runebergin torttu 🧁, Saamelaisten kansallispäivä 💙, Sydämellinen nosto 💝, Sammon takoja 🔨, Ei aprillipila 🤡 ja Voiman päivä 🌌. Sovellus muistuttaa jo edellisenä päivänä, mutta ei silloin, kun se suosittelee lepoa.",
+        "kuva": {
+          "tiedosto": "penkista-teemapaivat.webp",
+          "leveys": 716,
+          "korkeus": 762,
+          "alt": "Teemapäivien merkit ja päivät: 5.2., 6.2., 14.2., 28.2., 1.4. ja 4.5. Sydämellinen nosto ja Voiman päivä on ansaittu."
         }
       },
       {
