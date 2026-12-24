@@ -176,6 +176,10 @@
         "teksti": "Hall of Fame näyttää kavereiden tulokset ja sen, onko nosto vahvistettu."
       },
       {
+        "otsikko": "Mitä kaverit näkevät",
+        "teksti": "Oletuksena lempinimen, kaupungin, tulokset, ennätykset ja merkit. Voit muuttaa valintoja Profiilissa. Treenisi, fiiliksesi ja muistiinpanosi näkyvät vain sinulle."
+      },
+      {
         "otsikko": "Noston vahvistus",
         "teksti": "Valitset itse, ketkä kaverit vahvistavat nostosi. Kun usea vahvistaa saman noston, siinä lukee esimerkiksi ”Vahvistettu ✓ ×3”. Punainen numero kertoo odottavat pyynnöt, ja kaveri voi myös vastata ”En vahvista”."
       },
@@ -192,8 +196,8 @@
         "teksti": "Jos maksimi menee reilusti yli maailmanennätyksen, tulos näkyy vain nostajalle itselleen."
       },
       {
-        "otsikko": "Vertailu",
-        "teksti": "Halutessasi vertaat tulostasi muihin iän, sukupuolen ja painon mukaan."
+        "otsikko": "Vertailu suomalaisiin",
+        "teksti": "Laskennallinen arvio siitä, kuinka moni samanikäinen suomalainen nostaa vähemmän kuin sinä."
       }
     ],
     "kuvanostot": [
@@ -269,6 +273,36 @@
         }
       },
       {
+        "otsikko": "Vertaa itseäsi muihin nostajiin",
+        "teksti": "Näet, miten arvioitu maksimisi sijoittuu samanpainoisten salikävijöiden joukossa. Voit verrata tulostasi myös kansainvälisiin tai suomalaisiin kisanostajiin. Kisanostajien luvut ovat tavalliselle salikävijälle kovia. Vertailu on vapaaehtoinen, ja siihen tarvitaan sukupuoli, syntymävuosi ja paino.",
+        "kuva": {
+          "tiedosto": "penkista-vertailu.webp",
+          "leveys": 716,
+          "korkeus": 1088,
+          "alt": "Vertailu salikävijöihin: arvioitu maksimi 108 kg on enemmän kuin noin 90 prosentilla samanpainoisista. Lähde: GymStreak 2026, CC BY 4.0"
+        }
+      },
+      {
+        "otsikko": "Kaikki yhdessä yhteenvedossa",
+        "teksti": "Profiilista näet maksimisi, treenien, välipäivän huoltojen ja aerobisten määrät sekä kaikki ansaitsemasi merkit, uusin ensin.",
+        "kuva": {
+          "tiedosto": "penkista-yhteenveto.webp",
+          "leveys": 716,
+          "korkeus": 1102,
+          "alt": "Yhteenveto: paras arvioitu maksimi 108 kg, raskain nosto 95 kg, 18 treeniä, 7 huoltoa, 7 aerobista ja 16 merkkiä 44:stä"
+        }
+      },
+      {
+        "otsikko": "Lähetä treenihistoriasi",
+        "teksti": "Saat kaikki treenit, huollot ja aerobiset tekstinä omaan sähköpostiisi tai puhelimen jakovalikkoon, vaikka valmentajalle lähetettäväksi. Viesti ei kulje palvelimemme kautta, ja fiilikset ja muistiinpanot voit jättää pois.",
+        "kuva": {
+          "tiedosto": "penkista-treenihistoria.webp",
+          "leveys": 704,
+          "korkeus": 1136,
+          "alt": "Lähetä treenihistoria: vapaaehtoinen sähköpostiosoite, valinnat, viestin sisältö ja painike Avaa sähköpostissa"
+        }
+      },
+      {
         "otsikko": "Jaa ennätyksesi",
         "teksti": "Uudesta ennätyksestä saa kuvan esimerkiksi Instagramiin, Snapchatiin tai WhatsAppiin. Nimesi näkyy siinä vain, jos valitset niin.",
         "kuva": {
@@ -291,12 +325,22 @@
         "pitka": true
       },
       {
+        "otsikko": "Jokaisella merkillä on selitys",
+        "teksti": "Napauta merkkiä, niin näet, mitä se tai sen päivä tarkoittaa, miten merkin saa ja milloin on seuraava mahdollisuus.",
+        "kuva": {
+          "tiedosto": "penkista-merkin-selitys.webp",
+          "leveys": 716,
+          "korkeus": 838,
+          "alt": "Vappupumppi-merkin selitys: mitä vappu tarkoittaa, miten merkin saa ja seuraava mahdollisuus 29.4.–2.5.2027"
+        }
+      },
+      {
         "otsikko": "Merkit juhlapyhistä",
         "teksti": "Yksi penkkitreeni juhlan aikaan tuo oman merkin: uusivuosi 🎆, pääsiäinen 🐣, vappu 🎈, juhannus 🌞, itsenäisyyspäivä 🇫🇮 ja joulu 🎅. Aikaa on muutama päivä juhlan ympärillä, ja tarkat päivät näkyvät merkin alla. Merkin voi saada uudelleen joka vuosi. Etusivu muistuttaa, kun juhla on käsillä.",
         "kuva": {
           "tiedosto": "penkista-juhlapyhat.webp",
           "leveys": 716,
-          "korkeus": 760,
+          "korkeus": 800,
           "alt": "Juhlapyhien merkit: Uuden vuoden startti, Pääsiäismuna, Vappupumppi, Juhannusnosto, Itsenäinen suoritus ja Joulupunnerrus"
         }
       },
