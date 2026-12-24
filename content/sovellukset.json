@@ -260,13 +260,13 @@
         "kapea": true
       },
       {
-        "otsikko": "Treeniputki ja 27 merkkiä",
-        "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista, vaikka norsun verran. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
+        "otsikko": "Treeniputki ja 28 merkkiä",
+        "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista, vaikka norsun verran. Aamuvirkku 🐦 tulee treenistä, jonka aloitat ennen klo 10. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
         "kuva": {
           "tiedosto": "penkista-merkit.webp",
           "leveys": 716,
-          "korkeus": 2816,
-          "alt": "Omat merkit, 19 ansaittu 27:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit ja vahvistukset"
+          "korkeus": 3062,
+          "alt": "Omat merkit, 20 ansaittu 28:sta: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset ja Aamuvirkku"
         },
         "pitka": true
       },
