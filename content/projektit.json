@@ -91,12 +91,12 @@
       "id": "sveitsin-rinteet",
       "nimi": "Sveitsin rinteet",
       "kysymys": "Onko rinne auki?",
-      "teksti": "Hyvinkään Sveitsin avoimet hissit ja rinteet, aukioloajat ja laskusää.",
+      "teksti": "Hyvinkään Sveitsin avoimet hissit ja rinteet, aukioloajat, laskusää ja keväällä UV-indeksi.",
       "linkki": "https://github.com/PilcQ/ha-sveitsi-rinteet",
       "kuva": {
         "tiedosto": "sveitsin-rinteet.webp",
         "leveys": 720,
-        "korkeus": 1200
+        "korkeus": 1356
       },
       "rengas": {
         "kerros": 2,
