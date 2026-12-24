@@ -1497,8 +1497,8 @@
       }
     ],
     "ilmoitus": {
-      "otsikko": "Muistutus, kun astia pitää viedä tien varteen",
-      "teksti": "Viesti kertoo, mitkä astiat tyhjennetään. Se tulee edellisenä päivänä kello 18, tai silloin kun itse haluat.",
+      "otsikko": "Ehdit viedä roskat ennen tyhjennystä",
+      "teksti": "Muistutus tulee edellisenä päivänä kello 18, tai silloin kun itse haluat. Näet siitä, mitkä astiat tyhjennetään, ja ehdit vielä viedä kotoa roskat astiaan.",
       "kello": "18.00",
       "viestit": [
         {
