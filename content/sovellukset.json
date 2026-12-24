@@ -219,12 +219,12 @@
       },
       {
         "otsikko": "Välipäivän huolto",
-        "teksti": "Treenittömänä päivänä sovellus ehdottaa kolmea kevyttä liikettä yläselälle ja lapojen hallintaan sekä vapaaehtoista venytystä. Ehdotus näkyy viikon ajan treenistä. Aikaa menee noin 5 minuuttia, ja huolloista saa merkkejä. Toistomäärät ovat oma arviomme, ja huollon saa pois Profiilista.",
+        "teksti": "Treenittömänä päivänä sovellus ehdottaa kolmea kevyttä liikettä: yhtä yläselälle, yhtä lavoille ja yhtä rintarangan liikkuvuuteen. Kolme ohjelmaa vuorottelee, ja ohjelma vaihtuu, kun olet tehnyt huollon. Lopussa on vapaaehtoinen venytys. Aikaa menee noin 5 minuuttia, ja huolloista saa merkkejä. Liikkeet ja toistomäärät ovat oma arviomme. Ehdotus näkyy viikon ajan treenistä, ja sen saa pois Profiilista.",
         "kuva": {
           "tiedosto": "penkista-huolto.webp",
           "leveys": 704,
-          "korkeus": 2316,
-          "alt": "Välipäivän huolto: kuminauhan veto erilleen, lapapunnerrus, rintarangan avaus ja vapaaehtoinen rintalihaksen venytys piirroksina"
+          "korkeus": 2404,
+          "alt": "Välipäivän huolto, ohjelma 2/3: kuminauhan veto kasvoja kohti, seinäliuku, kissa–lehmä ja vapaaehtoinen rintalihaksen venytys piirroksina"
         },
         "pitka": true
       },
