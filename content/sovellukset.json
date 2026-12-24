@@ -177,7 +177,7 @@
       },
       {
         "otsikko": "Mitä kaverit näkevät",
-        "teksti": "Oletuksena lempinimen, kaupungin, tulokset, ennätykset ja merkit. Voit muuttaa valintoja Profiilissa. Treenisi, fiiliksesi ja muistiinpanosi näkyvät vain sinulle."
+        "teksti": "Oletuksena lempinimen, kaupungin, tulokset, ennätykset, merkit ja viimeisimmän treenipäivän. Voit muuttaa valintoja Profiilissa. Muut treenitietosi, fiiliksesi ja muistiinpanosi näkyvät vain sinulle."
       },
       {
         "otsikko": "Noston vahvistus",
@@ -366,8 +366,18 @@
         "kapea": true
       },
       {
+        "otsikko": "Näe, milloin kaverisi treenasi",
+        "teksti": "Kaverilistassa lukee, treenasiko kaveri tänään, eilen vai minä päivänä viimeksi. Vain penkkitreenit lasketaan. Oma viimeisin treenipäiväsi näkyy oletuksena kavereillesi, ja voit piilottaa sen Profiilissa.",
+        "kuva": {
+          "tiedosto": "penkista-kaverit.webp",
+          "leveys": 716,
+          "korkeus": 1408,
+          "alt": "Kaverit-välilehti: kolme esimerkkikaveria, joiden kohdalla lukee Treenasi tänään, Treenasi eilen ja Treenasi viimeksi 21.12."
+        }
+      },
+      {
         "otsikko": "Merkit yhteisistä treenipäivistä",
-        "teksti": "Kun sinä ja kaverisi kirjaatte penkkitreenin samalle päivälle, saatte kaikki merkin: kahdestaan Penkkipari ✌️, kolmestaan Kolmen kopla 🔱 ja isommalla porukalla Nelinveto 🍀. Paikalla ei ole väliä. Etusivu kertoo, kun kaveri on jo treenannut tänään, jos sinulle ei suositella lepoa. Kavereista näkyy vain määrä, ei nimiä, ja laskennan saa pois profiilista. Merkit vaativat kirjautumisen.",
+        "teksti": "Kun sinä ja kaverisi kirjaatte penkkitreenin samalle päivälle, saatte kaikki merkin: kahdestaan Penkkipari ✌️, kolmestaan Kolmen kopla 🔱 ja isommalla porukalla Nelinveto 🍀. Paikalla ei ole väliä. Etusivu kertoo, kun kaveri on jo treenannut tänään, jos sinulle ei suositella lepoa. Merkki ja etusivun rivi kertovat vain kavereiden määrän, eivät nimiä, ja laskennan saa pois Profiilista. Merkit vaativat kirjautumisen.",
         "kuva": {
           "tiedosto": "penkista-yhteistreeni.webp",
           "leveys": 716,
