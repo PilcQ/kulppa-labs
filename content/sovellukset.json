@@ -223,10 +223,20 @@
         "kuva": {
           "tiedosto": "penkista-huolto.webp",
           "leveys": 704,
-          "korkeus": 2404,
+          "korkeus": 2352,
           "alt": "Välipäivän huolto, ohjelma 2/3: kuminauhan veto kasvoja kohti, seinäliuku, kissa–lehmä ja vapaaehtoinen rintalihaksen venytys piirroksina"
         },
         "pitka": true
+      },
+      {
+        "otsikko": "Aerobinen 20 min",
+        "teksti": "Välipäivän huollon yhteydessä voit merkitä myös 20 minuutin aerobisen: kävelyn, pyöräilyn, uinnin, hiihdon, laskettelun, suunnistuksen tai muun lajin. Se on vapaaehtoinen ja hyväksi kunnolle ja terveydelle. Sopiva vauhti on sellainen, että pystyt vielä puhumaan. Aerobisesta saa omat merkkinsä.",
+        "kuva": {
+          "tiedosto": "penkista-aerobinen.webp",
+          "leveys": 704,
+          "korkeus": 560,
+          "alt": "Aerobinen 20 min: lajiksi on valittu kävely, tällä viikolla 1/2 ja tässä kuussa 7/8, sekä painike Aerobinen tehty"
+        }
       },
       {
         "otsikko": "Näe, miten voima kasvaa",
@@ -250,13 +260,13 @@
         "kapea": true
       },
       {
-        "otsikko": "Treeniputki ja 24 merkkiä",
-        "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista ja nostetuista kiloista, vaikka norsun verran. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
+        "otsikko": "Treeniputki ja 27 merkkiä",
+        "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista, vaikka norsun verran. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
         "kuva": {
           "tiedosto": "penkista-merkit.webp",
           "leveys": 716,
-          "korkeus": 2502,
-          "alt": "Omat merkit, 17 ansaittu 24:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, kaverit ja vahvistukset"
+          "korkeus": 2816,
+          "alt": "Omat merkit, 19 ansaittu 27:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit ja vahvistukset"
         },
         "pitka": true
       },
