@@ -250,13 +250,13 @@
         "kapea": true
       },
       {
-        "otsikko": "Viikkoputki ja 24 merkkiä",
-        "teksti": "Viikkoputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista ja nostetuista kiloista, vaikka norsun verran. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
+        "otsikko": "Treeniputki ja 24 merkkiä",
+        "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista ja nostetuista kiloista, vaikka norsun verran. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
         "kuva": {
           "tiedosto": "penkista-merkit.webp",
           "leveys": 716,
           "korkeus": 2502,
-          "alt": "Omat merkit, 17 ansaittu 24:stä: painot, kehitys, viikkoputket, nostetut kilot, huollot, kaverit ja vahvistukset"
+          "alt": "Omat merkit, 17 ansaittu 24:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, kaverit ja vahvistukset"
         },
         "pitka": true
       },
@@ -272,12 +272,12 @@
       },
       {
         "otsikko": "Penkkivuosi",
-        "teksti": "Vuodenvaihteessa saat vuotesi yhtenä jaettavana kuvana: kilot, treenit, viikkoputki ja kehitys. Kortti näkyy sovelluksessa 27.12.–15.1.",
+        "teksti": "Vuodenvaihteessa saat vuotesi yhtenä jaettavana kuvana: kilot, treenit, treeniputki ja kehitys. Kortti näkyy sovelluksessa 27.12.–15.1.",
         "kuva": {
           "tiedosto": "penkista-penkkivuosi.webp",
           "leveys": 540,
           "korkeus": 960,
-          "alt": "Penkkivuosi 2026: nostetut kilot, treenit kuukausittain, viikkoputki, raskain nosto ja kehitys"
+          "alt": "Penkkivuosi 2026: nostetut kilot, treenit kuukausittain, treeniputki, raskain nosto ja kehitys"
         },
         "kapea": true
       }
