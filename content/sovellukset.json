@@ -218,6 +218,17 @@
         }
       },
       {
+        "otsikko": "Välipäivän huolto",
+        "teksti": "Lepopäivänä sovellus näyttää kolme kevyttä liikettä yläselälle ja lapojen hallintaan sekä vapaaehtoisen venytyksen. Aikaa menee noin 5 minuuttia. Toistomäärät ovat oma arviomme, ja huollon saa pois Profiilista.",
+        "kuva": {
+          "tiedosto": "penkista-huolto.webp",
+          "leveys": 704,
+          "korkeus": 2260,
+          "alt": "Välipäivän huolto: kuminauhan veto erilleen, lapapunnerrus, rintarangan avaus ja vapaaehtoinen rintalihaksen venytys piirroksina"
+        },
+        "pitka": true
+      },
+      {
         "otsikko": "Näe, miten voima kasvaa",
         "teksti": "Kehityskäyrä näyttää lasketun maksimin ja raskaimman noston. Katkoviiva arvioi, milloin saavutat tavoitteesi.",
         "kuva": {
