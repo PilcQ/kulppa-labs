@@ -254,7 +254,7 @@
         "kuva": {
           "tiedosto": "penkista-treenilista.webp",
           "leveys": 716,
-          "korkeus": 1770,
+          "korkeus": 1858,
           "alt": "Tallennetut treenit, joissa on merkintöjä: uusi ennätys nostossa, arvioidussa maksimissa ja toistoissa, sekä ansaitut merkit"
         }
       },
@@ -270,15 +270,25 @@
         "kapea": true
       },
       {
-        "otsikko": "Treeniputki ja 28 merkkiä",
+        "otsikko": "Treeniputki ja 34 merkkiä",
         "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista, vaikka norsun verran. Aamuvirkku 🐦 tulee treenistä, jonka aloitat ennen klo 10. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
         "kuva": {
           "tiedosto": "penkista-merkit.webp",
           "leveys": 716,
-          "korkeus": 3062,
-          "alt": "Omat merkit, 20 ansaittu 28:sta: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset ja Aamuvirkku"
+          "korkeus": 3024,
+          "alt": "Omat merkit, 21 ansaittu 34:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset ja Aamuvirkku"
         },
         "pitka": true
+      },
+      {
+        "otsikko": "Merkit juhlapyhistä",
+        "teksti": "Yksi penkkitreeni juhlan aikaan tuo oman merkin: uusivuosi 🎆, pääsiäinen 🐣, vappu 🎈, juhannus 🌞, itsenäisyyspäivä 🇫🇮 ja joulu 🎅. Treeni käy enintään kaksi päivää ennen juhlaa tai sen jälkeen, ja merkin voi saada uudelleen joka vuosi. Etusivu muistuttaa, kun juhla on käsillä.",
+        "kuva": {
+          "tiedosto": "penkista-juhlapyhat.webp",
+          "leveys": 716,
+          "korkeus": 760,
+          "alt": "Juhlapyhien merkit: Uuden vuoden startti, Pääsiäismuna, Vappupumppi, Juhannusnosto, Itsenäinen suoritus ja Joulupunnerrus"
+        }
       },
       {
         "otsikko": "Kuukauden kaverihaaste",
