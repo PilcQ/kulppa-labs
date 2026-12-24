@@ -56,6 +56,9 @@ for (const p of pisteet)
     esittely.setAttribute("aria-live", "polite");
     valitse(p);
   });
+// Etusivun osiin vievä valikon linkki ei lataa sivua uudelleen, joten valikko suljetaan täällä.
+document.querySelector(".valikko nav").addEventListener("click", (e) => e.target.closest("a") && (document.querySelector(".valikko").open = false));
+
 document.documentElement.classList.add("js");
 
 // Kuvat valmiiksi muistiin, kun sivu on muuten ladattu.

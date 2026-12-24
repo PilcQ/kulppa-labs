@@ -120,3 +120,13 @@ test("lyhyet osoitteet ohjaavat sovelluksiin", () => {
     assert.ok(html.includes(`href="${kohde}"`), polku);
   }
 });
+
+test("puhelimessa on sama valikko kuin leveällä näytöllä, ja etusivu nimeää sovellukset", () => {
+  for (const s of sivut) {
+    const [levea, puhelin] = [...lue(s).matchAll(/<nav[^>]*aria-label="Päävalikko">([\s\S]*?)<\/nav>/g)].map((m) => m[1].trim());
+    assert.ok(levea && levea === puhelin, s);
+    assert.match(lue(s), /<details class="valikko">/);
+  }
+  const pika = lue("index.html").match(/<nav class="pikalinkit"[\s\S]*?<\/nav>/)[0];
+  for (const x of projektit.sovellukset) assert.ok(pika.includes(x.nimi), x.nimi);
+});

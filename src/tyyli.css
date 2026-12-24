@@ -33,6 +33,22 @@ nav { display: flex; flex-wrap: wrap; gap: 0 28px; }
 nav a { display: flex; align-items: center; min-height: 44px; color: var(--teksti); text-decoration: none; }
 nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--teal); text-decoration-thickness: 2px; text-underline-offset: 6px; }
 
+/* Puhelimen valikko: toimii ilman JavaScriptiä */
+.valikko, .pikalinkit { display: none; }
+.ylapalkki { position: relative; }
+.valikko summary { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px; border: 1px solid var(--viiva); border-radius: 22px; color: var(--jaa); font-weight: 600; cursor: pointer; list-style: none; }
+.valikko summary::-webkit-details-marker { display: none; }
+.valikko summary::after { content: ""; width: 16px; height: 10px; border-block: 2px solid var(--teal); box-shadow: inset 0 2px var(--syvyys), inset 0 4px var(--teal); }
+.valikko[open] summary { background: var(--vesi); }
+.valikko nav { position: absolute; z-index: 3; inset: calc(100% + 8px) clamp(20px, 4vw, 40px) auto; flex-direction: column; padding: 8px 20px; border: 1px solid var(--viiva); border-radius: 20px; background: var(--vesi); box-shadow: 0 16px 40px rgb(0 0 0 / 0.5); }
+.valikko nav a { min-height: 52px; font-size: 19px; font-weight: 500; }
+.valikko nav a + a { border-top: 1px solid var(--viiva); }
+/* Sovellukset nimillä ennen rengasta, jonka pisteillä ei ole puhelimessa tilaa nimille */
+.pikalinkit { margin-top: 28px; }
+.pikalinkit h2 { font-size: 19px; font-weight: 700; letter-spacing: 0; }
+.pikalinkit ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
+.pikalinkit a { min-height: 44px; padding: 0 16px; border-radius: 22px; background: var(--vesi); color: var(--jaa); font-weight: 500; }
+
 .avaus { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 56px; align-items: center; padding-block: 40px 72px; }
 .esittely { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 20px; align-items: start; min-height: 200px; margin-top: 32px; }
 .esittely h2 { font-size: 22px; font-weight: 700; line-height: 1.5; letter-spacing: 0; }
@@ -207,10 +223,15 @@ footer { border-top: 1px solid var(--viiva); color: #b9c7d8; font-size: 16px; }
 @media (max-width: 900px) { .osat { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 760px) { .tekija { grid-template-columns: minmax(0, 1fr); gap: 36px; } .muotokuva { justify-self: start; max-width: 200px; padding: 9px; } .tietoa { margin-top: 52px; } }
 @media (max-width: 640px) {
-  .ylapalkki nav { display: none; }
+  .ylapalkki .leveana { display: none; }
+  .ylapalkki { flex-wrap: nowrap; gap: 10px; }
+  .ylapalkki .logo { gap: 9px; font-size: 18px; }
+  .ylapalkki .logo img { width: 38px; height: 38px; }
+  .valikko, .pikalinkit { display: block; }
   .piste span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
 @media (max-width: 360px) {
+  .valikko summary::after { display: none; }
   .esittely { grid-template-columns: 84px minmax(0, 1fr); gap: 16px; }
   .esikuva { width: 84px; height: 110px; }
   .nappi { padding: 0 20px; }
