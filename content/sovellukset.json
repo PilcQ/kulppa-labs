@@ -142,18 +142,18 @@
     "kategoria": "HealthApplication",
     "haku": {
       "otsikko": "Penkistä Nousee: penkkimaksimi ja treenipäiväkirja",
-      "kuvaus": "Penkkipunnerruksen treenipäiväkirja puhelimeen: laskee 1RM-maksimin ja piirtää kehityskäyrän. Maksuton, ei sovelluskauppaa."
+      "kuvaus": "Penkkipunnerruksen treenipäiväkirja puhelimeen: laskee arvioidun maksimin (1RM) ja piirtää kehityskäyrän. Maksuton, ei sovelluskauppaa."
     },
     "kysymys": "Paljonko penkistä nousee?",
-    "johdanto": "Penkistä Nousee on penkkipunnerruksen treenipäiväkirja. Kirjaa paino ja toistot, niin sovellus laskee maksimisi ja piirtää kehityskäyrän.",
+    "johdanto": "Penkistä Nousee on penkkipunnerruksen treenipäiväkirja. Kirjaa paino ja toistot, niin sovellus laskee arvioidun maksimisi ja piirtää kehityskäyrän.",
     "sisalto": [
       {
-        "otsikko": "Penkkimaksimi",
-        "teksti": "Laskee yhden toiston maksimin (1RM) mistä tahansa sarjasta."
+        "otsikko": "Arvioitu maksimi",
+        "teksti": "Sovellus laskee mistä tahansa sarjasta painon, jonka jaksaisit arviolta nostaa kerran (1RM)."
       },
       {
         "otsikko": "Ennätykset 🏆",
-        "teksti": "Laskettu maksimi ja raskain nosto erikseen. Uudesta ennätyksestä saat heti ilmoituksen ja jaettavan kuvan."
+        "teksti": "Arvioitu maksimi ja raskain nosto erikseen. Uudesta ennätyksestä saat heti ilmoituksen ja jaettavan kuvan."
       },
       {
         "otsikko": "Kehityskäyrä",
@@ -240,12 +240,22 @@
       },
       {
         "otsikko": "Näe, miten voima kasvaa",
-        "teksti": "Kehityskäyrä näyttää lasketun maksimin ja raskaimman noston. Katkoviiva arvioi, milloin saavutat tavoitteesi.",
+        "teksti": "Kehityskäyrä näyttää arvioidun maksimin, raskaimman noston ja ansaitsemasi merkit. Katkoviiva arvioi, milloin saavutat tavoitteesi.",
         "kuva": {
           "tiedosto": "penkista-kehityskayra.webp",
           "leveys": 716,
-          "korkeus": 1048,
-          "alt": "Kehityskäyrä, jossa laskettu maksimi ja raskain nosto nousevat viikosta toiseen"
+          "korkeus": 1094,
+          "alt": "Kehityskäyrä, jossa arvioitu maksimi ja raskain nosto nousevat viikosta toiseen ja merkit näkyvät käyrällä"
+        }
+      },
+      {
+        "otsikko": "Ennätykset treeni treeniltä",
+        "teksti": "Treenilistasta näet, missä treenissä teit ennätyksen ja mitkä merkit siitä sait. Merkintä kertoo, paraniko nosto, toistot vai arvioitu maksimi.",
+        "kuva": {
+          "tiedosto": "penkista-treenilista.webp",
+          "leveys": 716,
+          "korkeus": 1770,
+          "alt": "Tallennetut treenit, joissa on merkintöjä: uusi ennätys nostossa, arvioidussa maksimissa ja toistoissa, sekä ansaitut merkit"
         }
       },
       {
@@ -272,7 +282,7 @@
       },
       {
         "otsikko": "Kuukauden kaverihaaste",
-        "teksti": "Eniten kehittynyt voittaa, ei vahvin. Vertailu tehdään lasketusta maksimista, joten maksimia ei tarvitse kokeilla.",
+        "teksti": "Eniten kehittynyt voittaa, ei vahvin. Vertailu tehdään arvioidusta maksimista, joten maksimia ei tarvitse kokeilla.",
         "kuva": {
           "tiedosto": "penkista-haaste.webp",
           "leveys": 716,
@@ -328,7 +338,7 @@
         "teksti": "Ei. Ilman tiliä treenit tallentuvat vain omaan puhelimeesi. Tilillä ne näkyvät kaikilla laitteillasi."
       },
       {
-        "otsikko": "Kuinka tarkka maksimi on?",
+        "otsikko": "Kuinka tarkka arvioitu maksimi on?",
         "teksti": "Se on laskennallinen arvio, joka on tarkin lyhyissä sarjoissa. Kokeile oikeaa maksimia vain varmistajan kanssa."
       }
     ]
