@@ -289,5 +289,81 @@
         "teksti": "Se on laskennallinen arvio, joka on tarkin lyhyissä sarjoissa. Kokeile oikeaa maksimia vain varmistajan kanssa."
       }
     ]
+  },
+  "mukimuisti": {
+    "polku": "mukimuisti",
+    "kategoria": "LifestyleApplication",
+    "haku": {
+      "otsikko": "MukiMuisti: muumimukien keräilijän kokoelmasovellus",
+      "kuvaus": "Pidä kirjaa muumimukeistasi ja tarkista kaupassa, onko muki jo kokoelmassa. Maksuton, ei sovelluskauppaa eikä kirjautumista."
+    },
+    "kysymys": "Onko minulla jo tämä muki?",
+    "johdanto": "MukiMuisti pitää kirjaa muumimukeistasi. Kaupassa näet heti, onko muki jo omassa kaapissasi, joten et osta samaa vahingossa kahdesti.",
+    "sisalto": [
+      {
+        "otsikko": "Oma kokoelma",
+        "teksti": "Mukit ruudukkona tai listana. Hae nimellä, värillä tai vuodella."
+      },
+      {
+        "otsikko": "Viivakoodi",
+        "teksti": "Skannaa koodi kameralla tai kirjoita numerot. Sovellus tunnistaa koodit, jotka olet tallentanut mukeihisi."
+      },
+      {
+        "otsikko": "Omat kuvat",
+        "teksti": "Ota mukista kuva tai valitse se puhelimesta."
+      },
+      {
+        "otsikko": "Kunto ja hankintahinta",
+        "teksti": "Merkitse halutessasi mukin kunto, tarra ja se, mitä maksoit."
+      },
+      {
+        "otsikko": "Lista sähköpostilla",
+        "teksti": "Lähetä mukiluettelo tietoineen itsellesi tai kaverille."
+      },
+      {
+        "otsikko": "Myös ilman verkkoa",
+        "teksti": "Sovellus toimii kaupassa, vaikka yhteys katkeaisi."
+      }
+    ],
+    "kuvanostot": [
+      {
+        "otsikko": "Varoittaa tuplaostoksesta",
+        "teksti": "Kirjoita Kauppatilassa mukin nimi tai lue viivakoodi. Jos muki on jo kokoelmassasi, näet sen heti.",
+        "kuva": {
+          "tiedosto": "mukimuisti-kauppatila.webp",
+          "leveys": 780,
+          "korkeus": 1690,
+          "alt": "Kauppatila, jossa lukee: Löytyy jo kokoelmastasi! Pikku Myy punainen, 2 kpl"
+        }
+      },
+      {
+        "otsikko": "Mitä kokoelma on arvoltaan?",
+        "teksti": "Näet koko kokoelman hintahaarukan, maksamasi summan ja arvokkaimmat mukit. Jokaisesta mukista on linkki hinta-arvioon.",
+        "kuva": {
+          "tiedosto": "mukimuisti-arvo.webp",
+          "leveys": 780,
+          "korkeus": 1690,
+          "alt": "Kokoelman arvo: arvioitu hintahaarukka, hankintahinnat ja arvokkaimmat mukit"
+        }
+      }
+    ],
+    "tietoa": [
+      {
+        "otsikko": "Mihin tiedot tallentuvat?",
+        "teksti": "Vain omaan selaimeesi. Ota välillä varmuuskopio sovelluksen asetuksista, sillä selaimen tietojen tyhjennys poistaa myös mukit."
+      },
+      {
+        "otsikko": "Mistä hinta-arviot tulevat?",
+        "teksti": "Valmiin 23 mukin luettelon hinnat ovat Muumimukit.comin arvioita vuodelta 2023. Ne ovat suuntaa-antavia, ja voit muuttaa niitä itse."
+      },
+      {
+        "otsikko": "Tunnistaako sovellus mukin kuvasta?",
+        "teksti": "Ei vielä luotettavasti. Kokeiluversio ehdottaa mukia vain kuvan värien perusteella."
+      },
+      {
+        "otsikko": "Kenen sovellus tämä on?",
+        "teksti": "Kulppa Labsin epävirallinen harrasteprojekti. Moomin Characters ja Arabia eivät ole tehneet sitä."
+      }
+    ]
   }
 }
