@@ -183,12 +183,12 @@
     "kuvanostot": [
       {
         "otsikko": "Päivän treeni valmiina",
-        "teksti": "Sovellus ehdottaa sarjat ja painon viime viikkojen tulostesi mukaan. Näet myös lämmittelyn ja sen, mitkä levyt tankoon tulevat.",
+        "teksti": "Sovellus ehdottaa sarjat ja painon viime viikkojen tulostesi mukaan. Näet myös lämmittelyn, kevyemmän loppusarjan ja sen, mitkä levyt tankoon tulevat.",
         "kuva": {
           "tiedosto": "penkista-treeniehdotus.webp",
           "leveys": 704,
-          "korkeus": 1332,
-          "alt": "Treeniehdotus: kolme lämmittelysarjaa, 3 × 8 toistoa 75 kilolla ja tangon levyt"
+          "korkeus": 1592,
+          "alt": "Treeniehdotus: kolme lämmittelysarjaa, 3 × 8 toistoa 75 kilolla, loppusarja 37,5 kilolla ja tangon levyt"
         }
       },
       {
