@@ -270,13 +270,13 @@
         "kapea": true
       },
       {
-        "otsikko": "Treeniputki ja 41 merkkiä",
+        "otsikko": "Treeniputki ja 44 merkkiä",
         "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista, vaikka norsun verran. Aamuvirkku 🐦 tulee treenistä, jonka aloitat ennen klo 10. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
         "kuva": {
           "tiedosto": "penkista-merkit.webp",
           "leveys": 716,
-          "korkeus": 3128,
-          "alt": "Omat merkit, 21 ansaittu 41:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset, Aamuvirkku ja Penkkisynttärit"
+          "korkeus": 3446,
+          "alt": "Omat merkit, 23 ansaittu 44:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset, yhteiset treenipäivät, Aamuvirkku ja Penkkisynttärit"
         },
         "pitka": true
       },
@@ -310,6 +310,16 @@
           "alt": "Penkkisynttärit: 1 vuosi täynnä, 250 160 kg nostettu penkistä, 106 treeniä ja arvioitu maksimi +9,5 kg"
         },
         "kapea": true
+      },
+      {
+        "otsikko": "Merkit yhteisistä treenipäivistä",
+        "teksti": "Kun sinä ja kaverisi kirjaatte penkkitreenin samalle päivälle, saatte kaikki merkin: kahdestaan Penkkipari ✌️, kolmestaan Kolmen kopla 🔱 ja isommalla porukalla Nelinveto 🍀. Paikalla ei ole väliä. Etusivu kertoo, kun kaveri on jo treenannut tänään, jos sinulle ei suositella lepoa. Kavereista näkyy vain määrä, ei nimiä, ja laskennan saa pois profiilista. Merkit vaativat kirjautumisen.",
+        "kuva": {
+          "tiedosto": "penkista-yhteistreeni.webp",
+          "leveys": 716,
+          "korkeus": 656,
+          "alt": "Seuraava hyvä penkkipäivä on tänään, ja rivi kertoo: 2 kaveriasi on jo treenannut tänään"
+        }
       },
       {
         "otsikko": "Kuukauden kaverihaaste",
