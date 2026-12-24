@@ -249,6 +249,16 @@
         }
       },
       {
+        "otsikko": "Viikon, kuukauden ja vuoden kilot",
+        "teksti": "Treenit-välilehti näyttää, paljonko olet nostanut tällä viikolla, tässä kuussa ja tänä vuonna. Samassa kortissa ovat myös välipäivän huollot ja aerobiset, kun olet merkinnyt ensimmäisen.",
+        "kuva": {
+          "tiedosto": "penkista-kilot.webp",
+          "leveys": 716,
+          "korkeus": 258,
+          "alt": "Kortti, jossa näkyvät nostetut kilot, huollot ja aerobiset viikolta 51, joulukuulta ja vuodelta 2026"
+        }
+      },
+      {
         "otsikko": "Ennätykset treeni treeniltä",
         "teksti": "Treenilistasta näet, missä treenissä teit ennätyksen ja mitkä merkit siitä sait. Merkintä kertoo, paraniko nosto, toistot vai arvioitu maksimi.",
         "kuva": {
