@@ -413,6 +413,16 @@
         "kapea": true
       },
       {
+        "otsikko": "Hall of Fame",
+        "teksti": "Omat listat kavereille ja kaikille käyttäjille. Järjestyksen ratkaisee raskain nosto, ja sen alla näkyy arvioitu maksimi. Nimen alla on kolme merkkiä, ja napauttamalla näet loputkin. Kaikkien listalla on vain kaverin vahvistamia nostoja. Pääset sille, kun sallit penkkimaksimisi näkyä kaikille. Myös arvion ja merkkien näkyvyyden valitset itse Profiilissa.",
+        "kuva": {
+          "tiedosto": "penkista-hall-of-fame.webp",
+          "leveys": 716,
+          "korkeus": 1529,
+          "alt": "Hall of Famen Kaverit-lista: neljän esimerkkinostajan raskain nosto, arvioitu maksimi, vahvistukset ja merkit. Ensimmäisen nostajan 7 merkkiä on avattu näkyviin."
+        }
+      },
+      {
         "otsikko": "Seuraa ja tsemppaa kavereita",
         "teksti": "Kaverilistassa lukee, treenasiko kaveri tänään, eilen vai minä päivänä viimeksi. Vain penkkitreenit lasketaan. Tsemppaa kaveria yhdellä napautuksella: 🔥 Kova!, 💪 Vahva! tai 👏 Hienoa! Oma viimeisin treenipäiväsi näkyy oletuksena kavereillesi, ja voit piilottaa sen Profiilissa. Tavoitteesi näkyy kavereille vain, jos itse valitset niin.",
         "kuva": {
