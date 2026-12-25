@@ -177,7 +177,7 @@
       },
       {
         "otsikko": "Mitä kaverit näkevät",
-        "teksti": "Lempinimen aina, ja oletuksena myös kaupungin, tulokset, ennätykset, merkit ja viimeisimmän treenipäivän. Tavoite on piilossa, kunnes sallit sen. Voit muuttaa valintoja Profiilissa. Muut treenitietosi, fiiliksesi ja muistiinpanosi näkyvät vain sinulle."
+        "teksti": "Lempinimen aina, ja oletuksena myös kaupungin, salin, tulokset, ennätykset, merkit ja viimeisimmän treenipäivän. Tavoite on piilossa, kunnes sallit sen. Voit muuttaa valintoja Profiilissa. Muut treenitietosi, fiiliksesi ja muistiinpanosi näkyvät vain sinulle."
       },
       {
         "otsikko": "Noston vahvistus",
@@ -414,12 +414,32 @@
       },
       {
         "otsikko": "Hall of Fame",
-        "teksti": "Omat listat kavereille ja kaikille käyttäjille. Järjestyksen ratkaisee raskain nosto, ja sen alla näkyy arvioitu maksimi. Nimen alla on kolme merkkiä, ja napauttamalla näet loputkin. Kaikkien listalla on vain kaverin vahvistamia nostoja. Pääset sille, kun sallit penkkimaksimisi näkyä kaikille. Myös arvion ja merkkien näkyvyyden valitset itse Profiilissa.",
+        "teksti": "Omat listat kavereille ja kaikille käyttäjille. Valitset itse, verrataanko raskainta nostoa vai arvioitua maksimia, ja toinen luku näkyy pienellä alla. Nimen alla on kolme merkkiä, ja napauttamalla näet loputkin. Kaikkien listalla ovat vain ne, joiden noston kaveri on vahvistanut. Pääset sille, kun sallit penkkimaksimisi näkyä kaikille. Myös arvion ja merkkien näkyvyyden valitset itse Profiilissa.",
         "kuva": {
           "tiedosto": "penkista-hall-of-fame.webp",
+          "leveys": 780,
+          "korkeus": 1326,
+          "alt": "Hall of Fame: valinta Raskain nosto tai Arvioitu maksimi ja Kaverit-lista, jossa ovat neljän esimerkkinostajan nostot, arviot, vahvistukset ja merkit"
+        }
+      },
+      {
+        "otsikko": "Etsi tuttuja lempinimellä",
+        "teksti": "Löydät tutun Kaverit-välilehdeltä kirjoittamalla vähintään kolme kirjainta lempinimestä. Haku löytää vain ne, jotka ovat sallineet sen, eikä se näytä tuloksia. Sinutkin löytää vasta, kun annat luvan. Kaveriksi voi pyytää myös Hall of Famen kaikkien listalta. Haku vaatii kirjautumisen.",
+        "kuva": {
+          "tiedosto": "penkista-kaverihaku.webp",
           "leveys": 716,
-          "korkeus": 1529,
-          "alt": "Hall of Famen Kaverit-lista: neljän esimerkkinostajan raskain nosto, arvioitu maksimi, vahvistukset ja merkit. Ensimmäisen nostajan 7 merkkiä on avattu näkyviin."
+          "korkeus": 610,
+          "alt": "Etsi tuttuja: haku Lau löytää kaksi esimerkkikäyttäjää, ja kummankin vieressä on painike Lisää kaveriksi"
+        }
+      },
+      {
+        "otsikko": "Kaveripyyntö valmiilla tervehdyksellä",
+        "teksti": "Valitse tervehdys, esimerkiksi ”Moi! Käydään samalla salilla 💪”. Vapaita viestejä ei voi lähettää. Saaja näkee tuloksesi ja merkkisi, jos olet sallinut ne kavereille, ja valitsee Hyväksy, Hylkää tai Estä. Hylkäämisestä tai estämisestä ei kerrota lähettäjälle. Halutessasi voit merkitä profiiliin salisi tai sen, että treenaat kotona.",
+        "kuva": {
+          "tiedosto": "penkista-kaveripyynto.webp",
+          "leveys": 716,
+          "korkeus": 1206,
+          "alt": "Kaveripyyntö: tervehdys, tieto samasta salista, lähettäjän penkkimaksimi, arvioitu maksimi ja merkit sekä painikkeet Hyväksy, Hylkää ja Estä"
         }
       },
       {
@@ -454,7 +474,7 @@
       },
       {
         "otsikko": "Ilmoitukset, vaikka sovellus on kiinni",
-        "teksti": "Saat tiedon, kun Penkkivuosi on valmis, merkkipäivä on huomenna, treenitauko venyy tai kaveri tsemppaa tai pyytää vahvistusta. Kavereiden viestien lisäksi ilmoituksia tulee enintään yksi päivässä, eikä yöllä yhtään. Valitset Profiilissa, mitä haluat. Ilmoitukset vaativat kirjautumisen ja puhelimen luvan. iPhonessa sovellus pitää ensin lisätä Koti-valikkoon.",
+        "teksti": "Saat tiedon, kun Penkkivuosi on valmis, merkkipäivä on huomenna, treenitauko venyy tai saat tsempin, vahvistuspyynnön tai kaveripyynnön. Kavereiden viestien lisäksi ilmoituksia tulee enintään yksi päivässä, eikä yöllä yhtään. Valitset Profiilissa, mitä haluat. Ilmoitukset vaativat kirjautumisen ja puhelimen luvan. iPhonessa sovellus pitää ensin lisätä Koti-valikkoon.",
         "kuva": {
           "tiedosto": "penkista-ilmoitukset.webp",
           "leveys": 716,
