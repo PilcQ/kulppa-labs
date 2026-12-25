@@ -1,5 +1,5 @@
 // Sivujen HTML. Sisältö tulee kansiosta content/.
-import { RAJAT, numero, paiva } from "./luvut.js";
+import { RAJAT, latauksiaYhteensa, numero, paiva } from "./luvut.js";
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const luku = (n) => ["nolla", "yksi", "kaksi", "kolme", "neljä", "viisi", "kuusi", "seitsemän", "kahdeksan", "yhdeksän", "kymmenen", "yksitoista", "kaksitoista", "kolmetoista", "neljätoista", "viisitoista", "kuusitoista"][n] ?? String(n);
@@ -181,7 +181,7 @@ function tahtilinkki(p, l) {
 }
 
 export function integraatiosivu({ integraatiot }, yritys, luvut = {}) {
-  const yhteensa = Object.values(luvut).reduce((n, l) => n + l.lataukset, 0);
+  const yhteensa = latauksiaYhteensa(luvut);
   const uusimmat = Object.values(luvut).reduce((n, l) => n + (l.uusimmanLataukset ?? 0), 0);
   return sivu({
     otsikko: "Suomalaiset Home Assistant -integraatiot – Kulppa Labs",
@@ -352,7 +352,17 @@ const merkkirivi = (merkit) => merkit.length ? `
 ${merkit.map((m) => `        <li><img src="../merkit/${esc(m.tiedosto)}" alt="${esc(m.nimi)}${m.taso ? `, ${esc(m.taso)}` : ""}" title="${esc(m.nimi)}" width="60" height="60" loading="lazy">${m.taso ? `<span aria-hidden="true">${esc(m.taso)}</span>` : ""}</li>`).join("\n")}
       </ul>` : "";
 
-export function infosivu(info, yritys, merkit = []) {
+/** Integraatioiden määrä ja lataukset isoina lukuina. Pieni latausmäärä jää pois kuten integraatiosivulla. */
+const lukurivi = (maara, luvut) => {
+  const latauksia = latauksiaYhteensa(luvut);
+  const osat = [[maara, "integraatiota"], ...(latauksia >= RAJAT.lataukset ? [[latauksia, "latausta"]] : [])];
+  return `
+      <ul class="luvut">
+${osat.map(([n, nimi]) => `        <li><strong>${numero(n)}</strong> ${nimi}</li>`).join("\n")}
+      </ul>`;
+};
+
+export function infosivu(info, yritys, { merkit = [], integraatioita = 0, luvut = {} } = {}) {
   return sivu({
     otsikko: "Info: kuka Kulppa Labsin takana on",
     kuvaus: `Kuka Kulppa Labsin takana on ja miten täällä tehdään ohjelmia. ${info.nimi}.`,
@@ -372,7 +382,7 @@ export function infosivu(info, yritys, merkit = []) {
   <div class="tietoa">
 ${info.osiot.map((o) => `    <section>
       <h2>${esc(o.otsikko)}</h2>
-      <p>${linkita(o.teksti, o.linkit).replaceAll("Home Assistant -integraatioita", 'Home Assistant <span class="yhdessa">-integraatioita</span>')}</p>${o.merkit ? merkkirivi(merkit) : ""}
+      <p>${linkita(o.teksti, o.linkit).replaceAll("Home Assistant -integraatioita", 'Home Assistant <span class="yhdessa">-integraatioita</span>')}</p>${o.luvut && integraatioita ? lukurivi(integraatioita, luvut) : ""}${o.merkit ? merkkirivi(merkit) : ""}
     </section>`).join("\n")}
   </div>
 </div>`,

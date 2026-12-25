@@ -21,5 +21,8 @@ export function tiivista(tiedot, julkaisut) {
   };
 }
 
+/** Kaikkien integraatioiden lataukset yhteensä. Sama luku integraatiosivulle ja Info-sivulle. */
+export const latauksiaYhteensa = (luvut) => Object.values(luvut).reduce((n, l) => n + l.lataukset, 0);
+
 export const numero = (n) => n.toLocaleString("fi-FI");
 export const paiva = (aika) => new Intl.DateTimeFormat("fi-FI", { timeZone: "Europe/Helsinki" }).format(new Date(aika));

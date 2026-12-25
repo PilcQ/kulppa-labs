@@ -59,7 +59,7 @@ for (const s of projektit.sovellukset) {
   writeFileSync(`${ULOS}/sovellukset/${s.polku}/index.html`, versioi(sovellussivu(s, projektit.integraatiot.find((p) => p.id === s.integraatio), yritys)));
 }
 writeFileSync(`${ULOS}/robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${new URL("sitemap.xml", yritys.osoite).href}\n`);
-writeFileSync(`${ULOS}/info/index.html`, versioi(infosivu(info, yritys, merkit)));
+writeFileSync(`${ULOS}/info/index.html`, versioi(infosivu(info, yritys, { merkit, integraatioita: projektit.integraatiot.length, luvut })));
 writeFileSync(`${ULOS}/404.html`, versioi(eiLoydy(yritys)));
 // Lyhyet osoitteet sovelluksiin, esim. www.kulppalabs.fi/antell/ → sovelluksen oma osoite.
 for (const [polku, kohde] of Object.entries(oikopolut)) {

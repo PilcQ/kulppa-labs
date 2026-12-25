@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { paiva, repo, tiivista } from "../src/luvut.js";
-import { integraatiosivu } from "../src/sivut.js";
+import { infosivu, integraatiosivu } from "../src/sivut.js";
 
 const projektit = JSON.parse(readFileSync("content/projektit.json", "utf8"));
 const yritys = { ...JSON.parse(readFileSync("content/yritys.json", "utf8")), some: [] };
@@ -43,4 +43,12 @@ test("luvut tulevat näkyviin rajasta, ja yhteissumma laskee kaikki", () => {
 
 test("sivu toimii myös ilman lukuja", () => {
   assert.doesNotMatch(sivu({}), /Versio|undefined|NaN/);
+});
+
+test("Info-sivulla on integraatioiden määrä ja samat lataukset kuin integraatiosivulla", () => {
+  const info = (luvut) => infosivu(JSON.parse(readFileSync("content/info.json", "utf8")), yritys, { integraatioita: 16, luvut }).replaceAll("\u00a0", " ");
+  const html = info({ [a.id]: luku(1, 1100), [b.id]: luku(1, 150) });
+  assert.match(html, /<strong>16<\/strong> integraatiota/);
+  assert.match(html, /<strong>1 250<\/strong> latausta/);
+  assert.doesNotMatch(info({ [a.id]: luku(1, 99) }), /latausta/);
 });

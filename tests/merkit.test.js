@@ -10,7 +10,7 @@ const merkki = (id, nimi, tiedosto, taso = "") => `<a href="/PilcQ?achievement=$
 const lista = merkki("yolo", "YOLO", "yolo-default-1") + merkki("pull-shark", "Pull Shark", "pull-shark-silver-2", "x3");
 
 const json = (f) => JSON.parse(readFileSync(f, "utf8"));
-const sivu = (merkit) => infosivu(json("content/info.json"), { ...json("content/yritys.json"), some: [], githubIkoni: "M0 0" }, merkit);
+const sivu = (merkit) => infosivu(json("content/info.json"), { ...json("content/yritys.json"), some: [], githubIkoni: "M0 0" }, { merkit });
 
 test("merkit luetaan profiilisivulta kerran, tasoineen", () => {
   assert.deepEqual(lueMerkit(`<p>${lista}</p><a href="/x">muu</a><p>${lista}</p>`), [
