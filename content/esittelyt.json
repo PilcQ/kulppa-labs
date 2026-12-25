@@ -1575,6 +1575,16 @@
         }
       },
       {
+        "otsikko": "Mitä kotona on käynyt?",
+        "teksti": "Aikajana näyttää viime päivien käynnit, myös tuntemattomat. Kun tiedät, mikä laite on kyseessä, anna sille nimi. Näin löytyy myös lämpöpumppu, joka käynnistyy omia aikojaan.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-kaynyt.webp",
+          "leveys": 726,
+          "korkeus": 942,
+          "alt": "Eilinen kulutus 45,9 kilowattituntia jaettuna osiin. Tuntematon 3,5 kilowatin laite on käynyt kymmenen kertaa, ja sille voi antaa nimen."
+        }
+      },
+      {
         "otsikko": "Opeta omat laitteesi",
         "teksti": "Mittari näkee vain koko talon, joten aluksi yhtään laitetta ei tunneta. Käynnistä kiuas kerran, niin Sähkötaulu oppii tunnistamaan sen. Toistuvista kuormista se kysyy itse.",
         "kuva": {
@@ -1582,6 +1592,16 @@
           "leveys": 840,
           "korkeus": 519,
           "alt": "Uusi laite löytyi: 3,0 kilowattia, käynyt kuusi kertaa noin kello 22. Vaihtoehdot: lämminvesivaraaja, muu laite, en tiedä."
+        }
+      },
+      {
+        "otsikko": "Lieden levyt ja kodin valot",
+        "teksti": "Laitteella voi olla osia. Liesi näkyy yhtenä laitteena, vaikka levyjä on monta. Valoista, kytkimistä ja mittaavista pistorasioista voit koota oman ryhmän.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-ryhmat.webp",
+          "leveys": 840,
+          "korkeus": 681,
+          "alt": "Liesi käy, kolme osaa ja noin 2,2 kilowattia. Valaistus-ryhmän alla ovat eteinen, olohuoneen kattovalo, keittiön työvalo ja telkkari tehoineen."
         }
       },
       {
@@ -1617,10 +1637,11 @@
         "Kiuas",
         "Auton lataus",
         "Lämminvesivaraaja",
+        "Lämpöpumppu",
         "Liesi ja uuni",
         "Aurinkopaneelit"
       ],
-      "lopuksi": "Akkua ei vielä tueta. Invertterilämpöpumppu ja pienet laitteet tarvitsevat oman mittarin."
+      "lopuksi": "Lämpöpumppu tunnistuu, jos se käy täydellä teholla tai ei lainkaan. Invertteripumppu tarvitsee oman mittarin. Akkua ei vielä tueta."
     },
     "tarvitset": [
       {
@@ -1640,7 +1661,7 @@
     "tietoa": [
       {
         "otsikko": "Onko tätä kokeiltu oikealla mittarilla?",
-        "teksti": "Ei vielä. Ensimmäinen versio on testattu jäljitellyllä lukijalla, joten vertaa lukemia omaan mittariisi ennen kuin luotat niihin."
+        "teksti": "Kyllä, Sähkötaulu lukee jo oikeaa Cozify HAN -lukijaa yhdessä kodissa. Lukemien tarkkuutta ei ole vielä varmistettu, joten vertaa niitä omaan mittariisi. Laitteiden luvut ovat aina arvioita."
       },
       {
         "otsikko": "Voiko varoituksiin luottaa?",
