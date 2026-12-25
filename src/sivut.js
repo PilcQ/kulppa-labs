@@ -344,8 +344,15 @@ ${s.tietoa.map((t) => `      <div><h2>${esc(t.otsikko)}</h2><p>${esc(t.teksti)}<
   });
 }
 
-export function infosivu(info, yritys) {
-  const johdanto = Object.entries(info.linkit ?? {}).reduce((t, [nimi, osoite]) => t.replace(esc(nimi), () => `<a class="yhdessa" href="${esc(osoite)}">${esc(nimi)}</a>`), esc(info.johdanto));
+/** Tekstin nimet linkeiksi: { "GitHub": "https://…" }. Vain ensimmäinen osuma linkitetään. */
+const linkita = (teksti, linkit) => Object.entries(linkit ?? {}).reduce((t, [nimi, osoite]) => t.replace(esc(nimi), () => `<a class="yhdessa" href="${esc(osoite)}">${esc(nimi)}</a>`), esc(teksti));
+
+const merkkirivi = (merkit) => merkit.length ? `
+      <ul class="merkit" aria-label="GitHub-merkkini">
+${merkit.map((m) => `        <li><img src="../merkit/${esc(m.tiedosto)}" alt="${esc(m.nimi)}${m.taso ? `, ${esc(m.taso)}` : ""}" title="${esc(m.nimi)}" width="60" height="60" loading="lazy">${m.taso ? `<span aria-hidden="true">${esc(m.taso)}</span>` : ""}</li>`).join("\n")}
+      </ul>` : "";
+
+export function infosivu(info, yritys, merkit = []) {
   return sivu({
     otsikko: "Info: kuka Kulppa Labsin takana on",
     kuvaus: `Kuka Kulppa Labsin takana on ja miten täällä tehdään ohjelmia. ${info.nimi}.`,
@@ -355,14 +362,17 @@ export function infosivu(info, yritys) {
     <div class="muotokuva">${kuva(info.kuva, "../", info.nimi)}</div>
     <div>
       <h1>Kuka täällä koodaa?</h1>
-      <p class="johdanto">${johdanto}</p>
-      <a class="nappi" href="${esc(yritys.sahkoposti ? `mailto:${yritys.sahkoposti}` : yritys.github)}">Ota yhteyttä</a>
+      <p class="johdanto">${linkita(info.johdanto, info.linkit)}</p>
+      <div class="napit">
+        ${yritys.sahkoposti ? `<a class="nappi" href="mailto:${esc(yritys.sahkoposti)}">Ota yhteyttä</a>
+        ` : ""}<a class="nappi reuna" href="${esc(yritys.github)}" rel="me noopener"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="${yritys.githubIkoni}"/></svg>PilcQ GitHubissa</a>
+      </div>
     </div>
   </section>
   <div class="tietoa">
 ${info.osiot.map((o) => `    <section>
       <h2>${esc(o.otsikko)}</h2>
-      <p>${esc(o.teksti).replaceAll("Home Assistant -integraatioita", 'Home Assistant <span class="yhdessa">-integraatioita</span>')}</p>
+      <p>${linkita(o.teksti, o.linkit).replaceAll("Home Assistant -integraatioita", 'Home Assistant <span class="yhdessa">-integraatioita</span>')}</p>${o.merkit ? merkkirivi(merkit) : ""}
     </section>`).join("\n")}
   </div>
 </div>`,

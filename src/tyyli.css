@@ -130,6 +130,14 @@ html:not(.js) .piste { pointer-events: none; }
 .tietoa p { max-width: 46ch; margin-top: 8px; }
 .esittelysivu .tietoa h2 { font-size: 23px; line-height: 1.25; }
 
+.napit { display: flex; flex-wrap: wrap; gap: 14px; }
+.nappi.reuna { gap: 12px; padding: 0 26px; border: 2px solid var(--himmea); background: none; color: var(--jaa); }
+.nappi.reuna:hover { border-color: var(--jaa); background: var(--jaa); color: var(--syvyys); }
+.nappi svg { flex: none; fill: currentColor; }
+.merkit { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0 0; padding: 0; list-style: none; }
+.merkit li { position: relative; }
+.merkit span { position: absolute; right: -6px; bottom: -4px; padding: 0 8px; border-radius: 12px; background: var(--vesi); color: var(--jaa); font-size: 15px; font-weight: 600; }
+
 /* Integraation esittelysivu */
 .esittelysivu h2 { font-size: clamp(27px, 3vw, 40px); line-height: 1.12; }
 .esittelysivu h3 { margin: 0; font: 700 23px/1.25 Montserrat, system-ui, sans-serif; color: var(--jaa); }
