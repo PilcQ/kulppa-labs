@@ -177,7 +177,7 @@
       },
       {
         "otsikko": "Mitä kaverit näkevät",
-        "teksti": "Oletuksena lempinimen, kaupungin, tulokset, ennätykset, merkit ja viimeisimmän treenipäivän. Voit muuttaa valintoja Profiilissa. Muut treenitietosi, fiiliksesi ja muistiinpanosi näkyvät vain sinulle."
+        "teksti": "Oletuksena lempinimen, kaupungin, tulokset, ennätykset, merkit ja viimeisimmän treenipäivän. Tavoite on piilossa, kunnes sallit sen. Voit muuttaa valintoja Profiilissa. Muut treenitietosi, fiiliksesi ja muistiinpanosi näkyvät vain sinulle."
       },
       {
         "otsikko": "Noston vahvistus",
@@ -189,15 +189,11 @@
       },
       {
         "otsikko": "Tsempit 🔥 💪 👏",
-        "teksti": "Kannusta kaveria, kun hän on nostanut ennätyksen."
+        "teksti": "Lähetä kaverille Kova!, Vahva! tai Hienoa! Kaveri näkee sen sovelluksessa ja ilmoituksena, jos ilmoitukset ovat päällä."
       },
       {
         "otsikko": "Kova väite 🤔",
         "teksti": "Jos maksimi menee reilusti yli maailmanennätyksen, tulos näkyy vain nostajalle itselleen."
-      },
-      {
-        "otsikko": "Vertailu suomalaisiin",
-        "teksti": "Laskennallinen arvio siitä, kuinka moni samanikäinen suomalainen nostaa vähemmän kuin sinä."
       }
     ],
     "kuvanostot": [
@@ -273,6 +269,16 @@
         }
       },
       {
+        "otsikko": "Vertailu suomalaisiin",
+        "teksti": "Kehitys-välilehti näyttää, kuinka moni suomalainen nostaa arviolta vähemmän kuin sinä, kun ikä, sukupuoli ja paino otetaan huomioon. Luku on laskennallinen arvio, ei mittaus. Samasta kortista pääset muihin vertailuihin.",
+        "kuva": {
+          "tiedosto": "penkista-suomalaiset.webp",
+          "leveys": 716,
+          "korkeus": 448,
+          "alt": "Vertailu suomalaisiin: nostat ikään, sukupuoleen ja painoon nähden arviolta enemmän kuin noin 94 % suomalaisista"
+        }
+      },
+      {
         "otsikko": "Vertaa itseäsi muihin nostajiin",
         "teksti": "Näet, miten arvioitu maksimisi sijoittuu samanpainoisten salikävijöiden joukossa. Voit verrata tulostasi myös kansainvälisiin tai suomalaisiin kisanostajiin. Kisanostajien luvut ovat tavalliselle salikävijälle kovia. Vertailu on vapaaehtoinen, ja siihen tarvitaan sukupuoli, syntymävuosi ja paino.",
         "kuva": {
@@ -289,7 +295,7 @@
           "tiedosto": "penkista-yhteenveto.webp",
           "leveys": 716,
           "korkeus": 1102,
-          "alt": "Yhteenveto: paras arvioitu maksimi 108 kg, raskain nosto 95 kg, 18 treeniä, 7 huoltoa, 7 aerobista ja 16 merkkiä 44:stä"
+          "alt": "Yhteenveto: paras arvioitu maksimi 108 kg, raskain nosto 95 kg, 18 treeniä, 7 huoltoa, 7 aerobista ja 16 merkkiä 45:stä"
         }
       },
       {
@@ -314,13 +320,13 @@
         "kapea": true
       },
       {
-        "otsikko": "Treeniputki ja 44 merkkiä",
-        "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista, vaikka norsun verran. Aamuvirkku 🐦 tulee treenistä, jonka aloitat ennen klo 10. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
+        "otsikko": "Treeniputki ja 45 merkkiä",
+        "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista. Auton 🚗, norsun 🐘 ja valaan 🐋 verran kiloja voit nostaa uudelleen joka vuosineljännes, ja rekan 🚛 verran aina, kun uusi 76 000 kg täyttyy. Aamuvirkku 🐦 tulee treenistä, jonka aloitat ennen klo 10. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
         "kuva": {
           "tiedosto": "penkista-merkit.webp",
           "leveys": 716,
-          "korkeus": 3446,
-          "alt": "Omat merkit, 23 ansaittu 44:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset, yhteiset treenipäivät, Aamuvirkku ja Penkkisynttärit"
+          "korkeus": 3722,
+          "alt": "Omat merkit, 24 ansaittu 45:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset, yhteiset treenipäivät, Aamuvirkku ja Penkkisynttärit"
         },
         "pitka": true
       },
@@ -336,7 +342,7 @@
       },
       {
         "otsikko": "Merkit juhlapyhistä",
-        "teksti": "Yksi penkkitreeni juhlan aikaan tuo oman merkin: uusivuosi 🎆, pääsiäinen 🐣, vappu 🎈, juhannus 🌞, itsenäisyyspäivä 🇫🇮 ja joulu 🎅. Aikaa on muutama päivä juhlan ympärillä, ja tarkat päivät näkyvät merkin alla. Merkin voi saada uudelleen joka vuosi. Etusivu muistuttaa, kun juhla on käsillä.",
+        "teksti": "Yksi penkkitreeni juhlan aikaan tuo oman merkin: uusivuosi 🎆, pääsiäinen 🐣, vappu 🎈, juhannus 🌞, itsenäisyyspäivä 🇫🇮 ja joulu 🎅. Aikaa on muutama päivä juhlan ympärillä, ja tarkat päivät näkyvät merkin alla. Kun olet saanut merkin, siinä lukee juhlan oma päivä. Merkin voi saada uudelleen joka vuosi. Etusivu muistuttaa, kun juhla on käsillä.",
         "kuva": {
           "tiedosto": "penkista-juhlapyhat.webp",
           "leveys": 716,
@@ -366,13 +372,13 @@
         "kapea": true
       },
       {
-        "otsikko": "Näe, milloin kaverisi treenasi",
-        "teksti": "Kaverilistassa lukee, treenasiko kaveri tänään, eilen vai minä päivänä viimeksi. Vain penkkitreenit lasketaan. Oma viimeisin treenipäiväsi näkyy oletuksena kavereillesi, ja voit piilottaa sen Profiilissa.",
+        "otsikko": "Seuraa ja tsemppaa kavereita",
+        "teksti": "Kaverilistassa lukee, treenasiko kaveri tänään, eilen vai minä päivänä viimeksi. Vain penkkitreenit lasketaan. Tsemppaa kaveria yhdellä napautuksella: 🔥 Kova!, 💪 Vahva! tai 👏 Hienoa! Oma viimeisin treenipäiväsi näkyy oletuksena kavereillesi, ja voit piilottaa sen Profiilissa. Tavoitteesi näkyy kavereille vain, jos itse valitset niin.",
         "kuva": {
           "tiedosto": "penkista-kaverit.webp",
           "leveys": 716,
-          "korkeus": 1408,
-          "alt": "Kaverit-välilehti: kolme esimerkkikaveria, joiden kohdalla lukee Treenasi tänään, Treenasi eilen ja Treenasi viimeksi 21.12."
+          "korkeus": 1692,
+          "alt": "Kaverit-välilehti: kolmen esimerkkikaverin viimeisin treenipäivä, tulokset ja tsemppinapit Kova!, Vahva! ja Hienoa!"
         }
       },
       {
@@ -393,6 +399,16 @@
           "leveys": 716,
           "korkeus": 790,
           "alt": "Joulukuun kaverihaaste, jossa neljä nostajaa on kehityksen mukaan järjestyksessä"
+        }
+      },
+      {
+        "otsikko": "Ilmoitukset, vaikka sovellus on kiinni",
+        "teksti": "Saat tiedon, kun Penkkivuosi on valmis, merkkipäivä on huomenna, treenitauko venyy tai kaveri tsemppaa tai pyytää vahvistusta. Kavereiden viestien lisäksi ilmoituksia tulee enintään yksi päivässä, eikä yöllä yhtään. Valitset Profiilissa, mitä haluat. Ilmoitukset vaativat kirjautumisen ja puhelimen luvan. iPhonessa sovellus pitää ensin lisätä Koti-valikkoon.",
+        "kuva": {
+          "tiedosto": "penkista-ilmoitukset.webp",
+          "leveys": 716,
+          "korkeus": 978,
+          "alt": "Ilmoitusten valinnat: Penkkivuosi, Treenitauko, Kaverit ja Merkkipäivät ovat päällä"
         }
       },
       {
