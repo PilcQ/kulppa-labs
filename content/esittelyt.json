@@ -1549,5 +1549,107 @@
         "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti, eikä Kiertokapula Oy tue sitä."
       }
     ]
+  },
+  "sahkotaulu": {
+    "haku": {
+      "otsikko": "Sähkönkulutus vaiheittain Home Assistantiin",
+      "kuvaus": "Mahtuuko kiuas vielä päälle? Kodin sähkö vaiheittain Cozify HANista tai omista sensoreista. Maksuton Home Assistant -integraatio."
+    },
+    "johdanto": "Näet yhdellä silmäyksellä, paljonko kotisi käyttää sähköä juuri nyt ja mitä pääsulake vielä kestää. Yksi ruutu on yksi ampeeri.",
+    "kortti": {
+      "tiedosto": "esittely-sahko-kortti.webp",
+      "leveys": 840,
+      "korkeus": 741,
+      "alt": "Sähkötaulu-kortti: osto verkosta 7,49 kilowattia, vapaana 13,6 ampeeria. Kolmen vaiheen kuorma palkkeina, alla kiuas käynnissä, auton lataus ja liesi lepäävät."
+    },
+    "kuvatOtsikko": "Kysy ensin, kytke sitten",
+    "kuvat": [
+      {
+        "otsikko": "Mahtuuko vielä?",
+        "teksti": "Valitse laitteet, jotka haluat päälle yhtä aikaa. Kortti laskee, kestääkö pääsulake ne kaikki.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-mahtuuko.webp",
+          "leveys": 840,
+          "korkeus": 911,
+          "alt": "Kiuas mahtuu, ja tiukimmalle vaiheelle jää 4,9 ampeeria. Auton lataus ja keittotaso eivät mahdu samaan aikaan."
+        }
+      },
+      {
+        "otsikko": "Opeta omat laitteesi",
+        "teksti": "Mittari näkee vain koko talon, joten aluksi yhtään laitetta ei tunneta. Käynnistä kiuas kerran, niin Sähkötaulu oppii tunnistamaan sen. Toistuvista kuormista se kysyy itse.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-laitteet.webp",
+          "leveys": 840,
+          "korkeus": 519,
+          "alt": "Uusi laite löytyi: 3,0 kilowattia, käynyt kuusi kertaa noin kello 22. Vaihtoehdot: lämminvesivaraaja, muu laite, en tiedä."
+        }
+      },
+      {
+        "otsikko": "Kuitti päivän sähköstä",
+        "teksti": "Kuitti näyttää, mitä päivän sähkö maksoi ja mihin siitä iso osa meni. Tunnistettujen laitteiden luvut ovat arvioita.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-kuitti.webp",
+          "leveys": 840,
+          "korkeus": 662,
+          "alt": "Päivän sähkökuitti: auton lataus, kiuas, liesi ja muu kulutus kilowattitunteina ja euroina, alla yhteissumma."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Tieto ennen kuin sulake palaa",
+      "teksti": "Saat ilmoituksen, kun tilaa on enää vähän, kun kallis tehohuippu on tulossa tai kun jännite viittaa vikaan. Rajat ja viestin tekstin valitset itse.",
+      "kello": "18.42",
+      "viestit": [
+        {
+          "otsikko": "Sähköä vähän vapaana",
+          "teksti": "Vaiheella L1 on tilaa enää 1,8 A. Odota hetki ennen kuin kytket lisää."
+        },
+        {
+          "otsikko": "Tehohuippu tulossa",
+          "teksti": "Tunnin keskiteho on nousemassa yli 8 kW:n."
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Kotiin, jossa on iso sähkönkäyttäjä",
+      "teksti": "Hyötyä on eniten, kun samaan aikaan voi olla päällä monta näistä:",
+      "lista": [
+        "Kiuas",
+        "Auton lataus",
+        "Lämminvesivaraaja",
+        "Liesi ja uuni",
+        "Aurinkopaneelit"
+      ],
+      "lopuksi": "Akkua ei vielä tueta. Invertterilämpöpumppu ja pienet laitteet tarvitsevat oman mittarin."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Sähkötaulu on lisäosa siihen, ei erillinen sovellus. Kortit toimivat myös Home Assistantin puhelinsovelluksessa."
+      },
+      {
+        "otsikko": "Tieto sähkömittarista",
+        "teksti": "Cozify HAN -lukija, tai muu mittari, jonka sensorit ovat jo Home Assistantissa."
+      },
+      {
+        "otsikko": "Asenna ja lisää kortit",
+        "teksti": "Lisää Marketplaceen mukautettu repositorio ohjeen mukaan. Cozify HAN löytyy yleensä itsestään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-sahkotaulu#asennus",
+    "tietoa": [
+      {
+        "otsikko": "Onko tätä kokeiltu oikealla mittarilla?",
+        "teksti": "Ei vielä. Ensimmäinen versio on testattu jäljitellyllä lukijalla, joten vertaa lukemia omaan mittariisi ennen kuin luotat niihin."
+      },
+      {
+        "otsikko": "Voiko varoituksiin luottaa?",
+        "teksti": "Ne ovat apu, eivät suojalaite. Nollavian raja on arvio, ja varoitus voi puuttua tai tulla turhaan. Kortit eivät korvaa sulaketta tai verkkoyhtiön valvontaa."
+      },
+      {
+        "otsikko": "Lähteekö tietoja kotoa?",
+        "teksti": "Ei. Cozify HAN luetaan suoraan kotiverkosta, ja opetetut laitteet tallentuvat omaan Home Assistantiisi. Tämä on Kulppa Labsin harrasteprojekti, ei Cozifyn tuote."
+      }
+    ]
   }
 }

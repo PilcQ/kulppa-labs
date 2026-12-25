@@ -342,6 +342,23 @@
         "kerros": 3,
         "kulma": 102
       }
+    },
+    {
+      "id": "sahkotaulu",
+      "nimi": "Sähkötaulu",
+      "kysymys": "Mahtuuko kiuas vielä päälle?",
+      "teksti": "Kodin sähkö vaihe vaiheelta: mitä kuluu nyt, paljonko pääsulakkeella on tilaa ja mitkä isot laitteet käyvät.",
+      "linkki": "https://github.com/PilcQ/ha-sahkotaulu",
+      "domain": "sahkotaulu",
+      "kuva": {
+        "tiedosto": "sahkotaulu.webp",
+        "leveys": 720,
+        "korkeus": 635
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": 74
+      }
     }
   ],
   "etusivunKortit": [
