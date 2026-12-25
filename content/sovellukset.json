@@ -177,7 +177,7 @@
       },
       {
         "otsikko": "Mitä kaverit näkevät",
-        "teksti": "Oletuksena lempinimen, kaupungin, tulokset, ennätykset, merkit ja viimeisimmän treenipäivän. Tavoite on piilossa, kunnes sallit sen. Voit muuttaa valintoja Profiilissa. Muut treenitietosi, fiiliksesi ja muistiinpanosi näkyvät vain sinulle."
+        "teksti": "Lempinimen aina, ja oletuksena myös kaupungin, tulokset, ennätykset, merkit ja viimeisimmän treenipäivän. Tavoite on piilossa, kunnes sallit sen. Voit muuttaa valintoja Profiilissa. Muut treenitietosi, fiiliksesi ja muistiinpanosi näkyvät vain sinulle."
       },
       {
         "otsikko": "Noston vahvistus",
@@ -197,6 +197,36 @@
       }
     ],
     "kuvanostot": [
+      {
+        "otsikko": "Helppo alku uudelle",
+        "teksti": "Kun avaat sovelluksen ensimmäisen kerran, voit valita yksinkertaisen näkymän. Siinä ovat vain seuraava treeni, kirjaus ja kehitys. Neljän viikon päästä ensimmäisestä treenistä sovellus kysyy, näytetäänkö loputkin. Näkymän voi vaihtaa Profiilissa milloin vain.",
+        "kuva": {
+          "tiedosto": "penkista-aloitus.webp",
+          "leveys": 780,
+          "korkeus": 1688,
+          "alt": "Yksinkertainen näkymä uudelle käyttäjälle: Ensimmäinen treeni ja painike Aloita sekä ohje Näin penkkaat"
+        }
+      },
+      {
+        "otsikko": "Ensimmäinen treeni löytää aloituspainon",
+        "teksti": "Aloitat pelkällä tangolla ja teet 8 toistoa. Kerrot, miltä sarja tuntui, ja sovellus lisää painoa, kunnes se on sinulle sopiva. Seuraavat treeniehdotukset jatkavat siitä.",
+        "kuva": {
+          "tiedosto": "penkista-ensimmainen-treeni.webp",
+          "leveys": 780,
+          "korkeus": 1688,
+          "alt": "Ensimmäinen treeni: 30 kg, 8 toistoa ja kysymys, tuntuiko sarja kevyeltä, sopivalta vai liian raskaalta"
+        }
+      },
+      {
+        "otsikko": "Näin penkkaat",
+        "teksti": "Tekniikka neljänä piirroksena ja tavallisimmat virheet. Turvallisuus-osassa kerrotaan, miten penkkaat yksin ja mitä teet, jos tanko jää rinnalle. Ohje löytyy aina Profiilista.",
+        "kuva": {
+          "tiedosto": "penkista-nain-penkkaat.webp",
+          "leveys": 780,
+          "korkeus": 1688,
+          "alt": "Näin penkkaat -ohjeen piirroksia: asetu penkille, ota tangosta kiinni ja laske rinnan keskelle"
+        }
+      },
       {
         "otsikko": "Kirjaa sarja muutamalla napautuksella",
         "teksti": "Plus-nappi avaa kirjauksen miltä välilehdeltä tahansa. Isot napit osuvat kohdalleen myös treenin keskellä, ja kesken jäänyt treeni säilyy.",
@@ -290,13 +320,24 @@
       },
       {
         "otsikko": "Kaikki yhdessä yhteenvedossa",
-        "teksti": "Profiilista näet maksimisi, treenien, välipäivän huoltojen ja aerobisten määrät sekä kaikki ansaitsemasi merkit, uusin ensin.",
+        "teksti": "Profiilista näet maksimisi, nostetut kilot, treenien, välipäivän huoltojen ja aerobisten määrät sekä kaikki ansaitsemasi merkit, uusin ensin.",
         "kuva": {
           "tiedosto": "penkista-yhteenveto.webp",
           "leveys": 716,
-          "korkeus": 1102,
-          "alt": "Yhteenveto: paras arvioitu maksimi 108 kg, raskain nosto 95 kg, 18 treeniä, 7 huoltoa, 7 aerobista ja 16 merkkiä 45:stä"
+          "korkeus": 1514,
+          "alt": "Yhteenveto: paras arvioitu maksimi 108 kg, raskain nosto 95 kg, nostettu yhteensä 9 108 kg, 18 treeniä, 7 huoltoa, 7 aerobista ja 17 merkkiä 50:stä"
         }
+      },
+      {
+        "otsikko": "Jaa yhteenvetosi",
+        "teksti": "Yhteenvedosta saa kuvan, jossa ovat nostetut kilot, raskain nosto, arvioitu maksimi, treenit, pisin treeniputki ja merkit. Nimesi näkyy siinä vain, jos valitset niin. Oman painon merkki jää kuvasta pois, jottei painoasi voi päätellä.",
+        "kuva": {
+          "tiedosto": "penkista-yhteenvetokortti.webp",
+          "leveys": 580,
+          "korkeus": 1031,
+          "alt": "Jaettava yhteenveto: 9 108 kg nostettu penkistä, raskain nosto 95 kg, arvioitu maksimi 108 kg, 18 treeniä ja 17 merkkiä"
+        },
+        "kapea": true
       },
       {
         "otsikko": "Lähetä treenihistoriasi",
@@ -320,13 +361,13 @@
         "kapea": true
       },
       {
-        "otsikko": "Treeniputki ja 45 merkkiä",
+        "otsikko": "Treeniputki ja 50 merkkiä",
         "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista. Auton 🚗, norsun 🐘 ja valaan 🐋 verran kiloja voit nostaa uudelleen joka vuosineljännes, ja rekan 🚛 verran aina, kun uusi 76 000 kg täyttyy. Aamuvirkku 🐦 tulee treenistä, jonka aloitat ennen klo 10. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
         "kuva": {
           "tiedosto": "penkista-merkit.webp",
           "leveys": 716,
-          "korkeus": 3722,
-          "alt": "Omat merkit, 24 ansaittu 45:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset, yhteiset treenipäivät, Aamuvirkku ja Penkkisynttärit"
+          "korkeus": 3648,
+          "alt": "Omat merkit, 25 ansaittu 50:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset, yhteiset treenipäivät, Aamuvirkku ja Penkkisynttärit"
         },
         "pitka": true
       },
@@ -352,12 +393,12 @@
       },
       {
         "otsikko": "Merkit teemapäivistä",
-        "teksti": "Kun treenaat penkkiä juuri oikeana päivänä, saat teemapäivän merkin. Niitä on kuusi: Runebergin torttu 🧁, Saamelaisten kansallispäivä 💙, Sydämellinen nosto 💝, Sammon takoja 🔨, Ei aprillipila 🤡 ja Voiman päivä 🌌. Sovellus muistuttaa jo edellisenä päivänä, mutta ei silloin, kun se suosittelee lepoa.",
+        "teksti": "Kun treenaat penkkiä juuri oikeana päivänä, saat teemapäivän merkin. Niitä on yksitoista: Runebergin torttu 🧁, Saamelaisten kansallispäivä 💙, Sydämellinen nosto 💝, Sammon takoja 🔨, Ei aprillipila 🤡, Voiman päivä 🌌, Suklaalevyt 🍫, Kahvipumppi ☕, Korvapuustipunnerrus 🥐, Pieleen meni 💡 ja Ykkösnosto ☝️. Pieleen meni tulee epäonnistumisen päivänä, eikä siihen tarvita epäonnistunutta nostoa. Sovellus muistuttaa jo edellisenä päivänä, mutta ei silloin, kun se suosittelee lepoa.",
         "kuva": {
           "tiedosto": "penkista-teemapaivat.webp",
           "leveys": 716,
-          "korkeus": 762,
-          "alt": "Teemapäivien merkit ja päivät: 5.2., 6.2., 14.2., 28.2., 1.4. ja 4.5. Sydämellinen nosto ja Voiman päivä on ansaittu."
+          "korkeus": 1352,
+          "alt": "Teemapäivien merkit ja päivät: 5.2., 6.2., 14.2., 28.2., 1.4., 4.5., 7.7., 1.10., 4.10., 13.10. ja 11.11. Sydämellinen nosto, Voiman päivä ja Pieleen meni on ansaittu."
         }
       },
       {
