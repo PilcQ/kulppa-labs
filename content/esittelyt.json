@@ -1575,6 +1575,16 @@
         }
       },
       {
+        "otsikko": "Miten teho vaihtelee?",
+        "teksti": "Kolme vaihetta vierekkäin, päivän teho ja koko viikko samassa kortissa. Näet heti, minä päivänä ja mihin aikaan kulutus nousi huippuunsa. Luvut saa myös ampeereina.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-teho.webp",
+          "leveys": 748,
+          "korkeus": 1540,
+          "alt": "Koko koti käyttää nyt 6,73 kilowattia. Päivän huippu oli 10,6 kilowattia kello 18.45, ja viikon pylväistä korkein on tiistain 10,8 kilowattia."
+        }
+      },
+      {
         "otsikko": "Mitä kotona on käynyt?",
         "teksti": "Aikajana näyttää viime päivien käynnit, myös tuntemattomat. Kun tiedät, mikä laite on kyseessä, anna sille nimi. Näin löytyy myös lämpöpumppu, joka käynnistyy omia aikojaan.",
         "kuva": {
@@ -1650,7 +1660,7 @@
       },
       {
         "otsikko": "Tieto sähkömittarista",
-        "teksti": "Cozify HAN -lukija, tai muu mittari, jonka sensorit ovat jo Home Assistantissa."
+        "teksti": "Cozify HAN -lukija tai muu HAN-mittari tai laite, joka tuo tiedot Home Assistantiin. Kaikkien kolmen vaiheen tiedot tarvitaan."
       },
       {
         "otsikko": "Asenna ja lisää kortit",
