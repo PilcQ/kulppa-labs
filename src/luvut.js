@@ -1,7 +1,7 @@
 // GitHub-luvut integraatioiden kortteihin: mitä lasketaan ja milloin luku näytetään.
 
 /** Pieni luku ei kerro kävijälle mitään, joten se näytetään vasta näistä rajoista ylöspäin. */
-export const RAJAT = { tahdet: 10, lataukset: 100 };
+export const RAJAT = { tahdet: 10, lataukset: 100, asennukset: 10 };
 
 export const repo = (linkki) => linkki.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+?)\/?$/)?.[1];
 
@@ -23,6 +23,11 @@ export function tiivista(tiedot, julkaisut) {
 
 /** Kaikkien integraatioiden lataukset yhteensä. Sama luku integraatiosivulle ja Info-sivulle. */
 export const latauksiaYhteensa = (luvut) => Object.values(luvut).reduce((n, l) => n + l.lataukset, 0);
+
+/** Aktiiviset asennukset Home Assistantin omasta tilastosta. Siinä ovat vain Marketplacen oletusluettelon integraatiot
+    ja kodit, jotka jakavat käyttötiedot. Puuttuva integraatio ei siis tarkoita nollaa, ja lukua ei silloin ole. */
+export const asennukset = (tilasto, domain) => tilasto?.[domain]?.total;
+export const asennuksiaYhteensa = (luvut) => Object.values(luvut).reduce((n, l) => n + (l.asennukset ?? 0), 0);
 
 export const numero = (n) => n.toLocaleString("fi-FI");
 export const paiva = (aika) => new Intl.DateTimeFormat("fi-FI", { timeZone: "Europe/Helsinki" }).format(new Date(aika));

@@ -34,7 +34,9 @@ enintään 62 merkkiä, ja siinä on sana, jolla ihmiset hakevat. Uudelle integr
 
 **GitHub-luvut:** integraatiosivun versiot, päivät, tähdet ja lataukset haetaan GitHubista jokaisessa julkaisussa ja kerran
 päivässä (`npm run luvut`). Tähdet näkyvät 10:stä ja lataukset 100:sta ylöspäin; rajat ovat tiedostossa `src/luvut.js`.
-Integraatioiden määrä ja latausten summa näkyvät myös Info-sivulla. Yhteissumman vieressä on uusimpien versioiden osuus, joka alkaa nollasta, kun integraatiosta julkaistaan uusi versio.
+Integraatioiden määrä ja latausten summa näkyvät myös Info-sivulla. Aktiiviset asennukset (`domain` tiedostossa
+`content/projektit.json`) tulevat Home Assistantin tilastosta, ja ne ilmestyvät Info-sivulle itsestään 10:stä ylöspäin. Tilastossa
+ovat vain Marketplacen oletusluettelon integraatiot. Yhteissumman vieressä on uusimpien versioiden osuus, joka alkaa nollasta, kun integraatiosta julkaistaan uusi versio.
 Kävijän selain ei ota yhteyttä GitHubiin. Jos GitHub ei vastaa, julkaisu keskeytyy ja edellinen sivu jää voimaan. GitHub
 pysäyttää ajastuksen, jos repoon ei tule muutoksia 60 päivään: **Actions → Sivusto → Enable workflow**.
 
