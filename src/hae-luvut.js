@@ -2,7 +2,7 @@
 // Ajetaan julkaisussa ennen kokoamista, joten kävijän selain ei ota yhteyttä GitHubiin.
 import { readFileSync, writeFileSync } from "node:fs";
 import { setTimeout as odota } from "node:timers/promises";
-import { repo, tiivista } from "./luvut.js";
+import { asennukset, asennuksiaYhteensa, repo, tiivista } from "./luvut.js";
 
 const avain = process.env.GITHUB_TOKEN;
 
@@ -33,14 +33,30 @@ async function julkaisut(nimi) {
   }
 }
 
+/** Home Assistantin tilasto kaikista integraatioista. Ilman sitä sivu julkaistaan ilman asennusten määrää. */
+async function tilasto() {
+  try {
+    const v = await fetch("https://analytics.home-assistant.io/custom_integrations.json", { headers: { "user-agent": "kulppa-labs" }, signal: AbortSignal.timeout(30_000) });
+    if (!v.ok) throw new Error(`HTTP ${v.status}`);
+    return await v.json();
+  } catch (virhe) {
+    console.warn(`::warning::Asennusten määrää ei saatu (${virhe.message})`);
+    return null;
+  }
+}
+
 const { integraatiot } = JSON.parse(readFileSync("content/projektit.json", "utf8"));
 const luvut = {};
+const kaikkiAsennukset = await tilasto();
 for (const p of integraatiot) {
   const nimi = repo(p.linkki);
   const tiedot = nimi && (await hae(nimi));
   if (!tiedot) { console.warn(`::warning::${p.nimi}: repoa ei löydy, kortti jää ilman lukuja`); continue; }
   luvut[p.id] = tiivista(tiedot, await julkaisut(nimi));
+  const n = asennukset(kaikkiAsennukset, p.domain);
+  if (n !== undefined) luvut[p.id].asennukset = n;
   const { tahdet, lataukset, uusimmanLataukset, versio } = luvut[p.id];
   console.log(`${p.nimi}: ${versio ?? "ei julkaisua"}, tähtiä ${tahdet}, latauksia ${lataukset}, uusimmalla ${uusimmanLataukset}`);
 }
+console.log(`Home Assistantin tilastossa ${Object.values(luvut).filter((l) => l.asennukset !== undefined).length}/${integraatiot.length} integraatiota (tilastossa kaikkiaan ${Object.keys(kaikkiAsennukset ?? {}).length}), asennuksia ${asennuksiaYhteensa(luvut)}`);
 writeFileSync("content/luvut.json", `${JSON.stringify(luvut, null, 2)}\n`);

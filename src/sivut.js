@@ -1,5 +1,5 @@
 // Sivujen HTML. Sisältö tulee kansiosta content/.
-import { RAJAT, latauksiaYhteensa, numero, paiva } from "./luvut.js";
+import { RAJAT, asennuksiaYhteensa, latauksiaYhteensa, numero, paiva } from "./luvut.js";
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const luku = (n) => ["nolla", "yksi", "kaksi", "kolme", "neljä", "viisi", "kuusi", "seitsemän", "kahdeksan", "yhdeksän", "kymmenen", "yksitoista", "kaksitoista", "kolmetoista", "neljätoista", "viisitoista", "kuusitoista"][n] ?? String(n);
@@ -352,10 +352,10 @@ const merkkirivi = (merkit) => merkit.length ? `
 ${merkit.map((m) => `        <li><img src="../merkit/${esc(m.tiedosto)}" alt="${esc(m.nimi)}${m.taso ? `, ${esc(m.taso)}` : ""}" title="${esc(m.nimi)}" width="60" height="60" loading="lazy">${m.taso ? `<span aria-hidden="true">${esc(m.taso)}</span>` : ""}</li>`).join("\n")}
       </ul>` : "";
 
-/** Integraatioiden määrä ja lataukset isoina lukuina. Pieni latausmäärä jää pois kuten integraatiosivulla. */
+/** Integraatioiden määrä, lataukset ja aktiiviset asennukset isoina lukuina. Pienet luvut jäävät pois. */
 const lukurivi = (maara, luvut) => {
-  const latauksia = latauksiaYhteensa(luvut);
-  const osat = [[maara, "integraatiota"], ...(latauksia >= RAJAT.lataukset ? [[latauksia, "latausta"]] : [])];
+  const latauksia = latauksiaYhteensa(luvut), asennuksia = asennuksiaYhteensa(luvut);
+  const osat = [[maara, "integraatiota"], ...(latauksia >= RAJAT.lataukset ? [[latauksia, "latausta"]] : []), ...(asennuksia >= RAJAT.asennukset ? [[asennuksia, "käytössä"]] : [])];
   return `
       <ul class="luvut">
 ${osat.map(([n, nimi]) => `        <li><strong>${numero(n)}</strong> ${nimi}</li>`).join("\n")}

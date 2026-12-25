@@ -92,7 +92,7 @@
       "nimi": "Sveitsin rinteet",
       "kysymys": "Onko rinne auki?",
       "teksti": "Hyvinkään Sveitsin avoimet hissit ja rinteet, aukioloajat, laskusää ja keväällä UV-indeksi.",
-      "linkki": "https://github.com/PilcQ/ha-sveitsi-rinteet",
+      "linkki": "https://github.com/PilcQ/ha-sveitsi-rinteet", "domain": "sveitsi_rinteet",
       "kuva": {
         "tiedosto": "sveitsin-rinteet.webp",
         "leveys": 720,
@@ -108,7 +108,7 @@
       "nimi": "Jätskiauto",
       "kysymys": "Milloin jäätelöauto tulee?",
       "teksti": "Kertoo, milloin auto seuraavan kerran pysähtyy omalla pysäkilläsi.",
-      "linkki": "https://github.com/PilcQ/ha-jatskiauto",
+      "linkki": "https://github.com/PilcQ/ha-jatskiauto", "domain": "jatskiauto",
       "kuva": {
         "tiedosto": "jatskiauto.webp",
         "leveys": 466,
@@ -124,7 +124,7 @@
       "nimi": "Foraging Conditions",
       "kysymys": "Onko metsässä sieniä?",
       "teksti": "Sieni- ja marjakeli asteikolla 0–100, laskettuna sateesta ja maan lämmöstä.",
-      "linkki": "https://github.com/PilcQ/ha-foraging-conditions",
+      "linkki": "https://github.com/PilcQ/ha-foraging-conditions", "domain": "foraging_conditions",
       "kuva": {
         "tiedosto": "foraging.webp",
         "leveys": 800,
@@ -140,7 +140,7 @@
       "nimi": "Suomen hiihtoladut",
       "kysymys": "Onko latu ajettu?",
       "teksti": "Lähilatujen kunto, valaistus ja viimeisin kunnostus.",
-      "linkki": "https://github.com/PilcQ/ha-suomen-hiihtoladut",
+      "linkki": "https://github.com/PilcQ/ha-suomen-hiihtoladut", "domain": "hiihtoladut",
       "kuva": {
         "tiedosto": "hiihtoladut.webp",
         "leveys": 720,
@@ -156,7 +156,7 @@
       "nimi": "Kalavahti",
       "kysymys": "Saako kuhaa nyt kalastaa?",
       "teksti": "Rauhoitusajat, alamitat ja rajoitusalueet sekä arvio kalan syönnistä.",
-      "linkki": "https://github.com/PilcQ/ha-kalavahti",
+      "linkki": "https://github.com/PilcQ/ha-kalavahti", "domain": "kalavahti",
       "kuva": {
         "tiedosto": "kalavahti.webp",
         "leveys": 600,
@@ -172,7 +172,7 @@
       "nimi": "Antell-lounas",
       "kysymys": "Mitä tänään on lounaaksi?",
       "teksti": "Lounasravintolan päivän lista ja koko viikon ruoat.",
-      "linkki": "https://github.com/PilcQ/ha-antell-lounas",
+      "linkki": "https://github.com/PilcQ/ha-antell-lounas", "domain": "antell_lounas",
       "kuva": {
         "tiedosto": "antell.webp",
         "leveys": 436,
@@ -188,7 +188,7 @@
       "nimi": "Baltic Marine",
       "kysymys": "Mikä laiva tuolla menee?",
       "teksti": "Merisää, vedenkorkeus, veden laatu ja lähellä liikkuvat alukset.",
-      "linkki": "https://github.com/PilcQ/ha-baltic-marine",
+      "linkki": "https://github.com/PilcQ/ha-baltic-marine", "domain": "baltic_marine",
       "kuva": {
         "tiedosto": "baltic-marine.webp",
         "leveys": 800,
@@ -204,7 +204,7 @@
       "nimi": "Digitraffic",
       "kysymys": "Miksi tie on tukossa?",
       "teksti": "Onnettomuudet, tietyöt, tiesulut ja muut häiriöt kartalla ja listassa läheltäsi.",
-      "linkki": "https://github.com/PilcQ/ha-digitraffic",
+      "linkki": "https://github.com/PilcQ/ha-digitraffic", "domain": "digitraffic",
       "kuva": {
         "tiedosto": "digitraffic.webp",
         "leveys": 600,
@@ -220,7 +220,7 @@
       "nimi": "SRVA Finland",
       "kysymys": "Liikkuuko tiellä hirviä?",
       "teksti": "Riistaonnettomuudet lähialueella ja varoitus, kun riski kasvaa.",
-      "linkki": "https://github.com/PilcQ/ha-srva-finland",
+      "linkki": "https://github.com/PilcQ/ha-srva-finland", "domain": "srva",
       "kuva": {
         "tiedosto": "srva.webp",
         "leveys": 800,
@@ -236,7 +236,7 @@
       "nimi": "Eduskunta",
       "kysymys": "Miten edustajani äänesti?",
       "teksti": "Äänestykset, läsnäolo ja täysistunnot eduskunnan avoimesta datasta.",
-      "linkki": "https://github.com/PilcQ/ha-eduskunta",
+      "linkki": "https://github.com/PilcQ/ha-eduskunta", "domain": "eduskunta",
       "kuva": {
         "tiedosto": "eduskunta.webp",
         "leveys": 720,
@@ -252,7 +252,7 @@
       "nimi": "Nimipäivät",
       "kysymys": "Kenellä on tänään nimipäivä?",
       "teksti": "Tämän päivän ja huomisen nimipäivät sekä liputus- ja juhlapäivät almanakkatoimistolta.",
-      "linkki": "https://github.com/PilcQ/ha-nimipaivat",
+      "linkki": "https://github.com/PilcQ/ha-nimipaivat", "domain": "nimipaivat",
       "kuva": {
         "tiedosto": "nimipaivat.webp",
         "leveys": 600,
@@ -268,7 +268,7 @@
       "nimi": "M Room",
       "kysymys": "Onko parturissa jonoa?",
       "teksti": "Odotusaika, jono, lyhin jono ja etäisyys valitsemistasi M Room -liikkeistä.",
-      "linkki": "https://github.com/PilcQ/ha-mroom",
+      "linkki": "https://github.com/PilcQ/ha-mroom", "domain": "mroom",
       "kuva": {
         "tiedosto": "mroom.webp",
         "leveys": 600,
@@ -284,7 +284,7 @@
       "nimi": "Suomen ilmatila",
       "kysymys": "Voiko tänään lennättää?",
       "teksti": "Drone-vyöhykkeet, rajoitusalueet, NOTAMit, lähellä lentävät koneet ja tuoreet lintuhavainnot kodin ja mökin ympärillä, kartalla ja ilmoituksina.",
-      "linkki": "https://github.com/PilcQ/ha-fi-airspace",
+      "linkki": "https://github.com/PilcQ/ha-fi-airspace", "domain": "fi_airspace",
       "kuva": {
         "tiedosto": "ilmatila.webp",
         "leveys": 600,
@@ -300,7 +300,7 @@
       "nimi": "Riihimäki",
       "kysymys": "Mitä valtuustossa päätetään?",
       "teksti": "Riihimäen kaupunginvaltuuston kokoukset, esityslistat, päätökset, valtuutetut ja suorat lähetykset sekä ilmoitus, kun oma avainsana on esityslistalla.",
-      "linkki": "https://github.com/PilcQ/ha-riihimaki",
+      "linkki": "https://github.com/PilcQ/ha-riihimaki", "domain": "riihimaki",
       "kuva": {
         "tiedosto": "riihimaki.webp",
         "leveys": 720,
@@ -316,7 +316,7 @@
       "nimi": "Postin jakopäivät",
       "kysymys": "Tuleeko tänään postia?",
       "teksti": "Postin jakopäivät postinumerosi mukaan ja omien pakettien seuranta.",
-      "linkki": "https://github.com/PilcQ/ha-posti-jakopaivat",
+      "linkki": "https://github.com/PilcQ/ha-posti-jakopaivat", "domain": "posti_jakopaivat",
       "kuva": {
         "tiedosto": "postin-jakopaivat.webp",
         "leveys": 600,
@@ -332,7 +332,7 @@
       "nimi": "Kiertokapula",
       "kysymys": "Milloin roskis tyhjennetään?",
       "teksti": "Kiertokapulan jäteastioiden tyhjennyspäivät kortilla ja kalenterissa sekä muistutus puhelimeen.",
-      "linkki": "https://github.com/PilcQ/ha-kiertokapula",
+      "linkki": "https://github.com/PilcQ/ha-kiertokapula", "domain": "kiertokapula",
       "kuva": {
         "tiedosto": "kiertokapula.webp",
         "leveys": 600,

@@ -134,7 +134,7 @@ html:not(.js) .piste { pointer-events: none; }
 .nappi.reuna { gap: 12px; padding: 0 26px; border: 2px solid var(--himmea); background: none; color: var(--jaa); }
 .nappi.reuna:hover { border-color: var(--jaa); background: var(--jaa); color: var(--syvyys); }
 .nappi svg { flex: none; fill: currentColor; }
-.luvut { display: flex; flex-wrap: wrap; gap: 8px 36px; margin: 18px 0 0; padding: 0; list-style: none; color: var(--himmea); font-size: 16px; }
+.luvut { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 18px 0 0; padding: 0; list-style: none; color: var(--himmea); font-size: 16px; }
 .luvut strong { display: block; font: 800 36px/1.1 Montserrat, system-ui, sans-serif; letter-spacing: -0.02em; }
 .merkit { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0 0; padding: 0; list-style: none; }
 .merkit li { position: relative; }
