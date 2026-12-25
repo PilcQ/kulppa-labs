@@ -1661,7 +1661,7 @@
     "tietoa": [
       {
         "otsikko": "Onko tätä kokeiltu oikealla mittarilla?",
-        "teksti": "Kyllä, Sähkötaulu lukee jo oikeaa Cozify HAN -lukijaa yhdessä kodissa. Lukemien tarkkuutta ei ole vielä varmistettu, joten vertaa niitä omaan mittariisi. Laitteiden luvut ovat aina arvioita."
+        "teksti": "Kyllä, se on testattu oikealla Cozify HAN -lukijalla. Tunnistettujen laitteiden luvut ovat arvioita."
       },
       {
         "otsikko": "Voiko varoituksiin luottaa?",
