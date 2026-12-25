@@ -5,7 +5,7 @@
   "linkit": { "Kiona Finland": "https://www.kiona.com/fi" },
   "osiot": [
     { "otsikko": "Mitä täällä tehdään", "teksti": "Home Assistant -integraatioita, puhelinsovelluksia sekä konsultointia ja projekteja. Ne on tehty Suomen oloihin, ja ne toimivat suomeksi." },
-    { "otsikko": "Avoimesti", "teksti": "Integraatioiden lähdekoodi on GitHubissa kaikkien nähtävillä. Voit tarkistaa, miten ne toimivat, ilmoittaa virheestä tai ehdottaa parannusta." },
+    { "otsikko": "Avoimesti", "merkit": true, "linkit": { "GitHub": "https://github.com/PilcQ" }, "teksti": "Koodailupaikkani on GitHub, nimimerkillä PilcQ. Integraatioiden lähdekoodi on siellä kaikkien nähtävillä. Voit tarkistaa, miten ne toimivat, ilmoittaa virheestä tai ehdottaa parannusta." },
     { "otsikko": "Ilman seurantaa", "teksti": "Tällä sivustolla ei ole evästeitä, mainoksia eikä kävijäseurantaa." }
   ]
 }

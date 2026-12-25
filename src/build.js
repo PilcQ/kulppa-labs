@@ -12,9 +12,12 @@ yritys.some = yritys.some.map((s) => ({ ...s, polku: ikonit[s.ikoni] }));
 const esittelyt = json("content/esittelyt.json");
 const info = json("content/info.json");
 yritys.tekija = info.nimi;
+yritys.githubIkoni = ikonit.github;
 const sovellustekstit = json("content/sovellukset.json");
 projektit.sovellukset = projektit.sovellukset.map((s) => ({ ...s, ...sovellustekstit[s.id] }));
 const oikopolut = json("content/oikopolut.json");
+// GitHub-merkit haetaan julkaisussa (src/hae-merkit.js). Ilman niitä Info-sivu kootaan ilman merkkiriviä.
+const merkit = existsSync("public/merkit/merkit.json") ? json("public/merkit/merkit.json") : [];
 // GitHub-luvut haetaan julkaisussa (src/hae-luvut.js). Ilman niitä sivu kootaan ilman lukuja.
 const luvut = existsSync("content/luvut.json") ? json("content/luvut.json") : {};
 
@@ -29,7 +32,7 @@ const koodi = readFileSync("src/renkaat.js", "utf8");
 const versio = (sisalto) => createHash("sha256").update(sisalto).digest("hex").slice(0, 8);
 const versiot = new Map();
 function versioi(html) {
-  return html.replace(/(["'](?:(?:\.{1,2}\/)+|\/(?:[\w-]+\/)??))((?:kuvat\/|fontit\/)?[\w.-]+\.(?:css|js|svg|webp|png|woff2))(?=["'])/g, (_, alku, tiedosto) => {
+  return html.replace(/(["'](?:(?:\.{1,2}\/)+|\/(?:[\w-]+\/)??))((?:kuvat\/|fontit\/|merkit\/)?[\w.-]+\.(?:css|js|svg|webp|png|woff2))(?=["'])/g, (_, alku, tiedosto) => {
     if (!versiot.has(tiedosto)) {
       versiot.set(tiedosto, versio(tiedosto === "tyyli.css" ? tyyliV : tiedosto === "renkaat.js" ? koodi : readFileSync(`public/${tiedosto}`)));
     }
@@ -56,7 +59,7 @@ for (const s of projektit.sovellukset) {
   writeFileSync(`${ULOS}/sovellukset/${s.polku}/index.html`, versioi(sovellussivu(s, projektit.integraatiot.find((p) => p.id === s.integraatio), yritys)));
 }
 writeFileSync(`${ULOS}/robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${new URL("sitemap.xml", yritys.osoite).href}\n`);
-writeFileSync(`${ULOS}/info/index.html`, versioi(infosivu(info, yritys)));
+writeFileSync(`${ULOS}/info/index.html`, versioi(infosivu(info, yritys, merkit)));
 writeFileSync(`${ULOS}/404.html`, versioi(eiLoydy(yritys)));
 // Lyhyet osoitteet sovelluksiin, esim. www.kulppalabs.fi/antell/ → sovelluksen oma osoite.
 for (const [polku, kohde] of Object.entries(oikopolut)) {

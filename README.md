@@ -38,6 +38,10 @@ Yhteissumman vieressä on uusimpien versioiden osuus, joka alkaa nollasta, kun i
 Kävijän selain ei ota yhteyttä GitHubiin. Jos GitHub ei vastaa, julkaisu keskeytyy ja edellinen sivu jää voimaan. GitHub
 pysäyttää ajastuksen, jos repoon ei tule muutoksia 60 päivään: **Actions → Sivusto → Enable workflow**.
 
+**GitHub-merkit:** Info-sivun merkit (Achievements) luetaan julkiselta profiilisivulta jokaisessa julkaisussa ja kerran
+päivässä (`npm run merkit`), ja kuvat tallennetaan omalle sivustolle. Uusi merkki ja noussut taso tulevat näkyviin itsestään.
+GitHubilla ei ole merkeille rajapintaa. Jos haku ei onnistu, käytetään sivustolla jo olevia merkkejä ja ajoon tulee varoitus.
+
 ## Julkaisu
 
 1. Muuta repo julkiseksi (ilmaisella GitHub-tilillä Pages vaatii sen).
