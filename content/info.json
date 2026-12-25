@@ -4,7 +4,7 @@
   "johdanto": "Olen Jukka Talja, ja Kulppa Labs on minun pajani. Virallisesti olen kiinteistöautomaation ammattilainen ja työpaikkani on Kiona Finland, mutta pitäähän sitä harrastuksia olla, joten niistä enemmän täällä. Teen pieniä ohjelmia, jotka vastaavat arjen kysymyksiin: ovatko rinteet auki, mitä tänään on lounaaksi ja milloin bussi lähtee.",
   "linkit": { "Kiona Finland": "https://www.kiona.com/fi" },
   "osiot": [
-    { "otsikko": "Mitä täällä tehdään", "teksti": "Home Assistant -integraatioita, puhelinsovelluksia sekä konsultointia ja projekteja. Ne on tehty Suomen oloihin, ja ne toimivat suomeksi." },
+    { "otsikko": "Mitä täällä tehdään", "luvut": true, "teksti": "Home Assistant -integraatioita, puhelinsovelluksia sekä konsultointia ja projekteja. Ne on tehty Suomen oloihin, ja ne toimivat suomeksi." },
     { "otsikko": "Avoimesti", "merkit": true, "linkit": { "GitHub": "https://github.com/PilcQ" }, "teksti": "Koodailupaikkani on GitHub, nimimerkillä PilcQ. Integraatioiden lähdekoodi on siellä kaikkien nähtävillä. Voit tarkistaa, miten ne toimivat, ilmoittaa virheestä tai ehdottaa parannusta." },
     { "otsikko": "Ilman seurantaa", "teksti": "Tällä sivustolla ei ole evästeitä, mainoksia eikä kävijäseurantaa." }
   ]
