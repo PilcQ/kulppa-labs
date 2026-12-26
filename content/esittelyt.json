@@ -1685,7 +1685,7 @@
       },
       {
         "otsikko": "Voivatko laitteet mennä sekaisin?",
-        "teksti": "Voivat. Mittari näkee vain tehon ja vaiheen, ei laitetta. Jos kahvinkeitin ja mikro ottavat saman tehon samalta vaiheelta, ne näyttävät samalta. Mittaava pistorasia toisella laitteella ratkaisee asian."
+        "teksti": "Voivat. Mittari näkee vain tehon ja vaiheen, ei laitetta. Jos kahvinkeitin ja mikro ottavat saman tehon samalta vaiheelta, ne näyttävät samalta. Mittaava pistorasia voi auttaa, mutta laitteet, joilla ei ole omaa mittausta, voivat silti sekoittua keskenään. Jos tiedolla ei ole väliä, laitteen voi jättää taustakulutukseen ja ottaa myöhemmin takaisin."
       },
       {
         "otsikko": "Voiko varoituksiin luottaa?",
