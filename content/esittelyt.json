@@ -1586,22 +1586,22 @@
       },
       {
         "otsikko": "Mitä kotona on käynyt?",
-        "teksti": "Aikajana näyttää viime päivien käynnit, myös tuntemattomat. Kun tiedät, mikä laite on kyseessä, anna sille nimi. Näin löytyy myös lämpöpumppu, joka käynnistyy omia aikojaan.",
+        "teksti": "Aikajana näyttää viime päivien käynnit, myös tuntemattomat. Viiva kertoo, missä kohtaa päivää ollaan nyt. Kun tiedät, mikä laite on kyseessä, anna sille nimi. Näin löytyy myös lämpöpumppu, joka käynnistyy omia aikojaan.",
         "kuva": {
           "tiedosto": "esittely-sahko-kaynyt.webp",
-          "leveys": 726,
-          "korkeus": 942,
-          "alt": "Eilinen kulutus 45,9 kilowattituntia jaettuna osiin. Tuntematon 3,5 kilowatin laite on käynyt kymmenen kertaa, ja sille voi antaa nimen."
+          "leveys": 762,
+          "korkeus": 1264,
+          "alt": "Tämän päivän kulutus 40,4 kilowattituntia jaettuna osiin. Tuntematon 3,5 kilowatin laite on käynyt kahdeksan kertaa, ja sille voi antaa nimen. Viiva näyttää kellonajan 19.40."
         }
       },
       {
         "otsikko": "Opeta omat laitteesi",
-        "teksti": "Mittari näkee vain koko talon, joten aluksi yhtään laitetta ei tunneta. Käynnistä kiuas kerran, niin Sähkötaulu oppii tunnistamaan sen. Toistuvista kuormista se kysyy itse.",
+        "teksti": "Mittari näkee vain koko talon, joten aluksi yhtään laitetta ei tunneta. Käynnistä kiuas kerran, niin Sähkötaulu oppii tunnistamaan sen. Toistuvista kuormista se kysyy itse ja näyttää, milloin laite on viime päivinä käynyt.",
         "kuva": {
           "tiedosto": "esittely-sahko-laitteet.webp",
           "leveys": 840,
-          "korkeus": 519,
-          "alt": "Uusi laite löytyi: 3,0 kilowattia, käynyt kuusi kertaa noin kello 22. Vaihtoehdot: lämminvesivaraaja, muu laite, en tiedä."
+          "korkeus": 869,
+          "alt": "Uusi laite löytyi: 3,0 kilowattia, käynyt kuusi kertaa noin kello 22. Neljän päivän käynnit näkyvät palkkeina. Vaihtoehdot: lämminvesivaraaja, muu laite, en tiedä."
         }
       },
       {
