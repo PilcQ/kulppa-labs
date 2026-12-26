@@ -1640,7 +1640,7 @@
         "kuva": {
           "tiedosto": "esittely-sahko-nollavika.webp",
           "leveys": 708,
-          "korkeus": 1036,
+          "korkeus": 1270,
           "alt": "Hahmotelma ilmoituksesta puhelimessa: mahdollinen nollavika, viisi toimintaohjetta sekä painikkeet Soita vikapalveluun ja Kuittaa. Puhelinnumero on esimerkki."
         }
       },
@@ -1650,7 +1650,7 @@
         "kuva": {
           "tiedosto": "esittely-sahko-punainen.webp",
           "leveys": 840,
-          "korkeus": 806,
+          "korkeus": 973,
           "alt": "Punainen jännitekortti: mahdollinen nollavika, viisi toimintaohjetta ja jännitteet L1 262, L2 198 ja L3 231 volttia. Luvut ja puhelinnumero ovat esimerkkejä."
         }
       }
