@@ -1576,12 +1576,12 @@
       },
       {
         "otsikko": "Miten teho vaihtelee?",
-        "teksti": "Kolme vaihetta vierekkäin, päivän teho ja koko viikko samassa kortissa. Näet heti, minä päivänä ja mihin aikaan kulutus nousi huippuunsa. Jokaisen vaiheen viisari kertoo, kuinka lähellä pääsulakkeen rajaa ollaan.",
+        "teksti": "Kolme vaihetta vierekkäin, päivän teho ja koko viikko samassa kortissa. Näet heti, minä päivänä ja mihin aikaan kulutus nousi huippuunsa, ja vaihdat yhdellä painalluksella eiliseen. Jokaisen vaiheen viisari kertoo, kuinka lähellä pääsulakkeen rajaa ollaan.",
         "kuva": {
           "tiedosto": "esittely-sahko-teho.webp",
           "leveys": 748,
-          "korkeus": 1536,
-          "alt": "Koko koti käyttää nyt 6,73 kilowattia. Vaiheiden viisarit ovat vihreällä. Päivän huippu oli 13,4 kilowattia kello 20.00, ja se on myös viikon korkein."
+          "korkeus": 1586,
+          "alt": "Koko koti käyttää nyt 3,83 kilowattia. Vaiheiden viisarit ovat vihreällä. Valittuna on eilinen: huippu oli 8,5 kilowattia kello 19.10, ja se on myös viikon korkein."
         }
       },
       {
