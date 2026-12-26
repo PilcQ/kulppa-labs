@@ -1636,12 +1636,22 @@
       },
       {
         "otsikko": "Hälytys mahdollisesta nollaviasta",
-        "teksti": "Nollavika voi olla hengenvaarallinen. Jos jännitteet viittaavat siihen, puhelimiin tulee kriittinen ilmoitus ja ohjeet, mitä tehdä. Se soi 2 minuutin välein, kunnes joku kuittaa sen, enintään tunnin. Valitset vain puhelimet ja annat verkkoyhtiösi vikapalvelun numeron, ja ilmoitusta voi kokeilla etukäteen. Raja on arvio, eikä ilmoitus korvaa verkkoyhtiön valvontaa.",
+        "teksti": "Nollavika voi olla hengenvaarallinen. Jos jännitteet viittaavat siihen, puhelimiin tulee kriittinen ilmoitus ja ohjeet, mitä tehdä. Se soi 2 minuutin välein, kunnes joku kuittaa sen, enintään tunnin. Valitset vain puhelimet ja annat verkkoyhtiösi vikapalvelun numeron, ja ilmoitusta voi kokeilla etukäteen. Kokeilussa puhelimen ilmoituksen alussa lukee KOKEILU, eikä jännitekortti muutu. Raja on arvio, eikä ilmoitus korvaa verkkoyhtiön valvontaa.",
         "kuva": {
           "tiedosto": "esittely-sahko-nollavika.webp",
           "leveys": 708,
           "korkeus": 1036,
           "alt": "Hahmotelma ilmoituksesta puhelimessa: mahdollinen nollavika, viisi toimintaohjetta sekä painikkeet Soita vikapalveluun ja Kuittaa. Puhelinnumero on esimerkki."
+        }
+      },
+      {
+        "otsikko": "Kortti muuttuu punaiseksi",
+        "teksti": "Oikeassa viassa myös Home Assistantin jännitekortti muuttuu punaiseksi ja näyttää samat ohjeet sekä vaiheiden jännitteet. Se tapahtuu itsestään, kunhan kortti on lisätty näkymääsi. Kortti palaa tavalliseksi, kun jännitteet ovat olleet kunnossa minuutin, mutta puhelin soi, kunnes joku kuittaa.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-punainen.webp",
+          "leveys": 840,
+          "korkeus": 806,
+          "alt": "Punainen jännitekortti: mahdollinen nollavika, viisi toimintaohjetta ja jännitteet L1 262, L2 198 ja L3 231 volttia. Luvut ja puhelinnumero ovat esimerkkejä."
         }
       }
     ],
