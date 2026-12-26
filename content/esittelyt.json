@@ -1596,7 +1596,7 @@
       },
       {
         "otsikko": "Opeta omat laitteesi",
-        "teksti": "Mittari näkee vain koko talon, joten aluksi yhtään laitetta ei tunneta. Käynnistä kiuas kerran, niin Sähkötaulu oppii tunnistamaan sen. Toistuvista kuormista se kysyy itse ja näyttää, milloin laite on viime päivinä käynyt.",
+        "teksti": "Mittari näkee vain koko talon, joten aluksi yhtään laitetta ei tunneta. Käynnistä kiuas kerran, niin Sähkötaulu oppii tunnistamaan sen. Toistuvista kuormista se kysyy itse ja näyttää, milloin laite on käynyt. Tuntemattoman laitteen voi nimetä myös silloin, kun se on päällä. Alle 500 watin laitteita ei ehdoteta, ja rajaa voi muuttaa.",
         "kuva": {
           "tiedosto": "esittely-sahko-laitteet.webp",
           "leveys": 840,
@@ -1626,12 +1626,12 @@
       },
       {
         "otsikko": "Kuitti päivän sähköstä",
-        "teksti": "Kuitti näyttää, mitä päivän sähkö maksoi ja mihin siitä iso osa meni. Kun annat siirtohinnan, näet erikseen sähkön, siirron ja sähköveron. Tunnistettujen laitteiden luvut ovat arvioita.",
+        "teksti": "Kuitti näyttää, mitä päivän sähkö maksoi ja mihin siitä iso osa meni. Kun annat siirtohinnan, näet erikseen sähkön, siirron ja sähköveron. Kuukausimaksut ovat omilla riveillään. Tunnistettujen laitteiden luvut ovat arvioita.",
         "kuva": {
           "tiedosto": "esittely-sahko-kuitti.webp",
-          "leveys": 840,
-          "korkeus": 1190,
-          "alt": "Eilisen sähkökuitti: auton lataus, liesi, kiuas ja muu kulutus, yhteensä 8,52 euroa. Summa on jaettu sähköön, siirtoon ja sähköveroon."
+          "leveys": 748,
+          "korkeus": 1394,
+          "alt": "Tämän päivän sähkökuitti: lämminvesivaraaja, kiuas, liesi, astianpesukone, pyykinpesukone ja muu kulutus, yhteensä 5,87 euroa. Summa on jaettu sähköön, siirtoon ja sähköveroon, ja kuukausimaksut ovat alla erikseen."
         }
       }
     ],
