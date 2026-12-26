@@ -1637,7 +1637,7 @@
       {
         "ankkuri": "nollavika",
         "otsikko": "Hälytys mahdollisesta nollaviasta",
-        "teksti": "Nollavika voi olla hengenvaarallinen. Jos jännitteet viittaavat siihen, puhelimiin tulee kriittinen ilmoitus ja ohjeet, mitä tehdä. Se soi 2 minuutin välein, kunnes joku kuittaa sen, enintään tunnin. Ilmoitusta voi kokeilla etukäteen. Kokeilussa puhelimen ilmoituksen alussa lukee KOKEILU, eikä jännitekortti muutu. Raja on arvio, eikä ilmoitus korvaa verkkoyhtiön valvontaa.",
+        "teksti": "Nollavika voi olla hengenvaarallinen. Jos jännitteet viittaavat siihen, puhelimiin tulee kriittinen ilmoitus ja ohjeet, mitä tehdä. Se soi 2 minuutin välein, kunnes joku kuittaa sen, enintään tunnin. Voit kokeilla hälytystä etukäteen painamalla jännitekortin alareunasta Kokeile hälytystä. Kokeilussa sekä kortissa että puhelimessa lukee KOKEILU. Raja on arvio, eikä ilmoitus korvaa verkkoyhtiön valvontaa.",
         "kuva": {
           "tiedosto": "esittely-sahko-nollavika.webp",
           "leveys": 708,
