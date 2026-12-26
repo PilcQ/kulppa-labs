@@ -1684,6 +1684,10 @@
         "teksti": "Kyllä, se on testattu oikealla Cozify HAN -lukijalla. Tunnistettujen laitteiden luvut ovat arvioita."
       },
       {
+        "otsikko": "Mitkä laitteet tunnistetaan parhaiten?",
+        "teksti": "Suuret tehot ja suuret, äkilliset muutokset: kiuas, varaaja, auton lataus, liesi ja vedenkeitin. Yli noin 500 watin laite tunnistuu yleensä hyvin, jos se käynnistyy ja sammuu kerralla. Alle 300 watin laite tai laite, jonka teho muuttuu liukuen, tarvitsee oman tehosensorin."
+      },
+      {
         "otsikko": "Voivatko laitteet mennä sekaisin?",
         "teksti": "Voivat. Mittari näkee vain tehon ja vaiheen, ei laitetta. Jos kahvinkeitin ja mikro ottavat saman tehon samalta vaiheelta, ne näyttävät samalta. Mittaava pistorasia voi auttaa, mutta laitteet, joilla ei ole omaa mittausta, voivat silti sekoittua keskenään. Jos tiedolla ei ole väliä, laitteen voi jättää taustakulutukseen ja ottaa myöhemmin takaisin."
       },
