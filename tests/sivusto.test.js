@@ -130,3 +130,8 @@ test("puhelimessa on sama valikko kuin leveällä näytöllä, ja etusivu nimeä
   const pika = lue("index.html").match(/<nav class="pikalinkit"[\s\S]*?<\/nav>/)[0];
   for (const x of projektit.sovellukset) assert.ok(pika.includes(x.nimi), x.nimi);
 });
+
+test("Suorat linkit nollavikaohjeeseen toimivat", () => {
+  const sivu = readFileSync("dist/home-assistant/sahkotaulu/index.html", "utf8");
+  for (const id of ["nollavika", "jannitekortti"]) assert.equal(sivu.split(`id="${id}"`).length, 2, id);
+});

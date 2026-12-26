@@ -230,7 +230,7 @@ export function esittelysivu(p, e, yritys, sovellus) {
   </section>
   <section class="leveys e-kuvat">
     <h2>${esc(e.kuvatOtsikko)}</h2>
-${e.kuvat.map((k) => `    <div class="e-rivi">
+${e.kuvat.map((k) => `    <div class="e-rivi"${k.ankkuri ? ` id="${esc(k.ankkuri)}"` : ""}>
       <div><h3>${esc(k.otsikko)}</h3><p>${esc(k.teksti)}</p></div>
       ${kuva(k.kuva, j, k.kuva.alt, ' loading="lazy"')}
     </div>`).join("\n")}

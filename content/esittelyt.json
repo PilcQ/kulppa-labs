@@ -1635,6 +1635,7 @@
         }
       },
       {
+        "ankkuri": "nollavika",
         "otsikko": "Hälytys mahdollisesta nollaviasta",
         "teksti": "Nollavika voi olla hengenvaarallinen. Jos jännitteet viittaavat siihen, puhelimiin tulee kriittinen ilmoitus ja ohjeet, mitä tehdä. Se soi 2 minuutin välein, kunnes joku kuittaa sen, enintään tunnin. Ilmoitusta voi kokeilla etukäteen. Kokeilussa puhelimen ilmoituksen alussa lukee KOKEILU, eikä jännitekortti muutu. Raja on arvio, eikä ilmoitus korvaa verkkoyhtiön valvontaa.",
         "kuva": {
@@ -1645,6 +1646,7 @@
         }
       },
       {
+        "ankkuri": "jannitekortti",
         "otsikko": "Kortti muuttuu punaiseksi",
         "teksti": "Oikeassa viassa myös Home Assistantin jännitekortti muuttuu punaiseksi ja näyttää samat ohjeet sekä vaiheiden jännitteet. Se tapahtuu itsestään, kunhan kortti on lisätty näkymääsi. Kortti palaa tavalliseksi, kun jännitteet ovat olleet kunnossa minuutin, mutta puhelin soi, kunnes joku kuittaa. Kun valitset verkkoyhtiösi asetuksissa, ohjeissa näkyvät sen nimi ja vikapalvelun numero. Numero on valmiina 31 yhtiöltä, ja voit aina kirjoittaa sen itse.",
         "kuva": {
