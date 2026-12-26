@@ -1605,6 +1605,16 @@
         }
       },
       {
+        "otsikko": "Näet heti, mikä on päällä",
+        "teksti": "Päällä olevat laitteet ovat listan alussa, ja lepäävät odottavat kuvakkeina alla. Kuvake tulee laitteen nimen perusteella, ja voit vaihtaa sen. Jos kaksi laitetta näyttää mittarista samalta, kortti varoittaa siitä.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-lista.webp",
+          "leveys": 748,
+          "korkeus": 1230,
+          "alt": "Ilma-vesilämpöpumppu käy, uuni on tauolla ja vedenkeitin sammui 4 minuuttia sitten. Viisi muuta laitetta lepää kuvakkeina. Kahvinkeitin, liesi ja mikro voivat sekoittua."
+        }
+      },
+      {
         "otsikko": "Lieden levyt ja kodin valot",
         "teksti": "Laitteella voi olla osia. Liesi näkyy yhtenä laitteena, vaikka levyjä on monta. Valoista, kytkimistä ja mittaavista pistorasioista voit koota oman ryhmän.",
         "kuva": {
@@ -1616,12 +1626,12 @@
       },
       {
         "otsikko": "Kuitti päivän sähköstä",
-        "teksti": "Kuitti näyttää, mitä päivän sähkö maksoi ja mihin siitä iso osa meni. Tunnistettujen laitteiden luvut ovat arvioita.",
+        "teksti": "Kuitti näyttää, mitä päivän sähkö maksoi ja mihin siitä iso osa meni. Kun annat siirtohinnan, näet erikseen sähkön, siirron ja sähköveron. Tunnistettujen laitteiden luvut ovat arvioita.",
         "kuva": {
           "tiedosto": "esittely-sahko-kuitti.webp",
           "leveys": 840,
-          "korkeus": 662,
-          "alt": "Päivän sähkökuitti: auton lataus, kiuas, liesi ja muu kulutus kilowattitunteina ja euroina, alla yhteissumma."
+          "korkeus": 1190,
+          "alt": "Eilisen sähkökuitti: auton lataus, liesi, kiuas ja muu kulutus, yhteensä 8,52 euroa. Summa on jaettu sähköön, siirtoon ja sähköveroon."
         }
       }
     ],
@@ -1672,6 +1682,10 @@
       {
         "otsikko": "Onko tätä kokeiltu oikealla mittarilla?",
         "teksti": "Kyllä, se on testattu oikealla Cozify HAN -lukijalla. Tunnistettujen laitteiden luvut ovat arvioita."
+      },
+      {
+        "otsikko": "Voivatko laitteet mennä sekaisin?",
+        "teksti": "Voivat. Mittari näkee vain tehon ja vaiheen, ei laitetta. Jos kahvinkeitin ja mikro ottavat saman tehon samalta vaiheelta, ne näyttävät samalta. Mittaava pistorasia toisella laitteella ratkaisee asian."
       },
       {
         "otsikko": "Voiko varoituksiin luottaa?",
