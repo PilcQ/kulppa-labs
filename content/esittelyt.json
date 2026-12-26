@@ -1626,12 +1626,12 @@
       },
       {
         "otsikko": "Kuitti päivän sähköstä",
-        "teksti": "Kuitti näyttää, mitä päivän sähkö maksoi ja mihin siitä iso osa meni. Kun annat siirtohinnan, näet erikseen sähkön, siirron ja sähköveron. Kuukausimaksut ovat omilla riveillään. Tunnistettujen laitteiden luvut ovat arvioita.",
+        "teksti": "Kuitti näyttää, mitä päivän sähkö maksoi ja mihin siitä iso osa meni. Kun annat siirtohinnan, näet erikseen sähkön, siirron ja sähköveron. Kuukausimaksut ovat omilla riveillään, ja alareunan linkistä pääset muuttamaan hintoja. Tunnistettujen laitteiden luvut ovat arvioita.",
         "kuva": {
           "tiedosto": "esittely-sahko-kuitti.webp",
           "leveys": 748,
-          "korkeus": 1394,
-          "alt": "Tämän päivän sähkökuitti: lämminvesivaraaja, kiuas, liesi, astianpesukone, pyykinpesukone ja muu kulutus, yhteensä 5,87 euroa. Summa on jaettu sähköön, siirtoon ja sähköveroon, ja kuukausimaksut ovat alla erikseen."
+          "korkeus": 1518,
+          "alt": "Tämän päivän sähkökuitti: lämminvesivaraaja, kiuas, liesi, astianpesukone, pyykinpesukone ja muu kulutus, yhteensä 5,87 euroa. Summa on jaettu sähköön, siirtoon ja sähköveroon, ja kuukausimaksut ovat alla erikseen. Alimpana on linkki Muuta hintoja ja maksuja."
         }
       },
       {
