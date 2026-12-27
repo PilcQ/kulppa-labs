@@ -1606,7 +1606,7 @@
       },
       {
         "otsikko": "Näet heti, mikä on päällä",
-        "teksti": "Päällä olevat laitteet ovat listan alussa, ja lepäävät odottavat kuvakkeina alla. Kuvake tulee laitteen nimen perusteella, ja voit vaihtaa sen. Jos kaksi laitetta näyttää mittarista samalta, kortti varoittaa siitä.",
+        "teksti": "Päällä olevat laitteet ovat listan alussa, ja lepäävät odottavat kuvakkeina alla. Kuvake tulee laitteen nimen perusteella, ja voit vaihtaa sen. Jos kaksi laitetta näyttää mittarista samalta, kortti varoittaa siitä. Kun laitteella on oma tehomittari Home Assistantissa, kortti voi huomata sen ja ehdottaa liittämistä.",
         "kuva": {
           "tiedosto": "esittely-sahko-lista.webp",
           "leveys": 748,
