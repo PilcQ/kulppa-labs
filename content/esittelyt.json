@@ -1722,5 +1722,102 @@
         "teksti": "Ei. Cozify HAN luetaan suoraan kotiverkosta, ja opetetut laitteet tallentuvat omaan Home Assistantiisi. Tämä on Kulppa Labsin harrasteprojekti, ei Cozifyn tuote."
       }
     ]
+  },
+  "reittitankkaus": {
+    "haku": {
+      "otsikko": "Halvin bensa reitin varrelta Home Assistantiin",
+      "kuvaus": "Mistä tankata tänään? Vertaa bensan ja dieselin hintoja oman reittisi varrelta. Maksuton Home Assistant -integraatio, hinnat Litrahinta.netistä."
+    },
+    "johdanto": "Tallenna reitti, esimerkiksi töistä kotiin, ja näet sen varrelta halvimman ilmoitetun hinnan. Hintoja on vielä vähän, mutta voit ilmoittaa niitä itse.",
+    "kortti": {
+      "tiedosto": "esittely-reittitankkaus-kortti.webp",
+      "leveys": 720,
+      "korkeus": 756,
+      "alt": "Reittitankkaus-kortti: reitti Kotiin, halvin 95E10 on Linnan Tankissa 1,810 euroa litralta, ilmoitettu 2 tuntia sitten."
+    },
+    "kuvatOtsikko": "Koko matka yhdellä silmäyksellä",
+    "kuvat": [
+      {
+        "otsikko": "Asemat matkan varrella",
+        "teksti": "Kartta näyttää hinnat reitilläsi. Väri kertoo hinnan iän: vihreä on alle kolme päivää vanha ja punainen yli viikon.",
+        "kuva": {
+          "tiedosto": "esittely-reittitankkaus-kartta.webp",
+          "leveys": 756,
+          "korkeus": 640,
+          "alt": "Kartta reitistä Tampereelta Hämeenlinnaan ja kahdeksan aseman hinnat sen varrella."
+        }
+      },
+      {
+        "otsikko": "Halvin ensin",
+        "teksti": "Valitse 95E10, 98E5 tai diesel ja se, kuinka kauas reitiltä olet valmis poikkeamaan. Etäisyys mitataan linnuntietä.",
+        "kuva": {
+          "tiedosto": "esittely-reittitankkaus-lista.webp",
+          "leveys": 756,
+          "korkeus": 525,
+          "alt": "Lista viidestä asemasta halvimmasta alkaen, 1,810 eurosta 1,836 euroon litralta."
+        }
+      },
+      {
+        "otsikko": "Puuttuuko hinta? Ilmoita se",
+        "teksti": "Linkki vie aseman sivulle Litrahinta.netiin, jossa voit ilmoittaa hinnan. Siitä on hyötyä myös muille.",
+        "kuva": {
+          "tiedosto": "esittely-reittitankkaus-ilmoita.webp",
+          "leveys": 756,
+          "korkeus": 242,
+          "alt": "Kaksi asemaa ilman hintaa, kummankin vieressä linkki Ilmoita hinta."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Vinkki, kun lähdet töistä",
+      "teksti": "Kun lähdet valitsemastasi paikasta, puhelimeesi tulee matkan halvin asema. Napautus avaa ajo-ohjeen. Voit saada viestin myös silloin, kun hinta laskee rajasi alle. Jos reitillä ei ole hintaa, viestiä ei tule.",
+      "kello": "16.05",
+      "viestit": [
+        {
+          "otsikko": "⛽ Halvin tankkaus matkan varrella",
+          "teksti": "Linnan Tankki, Esimerkkilä: 95E10 1,810 €/l, ilmoitettu tänään."
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Samaa reittiä ajaville ja matkaan lähteville",
+      "teksti": "Voit hakea halvimman aseman:",
+      "lista": [
+        "Työmatkalle",
+        "Mökkimatkalle",
+        "Mille tahansa uudelle matkalle",
+        "95E10-, 98E5- ja dieselautoon"
+      ],
+      "lopuksi": "Hintoja on vielä vähän: 27.12.2026 niitä oli vain yhdeksällä asemalla koko Suomessa. Omalla reitilläsi ei siis ehkä ole vielä yhtään, ellet ilmoita ensimmäistä."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Reittitankkaus on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Maksuton avain reittejä varten",
+        "teksti": "Luo tunnus HeiGIT-palveluun ja kopioi sieltä avain. Se tallentuu vain omaan Home Assistantiisi."
+      },
+      {
+        "otsikko": "Asenna ja lisää reitti",
+        "teksti": "Kerro, mistä lähdet ja minne ajat. Lisää sitten kortti näkymääsi."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/Reittitankkaus#asennus-marketplacesta",
+    "tietoa": [
+      {
+        "otsikko": "Mistä hinnat tulevat?",
+        "teksti": "Litrahinta.netistä, jossa autoilijat ilmoittavat hintoja itse. Tarkista hinta aina asemalla, sillä se on voinut muuttua."
+      },
+      {
+        "otsikko": "Kuka näkee, missä ajan?",
+        "teksti": "Reittisi tallentuvat omaan Home Assistantiisi. Reittipalvelu HeiGIT saa matkan alku- ja loppupisteen sekä paikkahaut. Kulppa Labs ei saa mitään."
+      },
+      {
+        "otsikko": "Maksaako tämä jotain?",
+        "teksti": "Ei. Integraatio, hinnat ja reittiavain ovat maksuttomia. Avaimella on päiväraja, mutta tallennetut reitit eivät kuluta sitä."
+      }
+    ]
   }
 }
