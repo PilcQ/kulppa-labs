@@ -1707,7 +1707,7 @@
       },
       {
         "otsikko": "Mitkä laitteet tunnistetaan parhaiten?",
-        "teksti": "Suuret tehot ja suuret, äkilliset muutokset: kiuas, varaaja, auton lataus, liesi ja vedenkeitin. Yli noin 500 watin laite tunnistuu yleensä hyvin, jos se käynnistyy ja sammuu kerralla. Alle 300 watin laite tai laite, jonka teho muuttuu liukuen, tarvitsee oman tehosensorin."
+        "teksti": "Suuret tehot ja suuret, äkilliset muutokset: kiuas, varaaja, auton lataus, liesi ja vedenkeitin. Yli noin 500 watin laite tunnistuu yleensä hyvin, jos se käynnistyy ja sammuu kerralla. Alle 300 watin laite tai laite, jonka teho muuttuu liukuen, tarvitsee oman tehosensorin. Induktioliettä ei tunnisteta luotettavasti, koska sen teho muuttuu portaattomasti."
       },
       {
         "otsikko": "Voivatko laitteet mennä sekaisin?",
