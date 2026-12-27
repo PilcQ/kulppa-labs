@@ -1,0 +1,614 @@
+{
+  "sveitsin-rinteet-nyt": {
+    "polku": "sveitsin-rinteet",
+    "kategoria": "SportsApplication",
+    "haku": {
+      "otsikko": "Sveitsin rinteet nyt: Hyvinkään rinnetilanne puhelimeen",
+      "kuvaus": "Näe puhelimesta, montako hissiä ja rinnettä Hyvinkään Sveitsissä on auki, sekä aukioloajat, sää ja bussit. Maksuton, ei sovelluskauppaa."
+    },
+    "kysymys": "Ovatko Sveitsin rinteet auki?",
+    "johdanto": "Sveitsin rinteet nyt näyttää Hyvinkään Sveitsin avoimet hissit ja rinteet, aukioloajat, rinnesään ja bussit yhdellä napautuksella.",
+    "sisalto": [
+      {
+        "otsikko": "Hissit ja rinteet",
+        "teksti": "Montako viidestä hissistä ja kymmenestä rinteestä on auki juuri nyt."
+      },
+      {
+        "otsikko": "Aukioloajat",
+        "teksti": "Tämä päivä, huominen ja koko viikko. Myös pyhien poikkeukset."
+      },
+      {
+        "otsikko": "Rinnesää",
+        "teksti": "Lämpötila, tuuli ja sade rinteiden kohdalta Ilmatieteen laitokselta."
+      },
+      {
+        "otsikko": "Bussit",
+        "teksti": "Linjan 8 vuorot rautatieaseman ja hiihtokeskuksen välillä arkisin."
+      },
+      {
+        "otsikko": "Kutsu kaveri",
+        "teksti": "Lähdetäänkö laskemaan? -rivi lähettää rinnetilanteen kaverille."
+      }
+    ],
+    "tietoa": [
+      {
+        "otsikko": "Kuinka tuoreita tiedot ovat?",
+        "teksti": "Tiedot haetaan noin vartin välein hiihtokeskuksen sivuilta."
+      },
+      {
+        "otsikko": "Kenen sovellus tämä on?",
+        "teksti": "Kulppa Labsin epävirallinen harrasteprojekti. Sveitsin hiihtokeskus ei ole tehnyt sitä."
+      }
+    ]
+  },
+  "antell-lounas-nyt": {
+    "polku": "antell-lounas",
+    "kategoria": "LifestyleApplication",
+    "haku": {
+      "otsikko": "Antell-lounas nyt: lounaslista puhelimeen",
+      "kuvaus": "Antell-ravintolan päivän lounaslista, hinta ja viikon ruoat puhelimen aloitusnäytöltä. Maksuton, ei sovelluskauppaa eikä kirjautumista."
+    },
+    "kysymys": "Mitä Antellissa on tänään lounaaksi?",
+    "johdanto": "Antell-lounas nyt avaa oman Antell-ravintolasi päivän lounaslistan suoraan puhelimen aloitusnäytöltä. Valitset ravintolan kerran, ja sovellus muistaa sen.",
+    "sisalto": [
+      {
+        "otsikko": "Päivän lista",
+        "teksti": "Pääruoat, lisukkeet ja jälkiruoat sekä hinta ja lounasaika."
+      },
+      {
+        "otsikko": "Ruokavaliot",
+        "teksti": "Merkinnät, kuten laktoositon, maidoton ja gluteeniton, jokaisen ruoan perässä."
+      },
+      {
+        "otsikko": "Koko viikko",
+        "teksti": "Napauta päivää, niin näet sen lounaan. Lounaattomana päivänä näet listan seuraavan lounaspäivän."
+      },
+      {
+        "otsikko": "Lähin ravintola",
+        "teksti": "Sovellus voi valita lähimmän ravintolan puhelimen sijainnin mukaan. Sijainti pysyy puhelimessa."
+      },
+      {
+        "otsikko": "Kutsu kaveri",
+        "teksti": "Lähdetäänkö lounaalle? -rivi lähettää päivän ruoat kaverille."
+      },
+      {
+        "otsikko": "Myös ilman verkkoa",
+        "teksti": "Viimeksi haettu lista näkyy, vaikka yhteys katkeaisi."
+      }
+    ],
+    "tietoa": [
+      {
+        "otsikko": "Mitkä ravintolat ovat mukana?",
+        "teksti": "Antellin lounasravintolat, jotka julkaisevat listansa Antellin sivuilla. Lista haetaan neljästi päivässä."
+      },
+      {
+        "otsikko": "Kenen sovellus tämä on?",
+        "teksti": "Kulppa Labsin epävirallinen harrasteprojekti. Antell ei ole tehnyt sitä. Varmista allergia-asiat aina ravintolasta."
+      }
+    ]
+  },
+  "mroom-jono-nyt": {
+    "polku": "mroom-jono",
+    "kategoria": "LifestyleApplication",
+    "haku": {
+      "otsikko": "M Room -jono nyt: odotusaika puhelimeen",
+      "kuvaus": "M Room -liikkeen odotusaika, jono, parturit ja aukioloajat puhelimen aloitusnäytöltä. Maksuton, ei sovelluskauppaa eikä kirjautumista."
+    },
+    "kysymys": "Paljonko M Roomissa on jonoa?",
+    "johdanto": "M Room -jono nyt näyttää oman M Room -liikkeesi odotusajan heti, kun avaat sen. Valitset liikkeen kerran, ja kuvake avaa aina saman liikkeen.",
+    "sisalto": [
+      {
+        "otsikko": "Odotusaika isolla",
+        "teksti": "Vihreä alle 20 minuuttia, keltainen alle tunnin, punainen sitä pidempi."
+      },
+      {
+        "otsikko": "Parturit",
+        "teksti": "Ketkä ovat töissä ja paljonko kullakin on jonoa."
+      },
+      {
+        "otsikko": "Liity jonoon",
+        "teksti": "Painike vie M Roomin omaan jonotukseen."
+      },
+      {
+        "otsikko": "Aukioloajat",
+        "teksti": "Seuraavat seitsemän päivää."
+      },
+      {
+        "otsikko": "Lähin liike",
+        "teksti": "Sovellus voi valita lähimmän liikkeen puhelimen sijainnin mukaan."
+      },
+      {
+        "otsikko": "Suosikkiliikkeet",
+        "teksti": "Merkitse liikkeet tähdellä, niin näet niiden odotusajat vierekkäin."
+      },
+      {
+        "otsikko": "Palvelut ja hinnat",
+        "teksti": "Sekä osoite, reittiohjeet ja puhelinnumero."
+      }
+    ],
+    "tietoa": [
+      {
+        "otsikko": "Kuinka tuore jonotieto on?",
+        "teksti": "Se päivittyy minuutin välein. Odotusaika on M Roomin oma arvio."
+      },
+      {
+        "otsikko": "Kenen sovellus tämä on?",
+        "teksti": "Kulppa Labsin epävirallinen harrasteprojekti. M Room ei ole tehnyt sitä."
+      }
+    ]
+  },
+  "penkista-nousee": {
+    "polku": "penkista-nousee",
+    "kategoria": "HealthApplication",
+    "haku": {
+      "otsikko": "Penkistä Nousee: penkkimaksimi ja treenipäiväkirja",
+      "kuvaus": "Penkkipunnerruksen treenipäiväkirja puhelimeen: laskee arvioidun maksimin (1RM) ja piirtää kehityskäyrän. Maksuton, ei sovelluskauppaa."
+    },
+    "kysymys": "Paljonko penkistä nousee?",
+    "johdanto": "Penkistä Nousee on penkkipunnerruksen treenipäiväkirja. Kirjaa paino ja toistot, niin sovellus laskee arvioidun maksimisi ja piirtää kehityskäyrän.",
+    "sisalto": [
+      {
+        "otsikko": "Arvioitu maksimi",
+        "teksti": "Sovellus laskee mistä tahansa sarjasta painon, jonka jaksaisit arviolta nostaa kerran (1RM)."
+      },
+      {
+        "otsikko": "Ennätykset 🏆",
+        "teksti": "Arvioitu maksimi ja raskain nosto erikseen. Uudesta ennätyksestä saat heti ilmoituksen ja jaettavan kuvan."
+      },
+      {
+        "otsikko": "Kehityskäyrä",
+        "teksti": "Näet kehityksen ja arvion siitä, milloin tavoite täyttyy."
+      },
+      {
+        "otsikko": "Treenipäiväkirja",
+        "teksti": "Sarjat, treenifiilis ja muistiinpanot. Treeniä voi muokata jälkikäteen."
+      },
+      {
+        "otsikko": "Lepoajastin",
+        "teksti": "Halutessasi 2 minuutin ajastin käynnistyy, kun lisäät treeniin sarjan."
+      },
+      {
+        "otsikko": "Myös ilman verkkoa",
+        "teksti": "Treenin kirjaaminen onnistuu salilla, vaikka yhteys katkeaisi."
+      },
+      {
+        "otsikko": "Kaverit",
+        "teksti": "Hall of Fame näyttää kavereiden tulokset ja sen, onko nosto vahvistettu."
+      },
+      {
+        "otsikko": "Mitä kaverit näkevät",
+        "teksti": "Lempinimen aina, ja oletuksena myös kaupungin, salin, tulokset, ennätykset, merkit ja viimeisimmän treenipäivän. Tavoite on piilossa, kunnes sallit sen. Voit muuttaa valintoja Profiilissa. Muut treenitietosi, fiiliksesi ja muistiinpanosi näkyvät vain sinulle."
+      },
+      {
+        "otsikko": "Noston vahvistus",
+        "teksti": "Valitset itse, ketkä kaverit vahvistavat nostosi. Kun usea vahvistaa saman noston, siinä lukee esimerkiksi ”Vahvistettu ✓ ×3”. Punainen numero kertoo odottavat pyynnöt, ja kaveri voi myös vastata ”En vahvista”."
+      },
+      {
+        "otsikko": "Kaverimerkit 🤝",
+        "teksti": "Merkin saat 1, 5 ja 10 kaverista, vahvistetusta tuloksesta, kaverin tuloksen vahvistamisesta ja kaverihaasteen voitosta. Kaverimerkit vaativat kirjautumisen."
+      },
+      {
+        "otsikko": "Tsempit 🔥 💪 👏",
+        "teksti": "Lähetä kaverille Kova!, Vahva! tai Hienoa! Kaveri näkee sen sovelluksessa ja ilmoituksena, jos ilmoitukset ovat päällä."
+      },
+      {
+        "otsikko": "Kova väite 🤔",
+        "teksti": "Jos maksimi menee reilusti yli maailmanennätyksen, tulos näkyy vain nostajalle itselleen."
+      }
+    ],
+    "kuvanostot": [
+      {
+        "otsikko": "Helppo alku uudelle",
+        "teksti": "Kun avaat sovelluksen ensimmäisen kerran, voit valita yksinkertaisen näkymän. Siinä ovat vain seuraava treeni, kirjaus ja kehitys. Neljän viikon päästä ensimmäisestä treenistä sovellus kysyy, näytetäänkö loputkin. Näkymän voi vaihtaa Profiilissa milloin vain.",
+        "kuva": {
+          "tiedosto": "penkista-aloitus.webp",
+          "leveys": 780,
+          "korkeus": 1688,
+          "alt": "Yksinkertainen näkymä uudelle käyttäjälle: Ensimmäinen treeni ja painike Aloita sekä ohje Näin penkkaat"
+        }
+      },
+      {
+        "otsikko": "Ensimmäinen treeni löytää aloituspainon",
+        "teksti": "Aloitat pelkällä tangolla ja teet 8 toistoa. Kerrot, miltä sarja tuntui, ja sovellus lisää painoa, kunnes se on sinulle sopiva. Seuraavat treeniehdotukset jatkavat siitä.",
+        "kuva": {
+          "tiedosto": "penkista-ensimmainen-treeni.webp",
+          "leveys": 780,
+          "korkeus": 1688,
+          "alt": "Ensimmäinen treeni: 30 kg, 8 toistoa ja kysymys, tuntuiko sarja kevyeltä, sopivalta vai liian raskaalta"
+        }
+      },
+      {
+        "otsikko": "Näin penkkaat",
+        "teksti": "Tekniikka neljänä piirroksena ja tavallisimmat virheet. Turvallisuus-osassa kerrotaan, miten penkkaat yksin ja mitä teet, jos tanko jää rinnalle. Ohje löytyy aina Profiilista.",
+        "kuva": {
+          "tiedosto": "penkista-nain-penkkaat.webp",
+          "leveys": 780,
+          "korkeus": 1688,
+          "alt": "Näin penkkaat -ohjeen piirroksia: asetu penkille, ota tangosta kiinni ja laske rinnan keskelle"
+        }
+      },
+      {
+        "otsikko": "Kirjaa sarja muutamalla napautuksella",
+        "teksti": "Plus-nappi avaa kirjauksen miltä välilehdeltä tahansa. Isot napit osuvat kohdalleen myös treenin keskellä, ja kesken jäänyt treeni säilyy.",
+        "kuva": {
+          "tiedosto": "penkista-kirjaus.webp",
+          "leveys": 780,
+          "korkeus": 1690,
+          "alt": "Kirjaa treeni: paino 85 kiloa, viisi toistoa ja kaksi lisättyä sarjaa"
+        }
+      },
+      {
+        "otsikko": "Päivän treeni valmiina",
+        "teksti": "Sovellus ehdottaa sarjat ja painon viime viikkojen tulostesi mukaan. Näet myös lämmittelyn, kevyemmän loppusarjan ja sen, mitkä levyt tankoon tulevat.",
+        "kuva": {
+          "tiedosto": "penkista-treeniehdotus.webp",
+          "leveys": 704,
+          "korkeus": 1592,
+          "alt": "Treeniehdotus: kolme lämmittelysarjaa, 3 × 8 toistoa 75 kilolla, loppusarja 37,5 kilolla ja tangon levyt"
+        }
+      },
+      {
+        "otsikko": "Välipäivän huolto",
+        "teksti": "Treenittömänä päivänä sovellus ehdottaa kolmea kevyttä liikettä: yhtä yläselälle, yhtä lavoille ja yhtä rintarangan liikkuvuuteen. Kolme ohjelmaa vuorottelee, ja ohjelma vaihtuu, kun olet tehnyt huollon. Lopussa on vapaaehtoinen venytys. Aikaa menee noin 5 minuuttia, ja huolloista saa merkkejä. Liikkeet ja toistomäärät ovat oma arviomme. Ehdotus näkyy viikon ajan treenistä, ja sen saa pois Profiilista.",
+        "kuva": {
+          "tiedosto": "penkista-huolto.webp",
+          "leveys": 704,
+          "korkeus": 2352,
+          "alt": "Välipäivän huolto, ohjelma 2/3: kuminauhan veto kasvoja kohti, seinäliuku, kissa–lehmä ja vapaaehtoinen rintalihaksen venytys piirroksina"
+        },
+        "pitka": true
+      },
+      {
+        "otsikko": "Aerobinen 20 min",
+        "teksti": "Välipäivän huollon yhteydessä voit merkitä myös 20 minuutin aerobisen. Lajeja ovat kävely, koiran ulkoilutus, juoksu, pyöräily, maastopyöräily, uinti, hiihto, laskettelu, suunnistus, seinäkiipeily, trampoliini, lumityöt ja muu. Aerobinen on vapaaehtoinen ja hyväksi kunnolle ja terveydelle. Sopiva vauhti on sellainen, että pystyt vielä puhumaan. Aerobisesta saa omat merkkinsä.",
+        "kuva": {
+          "tiedosto": "penkista-aerobinen.webp",
+          "leveys": 704,
+          "korkeus": 560,
+          "alt": "Aerobinen 20 min: lajiksi on valittu kävely, tällä viikolla 1/2 ja tässä kuussa 7/8, sekä painike Aerobinen tehty"
+        }
+      },
+      {
+        "otsikko": "Näe, miten voima kasvaa",
+        "teksti": "Kehityskäyrä näyttää arvioidun maksimin, raskaimman noston ja ansaitsemasi merkit. Katkoviiva arvioi, milloin saavutat tavoitteesi.",
+        "kuva": {
+          "tiedosto": "penkista-kehityskayra.webp",
+          "leveys": 716,
+          "korkeus": 1094,
+          "alt": "Kehityskäyrä, jossa arvioitu maksimi ja raskain nosto nousevat viikosta toiseen ja merkit näkyvät käyrällä"
+        }
+      },
+      {
+        "otsikko": "Viikon, kuukauden ja vuoden kilot",
+        "teksti": "Treenit-välilehti näyttää, paljonko olet nostanut tällä viikolla, tässä kuussa ja tänä vuonna. Samassa kortissa ovat myös välipäivän huollot ja aerobiset, kun olet merkinnyt ensimmäisen.",
+        "kuva": {
+          "tiedosto": "penkista-kilot.webp",
+          "leveys": 716,
+          "korkeus": 258,
+          "alt": "Kortti, jossa näkyvät nostetut kilot, huollot ja aerobiset viikolta 51, joulukuulta ja vuodelta 2026"
+        }
+      },
+      {
+        "otsikko": "Ennätykset treeni treeniltä",
+        "teksti": "Treenilistasta näet, missä treenissä teit ennätyksen ja mitkä merkit siitä sait. Merkintä kertoo, paraniko nosto, toistot vai arvioitu maksimi.",
+        "kuva": {
+          "tiedosto": "penkista-treenilista.webp",
+          "leveys": 716,
+          "korkeus": 1858,
+          "alt": "Tallennetut treenit, joissa on merkintöjä: uusi ennätys nostossa, arvioidussa maksimissa ja toistoissa, sekä ansaitut merkit"
+        }
+      },
+      {
+        "otsikko": "Vertailu suomalaisiin",
+        "teksti": "Kehitys-välilehti näyttää, kuinka moni suomalainen nostaa arviolta vähemmän kuin sinä, kun ikä, sukupuoli ja paino otetaan huomioon. Luku on laskennallinen arvio, ei mittaus. Samasta kortista pääset muihin vertailuihin.",
+        "kuva": {
+          "tiedosto": "penkista-suomalaiset.webp",
+          "leveys": 716,
+          "korkeus": 448,
+          "alt": "Vertailu suomalaisiin: nostat ikään, sukupuoleen ja painoon nähden arviolta enemmän kuin noin 94 % suomalaisista"
+        }
+      },
+      {
+        "otsikko": "Vertaa itseäsi muihin nostajiin",
+        "teksti": "Näet, miten arvioitu maksimisi sijoittuu samanpainoisten salikävijöiden joukossa. Voit verrata tulostasi myös kansainvälisiin tai suomalaisiin kisanostajiin. Kisanostajien luvut ovat tavalliselle salikävijälle kovia. Vertailu on vapaaehtoinen, ja siihen tarvitaan sukupuoli, syntymävuosi ja paino.",
+        "kuva": {
+          "tiedosto": "penkista-vertailu.webp",
+          "leveys": 716,
+          "korkeus": 1088,
+          "alt": "Vertailu salikävijöihin: arvioitu maksimi 108 kg on enemmän kuin noin 90 prosentilla samanpainoisista. Lähde: GymStreak 2026, CC BY 4.0"
+        }
+      },
+      {
+        "otsikko": "Kaikki yhdessä yhteenvedossa",
+        "teksti": "Profiilista näet maksimisi, nostetut kilot, treenien, välipäivän huoltojen ja aerobisten määrät sekä kaikki ansaitsemasi merkit, uusin ensin.",
+        "kuva": {
+          "tiedosto": "penkista-yhteenveto.webp",
+          "leveys": 716,
+          "korkeus": 1514,
+          "alt": "Yhteenveto: paras arvioitu maksimi 108 kg, raskain nosto 95 kg, nostettu yhteensä 9 108 kg, 18 treeniä, 7 huoltoa, 7 aerobista ja 17 merkkiä 50:stä"
+        }
+      },
+      {
+        "otsikko": "Jaa yhteenvetosi",
+        "teksti": "Yhteenvedosta saa kuvan, jossa ovat nostetut kilot, raskain nosto, arvioitu maksimi, treenit, pisin treeniputki ja merkit. Nimesi näkyy siinä vain, jos valitset niin. Oman painon merkki jää kuvasta pois, jottei painoasi voi päätellä.",
+        "kuva": {
+          "tiedosto": "penkista-yhteenvetokortti.webp",
+          "leveys": 580,
+          "korkeus": 1031,
+          "alt": "Jaettava yhteenveto: 9 108 kg nostettu penkistä, raskain nosto 95 kg, arvioitu maksimi 108 kg, 18 treeniä ja 17 merkkiä"
+        },
+        "kapea": true
+      },
+      {
+        "otsikko": "Lähetä treenihistoriasi",
+        "teksti": "Saat kaikki treenit, huollot ja aerobiset tekstinä omaan sähköpostiisi tai puhelimen jakovalikkoon, vaikka valmentajalle lähetettäväksi. Viesti ei kulje palvelimemme kautta, ja fiilikset ja muistiinpanot voit jättää pois.",
+        "kuva": {
+          "tiedosto": "penkista-treenihistoria.webp",
+          "leveys": 704,
+          "korkeus": 1136,
+          "alt": "Lähetä treenihistoria: vapaaehtoinen sähköpostiosoite, valinnat, viestin sisältö ja painike Avaa sähköpostissa"
+        }
+      },
+      {
+        "otsikko": "Jaa ennätyksesi",
+        "teksti": "Uudesta ennätyksestä saa kuvan esimerkiksi Instagramiin, Snapchatiin tai WhatsAppiin. Nimesi näkyy siinä vain, jos valitset niin.",
+        "kuva": {
+          "tiedosto": "penkista-ennatyskortti.webp",
+          "leveys": 540,
+          "korkeus": 960,
+          "alt": "Ennätyskortti: uusi ennätys, 95 kg, raskain nosto penkissä"
+        },
+        "kapea": true
+      },
+      {
+        "otsikko": "Treeniputki ja 50 merkkiä",
+        "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista. Auton 🚗, norsun 🐘 ja valaan 🐋 verran kiloja voit nostaa uudelleen joka vuosineljännes, ja rekan 🚛 verran aina, kun uusi 76 000 kg täyttyy. Aamuvirkku 🐦 tulee treenistä, jonka aloitat ennen klo 10. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
+        "kuva": {
+          "tiedosto": "penkista-merkit.webp",
+          "leveys": 716,
+          "korkeus": 3648,
+          "alt": "Omat merkit, 25 ansaittu 50:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset, yhteiset treenipäivät, Aamuvirkku ja Penkkisynttärit"
+        },
+        "pitka": true
+      },
+      {
+        "otsikko": "Jokaisella merkillä on selitys",
+        "teksti": "Napauta merkkiä, niin näet, mitä se tai sen päivä tarkoittaa, miten merkin saa ja milloin on seuraava mahdollisuus.",
+        "kuva": {
+          "tiedosto": "penkista-merkin-selitys.webp",
+          "leveys": 716,
+          "korkeus": 838,
+          "alt": "Vappupumppi-merkin selitys: mitä vappu tarkoittaa, miten merkin saa ja seuraava mahdollisuus 29.4.–2.5.2027"
+        }
+      },
+      {
+        "otsikko": "Merkit juhlapyhistä",
+        "teksti": "Yksi penkkitreeni juhlan aikaan tuo oman merkin: uusivuosi 🎆, pääsiäinen 🐣, vappu 🎈, juhannus 🌞, itsenäisyyspäivä 🇫🇮 ja joulu 🎅. Aikaa on muutama päivä juhlan ympärillä, ja tarkat päivät näkyvät merkin alla. Kun olet saanut merkin, siinä lukee juhlan oma päivä. Merkin voi saada uudelleen joka vuosi. Etusivu muistuttaa, kun juhla on käsillä.",
+        "kuva": {
+          "tiedosto": "penkista-juhlapyhat.webp",
+          "leveys": 716,
+          "korkeus": 800,
+          "alt": "Juhlapyhien merkit: Uuden vuoden startti, Pääsiäismuna, Vappupumppi, Juhannusnosto, Itsenäinen suoritus ja Joulupunnerrus"
+        }
+      },
+      {
+        "otsikko": "Merkit teemapäivistä",
+        "teksti": "Kun treenaat penkkiä juuri oikeana päivänä, saat teemapäivän merkin. Niitä on yksitoista: Runebergin torttu 🧁, Saamelaisten kansallispäivä 💙, Sydämellinen nosto 💝, Sammon takoja 🔨, Ei aprillipila 🤡, Voiman päivä 🌌, Suklaalevyt 🍫, Kahvipumppi ☕, Korvapuustipunnerrus 🥐, Pieleen meni 💡 ja Ykkösnosto ☝️. Pieleen meni tulee epäonnistumisen päivänä, eikä siihen tarvita epäonnistunutta nostoa. Sovellus muistuttaa jo edellisenä päivänä, mutta ei silloin, kun se suosittelee lepoa.",
+        "kuva": {
+          "tiedosto": "penkista-teemapaivat.webp",
+          "leveys": 716,
+          "korkeus": 1352,
+          "alt": "Teemapäivien merkit ja päivät: 5.2., 6.2., 14.2., 28.2., 1.4., 4.5., 7.7., 1.10., 4.10., 13.10. ja 11.11. Sydämellinen nosto, Voiman päivä ja Pieleen meni on ansaittu."
+        }
+      },
+      {
+        "otsikko": "Penkkisynttärit",
+        "teksti": "Kun ensimmäisestä kirjauksestasi on kulunut vuosi, on Penkkisynttärien 🎂 aika. Merkin saa penkkitreenistä synttäripäivänä tai kuutena seuraavana päivänä, ja uudelleen joka vuosi. Samalla näet, paljonko olet treenannut, nostanut ja kehittynyt sekä montako huoltoa ja aerobista olet tehnyt. Yhteenvedon voi jakaa kuvana.",
+        "kuva": {
+          "tiedosto": "penkista-penkkisynttarit.webp",
+          "leveys": 540,
+          "korkeus": 960,
+          "alt": "Penkkisynttärit: 1 vuosi täynnä, 250 160 kg nostettu penkistä, 106 treeniä, arvioitu maksimi +9,5 kg, 48 välipäivän huoltoa ja 37 aerobista"
+        },
+        "kapea": true
+      },
+      {
+        "otsikko": "Hall of Fame",
+        "teksti": "Omat listat kavereille ja kaikille käyttäjille. Valitset itse, verrataanko raskainta nostoa vai arvioitua maksimia, ja toinen luku näkyy pienellä alla. Nimen alla on kolme merkkiä, ja napauttamalla näet loputkin. Kaikkien listalla ovat vain ne, joiden noston kaveri on vahvistanut. Pääset sille, kun sallit penkkimaksimisi näkyä kaikille. Myös arvion ja merkkien näkyvyyden valitset itse Profiilissa.",
+        "kuva": {
+          "tiedosto": "penkista-hall-of-fame.webp",
+          "leveys": 780,
+          "korkeus": 1326,
+          "alt": "Hall of Fame: valinta Raskain nosto tai Arvioitu maksimi ja Kaverit-lista, jossa ovat neljän esimerkkinostajan nostot, arviot, vahvistukset ja merkit"
+        }
+      },
+      {
+        "otsikko": "Etsi tuttuja lempinimellä",
+        "teksti": "Löydät tutun Kaverit-välilehdeltä kirjoittamalla vähintään kolme kirjainta lempinimestä. Haku löytää vain ne, jotka ovat sallineet sen, eikä se näytä tuloksia. Sinutkin löytää vasta, kun annat luvan. Kaveriksi voi pyytää myös Hall of Famen kaikkien listalta. Haku vaatii kirjautumisen.",
+        "kuva": {
+          "tiedosto": "penkista-kaverihaku.webp",
+          "leveys": 716,
+          "korkeus": 610,
+          "alt": "Etsi tuttuja: haku Lau löytää kaksi esimerkkikäyttäjää, ja kummankin vieressä on painike Lisää kaveriksi"
+        }
+      },
+      {
+        "otsikko": "Kaveripyyntö valmiilla tervehdyksellä",
+        "teksti": "Valitse tervehdys, esimerkiksi ”Moi! Käydään samalla salilla 💪”. Vapaita viestejä ei voi lähettää. Saaja näkee tuloksesi ja merkkisi, jos olet sallinut ne kavereille, ja valitsee Hyväksy, Hylkää tai Estä. Hylkäämisestä tai estämisestä ei kerrota lähettäjälle. Halutessasi voit merkitä profiiliin salisi tai sen, että treenaat kotona.",
+        "kuva": {
+          "tiedosto": "penkista-kaveripyynto.webp",
+          "leveys": 716,
+          "korkeus": 1206,
+          "alt": "Kaveripyyntö: tervehdys, tieto samasta salista, lähettäjän penkkimaksimi, arvioitu maksimi ja merkit sekä painikkeet Hyväksy, Hylkää ja Estä"
+        }
+      },
+      {
+        "otsikko": "Seuraa ja tsemppaa kavereita",
+        "teksti": "Kaverilistassa lukee, treenasiko kaveri tänään, eilen vai minä päivänä viimeksi. Vain penkkitreenit lasketaan. Tsemppaa kaveria yhdellä napautuksella: 🔥 Kova!, 💪 Vahva! tai 👏 Hienoa! Oma viimeisin treenipäiväsi näkyy oletuksena kavereillesi, ja voit piilottaa sen Profiilissa. Tavoitteesi näkyy kavereille vain, jos itse valitset niin.",
+        "kuva": {
+          "tiedosto": "penkista-kaverit.webp",
+          "leveys": 716,
+          "korkeus": 1692,
+          "alt": "Kaverit-välilehti: kolmen esimerkkikaverin viimeisin treenipäivä, tulokset ja tsemppinapit Kova!, Vahva! ja Hienoa!"
+        }
+      },
+      {
+        "otsikko": "Merkit yhteisistä treenipäivistä",
+        "teksti": "Kun sinä ja kaverisi kirjaatte penkkitreenin samalle päivälle, saatte kaikki merkin: kahdestaan Penkkipari ✌️, kolmestaan Kolmen kopla 🔱 ja isommalla porukalla Nelinveto 🍀. Paikalla ei ole väliä. Etusivu kertoo, kun kaveri on jo treenannut tänään, jos sinulle ei suositella lepoa. Merkki ja etusivun rivi kertovat vain kavereiden määrän, eivät nimiä, ja laskennan saa pois Profiilista. Merkit vaativat kirjautumisen.",
+        "kuva": {
+          "tiedosto": "penkista-yhteistreeni.webp",
+          "leveys": 716,
+          "korkeus": 656,
+          "alt": "Seuraava hyvä penkkipäivä on tänään, ja rivi kertoo: 2 kaveriasi on jo treenannut tänään"
+        }
+      },
+      {
+        "otsikko": "Kuukauden kaverihaaste",
+        "teksti": "Eniten kehittynyt voittaa, ei vahvin. Vertailu tehdään arvioidusta maksimista, joten maksimia ei tarvitse kokeilla.",
+        "kuva": {
+          "tiedosto": "penkista-haaste.webp",
+          "leveys": 716,
+          "korkeus": 790,
+          "alt": "Joulukuun kaverihaaste, jossa neljä nostajaa on kehityksen mukaan järjestyksessä"
+        }
+      },
+      {
+        "otsikko": "Ilmoitukset, vaikka sovellus on kiinni",
+        "teksti": "Saat tiedon, kun Penkkivuosi on valmis, merkkipäivä on huomenna, treenitauko venyy tai saat tsempin, vahvistuspyynnön tai kaveripyynnön. Kavereiden viestien lisäksi ilmoituksia tulee enintään yksi päivässä, eikä yöllä yhtään. Valitset Profiilissa, mitä haluat. Ilmoitukset vaativat kirjautumisen ja puhelimen luvan. iPhonessa sovellus pitää ensin lisätä Koti-valikkoon.",
+        "kuva": {
+          "tiedosto": "penkista-ilmoitukset.webp",
+          "leveys": 716,
+          "korkeus": 978,
+          "alt": "Ilmoitusten valinnat: Penkkivuosi, Treenitauko, Kaverit ja Merkkipäivät ovat päällä"
+        }
+      },
+      {
+        "otsikko": "Penkkivuosi",
+        "teksti": "Vuodenvaihteessa saat vuotesi yhtenä jaettavana kuvana: kilot, treenit, treeniputki ja kehitys. Kortti näkyy sovelluksessa 27.12.–15.1.",
+        "kuva": {
+          "tiedosto": "penkista-penkkivuosi.webp",
+          "leveys": 540,
+          "korkeus": 960,
+          "alt": "Penkkivuosi 2026: nostetut kilot, treenit kuukausittain, treeniputki, raskain nosto ja kehitys"
+        },
+        "kapea": true
+      }
+    ],
+    "ulkoasut": {
+      "otsikko": "Kolme ulkoasua",
+      "teksti": "Valitse Profiilissa se, joka näyttää omalta. Valinta koskee vain sitä laitetta, jolla teet sen.",
+      "kuvat": [
+        {
+          "nimi": "Kirkas",
+          "kuva": {
+            "tiedosto": "penkista-nousee.webp",
+            "leveys": 780,
+            "korkeus": 1690
+          }
+        },
+        {
+          "nimi": "Neonyö",
+          "kuva": {
+            "tiedosto": "penkista-neonyo.webp",
+            "leveys": 780,
+            "korkeus": 1690
+          }
+        },
+        {
+          "nimi": "Raakarauta",
+          "kuva": {
+            "tiedosto": "penkista-raakarauta.webp",
+            "leveys": 780,
+            "korkeus": 1690
+          }
+        }
+      ]
+    },
+    "tietoa": [
+      {
+        "otsikko": "Tarvitseeko kirjautua?",
+        "teksti": "Ei. Ilman tiliä treenit tallentuvat vain omaan puhelimeesi. Tilillä ne näkyvät kaikilla laitteillasi."
+      },
+      {
+        "otsikko": "Kuinka tarkka arvioitu maksimi on?",
+        "teksti": "Se on laskennallinen arvio, joka on tarkin lyhyissä sarjoissa. Kokeile oikeaa maksimia vain varmistajan kanssa."
+      }
+    ]
+  },
+  "mukimuisti": {
+    "polku": "mukimuisti",
+    "kategoria": "LifestyleApplication",
+    "haku": {
+      "otsikko": "MukiMuisti: muumimukien keräilijän kokoelmasovellus",
+      "kuvaus": "Pidä kirjaa muumimukeistasi ja tarkista kaupassa, onko muki jo kokoelmassa. Maksuton, ei sovelluskauppaa eikä kirjautumista."
+    },
+    "kysymys": "Onko minulla jo tämä muki?",
+    "johdanto": "MukiMuisti pitää kirjaa muumimukeistasi. Kaupassa näet heti, onko muki jo omassa kaapissasi, joten et osta samaa vahingossa kahdesti.",
+    "sisalto": [
+      {
+        "otsikko": "Oma kokoelma",
+        "teksti": "Mukit ruudukkona tai listana. Hae nimellä, värillä tai vuodella."
+      },
+      {
+        "otsikko": "Viivakoodi",
+        "teksti": "Skannaa koodi kameralla tai kirjoita numerot. Sovellus tunnistaa koodit, jotka olet tallentanut mukeihisi."
+      },
+      {
+        "otsikko": "Omat kuvat",
+        "teksti": "Ota mukista kuva tai valitse se puhelimesta."
+      },
+      {
+        "otsikko": "Kunto ja hankintahinta",
+        "teksti": "Merkitse halutessasi mukin kunto, tarra ja se, mitä maksoit."
+      },
+      {
+        "otsikko": "Lista sähköpostilla",
+        "teksti": "Lähetä mukiluettelo tietoineen itsellesi tai kaverille."
+      },
+      {
+        "otsikko": "Myös ilman verkkoa",
+        "teksti": "Sovellus toimii kaupassa, vaikka yhteys katkeaisi."
+      }
+    ],
+    "kuvanostot": [
+      {
+        "otsikko": "Varoittaa tuplaostoksesta",
+        "teksti": "Kirjoita Kauppatilassa mukin nimi tai lue viivakoodi. Jos muki on jo kokoelmassasi, näet sen heti.",
+        "kuva": {
+          "tiedosto": "mukimuisti-kauppatila.webp",
+          "leveys": 780,
+          "korkeus": 1690,
+          "alt": "Kauppatila, jossa lukee: Sinulla on jo tämä. Pikku Myy punainen, 2 kpl"
+        }
+      },
+      {
+        "otsikko": "Mitä kokoelma on arvoltaan?",
+        "teksti": "Näet koko kokoelman hintahaarukan, maksamasi summan ja arvokkaimmat mukit. Jokaisesta mukista on linkki hinta-arvioon.",
+        "kuva": {
+          "tiedosto": "mukimuisti-arvo.webp",
+          "leveys": 780,
+          "korkeus": 1690,
+          "alt": "Kokoelman arvo: arvioitu hintahaarukka, hankintahinnat ja arvokkaimmat mukit"
+        }
+      }
+    ],
+    "tietoa": [
+      {
+        "otsikko": "Mihin tiedot tallentuvat?",
+        "teksti": "Vain omaan selaimeesi. Ota välillä varmuuskopio sovelluksen asetuksista, sillä selaimen tietojen tyhjennys poistaa myös mukit."
+      },
+      {
+        "otsikko": "Mistä hinta-arviot tulevat?",
+        "teksti": "Valmiin 23 mukin luettelon hinnat ovat Muumimukit.comin arvioita vuodelta 2023. Ne ovat suuntaa-antavia, ja voit muuttaa niitä itse."
+      },
+      {
+        "otsikko": "Tunnistaako sovellus mukin kuvasta?",
+        "teksti": "Ei. Sovellus ehdottaa kuvasta vain samanvärisiä mukeja, joten tarkista muki aina itse."
+      },
+      {
+        "otsikko": "Kenen sovellus tämä on?",
+        "teksti": "Kulppa Labsin epävirallinen harrasteprojekti. Moomin Characters ja Arabia eivät ole tehneet sitä."
+      }
+    ]
+  }
+}

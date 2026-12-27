@@ -6,5 +6,7 @@
 - Sisältö on kansiossa `content/`, ei koodissa. Sivuille ei jätetä täytetekstiä.
 - Ei evästeitä, seurantaa eikä ulkopuolisia palveluita. Content-Security-Policy sallii vain omat tiedostot, joten
   rivityylejä (`style="…"`) ei käytetä.
+- Jokaisella integraatiolla on esittelysivu tavalliselle kävijälle (`content/esittelyt.json`). Jos integraatiolla on myös
+  puhelinsovellus, se mainitaan kohdassa *Näin saat sen käyttöön*.
 - Muutokset: haara, pull request ja squash-yhdistäminen. `npm test` ensin.
 - Tarkista ulkoasu leveyksillä 320, 390, 820 ja 1280 px sekä ilman JavaScriptiä.

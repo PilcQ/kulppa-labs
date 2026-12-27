@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { paiva, repo, tiivista } from "../src/luvut.js";
-import { integraatiosivu } from "../src/sivut.js";
+import { asennukset, asennuksiaYhteensa, paiva, repo, tiivista } from "../src/luvut.js";
+import { infosivu, integraatiosivu } from "../src/sivut.js";
 
 const projektit = JSON.parse(readFileSync("content/projektit.json", "utf8"));
 const yritys = { ...JSON.parse(readFileSync("content/yritys.json", "utf8")), some: [] };
@@ -43,4 +43,30 @@ test("luvut tulevat näkyviin rajasta, ja yhteissumma laskee kaikki", () => {
 
 test("sivu toimii myös ilman lukuja", () => {
   assert.doesNotMatch(sivu({}), /Versio|undefined|NaN/);
+});
+
+test("Info-sivulla on integraatioiden määrä ja samat lataukset kuin integraatiosivulla", () => {
+  const info = (luvut) => infosivu(JSON.parse(readFileSync("content/info.json", "utf8")), yritys, { integraatioita: 16, luvut }).replaceAll("\u00a0", " ");
+  const html = info({ [a.id]: luku(1, 1100), [b.id]: luku(1, 150) });
+  assert.match(html, /<strong>16<\/strong> integraatiota/);
+  assert.match(html, /<strong>1 250<\/strong> latausta/);
+  assert.doesNotMatch(info({ [a.id]: luku(1, 99) }), /latausta/);
+});
+
+test("aktiiviset asennukset tulevat Info-sivulle itsestään, kun Home Assistantin tilastossa on niitä", () => {
+  const info = (luvut) => infosivu(JSON.parse(readFileSync("content/info.json", "utf8")), yritys, { integraatioita: 16, luvut }).replaceAll("\u00a0", " ");
+  assert.equal(asennukset({ srva: { total: 7, versions: {} } }, "srva"), 7);
+  assert.equal(asennukset({}, "srva"), undefined);
+  assert.equal(asennukset(null, "srva"), undefined);
+  const luvut = { [a.id]: { ...luku(1, 500), asennukset: 1200 }, [b.id]: { ...luku(1, 1), asennukset: 34 }, muu: luku(1, 1) };
+  assert.equal(asennuksiaYhteensa(luvut), 1234);
+  assert.match(info(luvut), /<strong>1 234<\/strong> käytössä/);
+  assert.doesNotMatch(info({ [a.id]: { ...luku(1, 500), asennukset: 9 } }), /<\/strong> käytössä/);
+  assert.doesNotMatch(info({ [a.id]: luku(1, 500) }), /<\/strong> käytössä/);
+});
+
+test("jokaisella integraatiolla on oma domain asennusten laskemista varten", () => {
+  const domainit = projektit.integraatiot.map((p) => p.domain);
+  for (const d of domainit) assert.match(d ?? "", /^[a-z][a-z0-9_]+$/);
+  assert.equal(new Set(domainit).size, domainit.length);
 });
