@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { asennukset, asennuksiaYhteensa, paiva, repo, tiivista } from "../src/luvut.js";
+import { asennukset, asennuksiaYhteensa, marketplacessa, paiva, repo, tiivista } from "../src/luvut.js";
 import { infosivu, integraatiosivu } from "../src/sivut.js";
 
 const projektit = JSON.parse(readFileSync("content/projektit.json", "utf8"));
@@ -37,7 +37,7 @@ test("luvut tulevat näkyviin rajasta, ja yhteissumma laskee kaikki", () => {
   const html = sivu({ [a.id]: luku(10, 100, 40), [b.id]: luku(1, 1150, 7) });
   assert.match(kortti(html, a.id), /100 latausta/);
   assert.match(kortti(html, a.id), /★<\/span> 10/);
-  assert.match(html, /yhteensä 1 250 latausta, joista uusimmilla versioilla 47</);
+  assert.match(html, /\d+ integraatiota · yhteensä 1 250 latausta</);
   assert.match(html, /kaikki versiot, myös päivitykset\. Ne eivät siis kerro käyttäjien määrää\./);
 });
 
@@ -69,4 +69,15 @@ test("jokaisella integraatiolla on oma domain asennusten laskemista varten", () 
   const domainit = projektit.integraatiot.map((p) => p.domain);
   for (const d of domainit) assert.match(d ?? "", /^[a-z][a-z0-9_]+$/);
   assert.equal(new Set(domainit).size, domainit.length);
+});
+
+test("Marketplacen luettelossa olevat lasketaan riville ja merkitään korttiin", () => {
+  assert.equal(marketplacessa(["PilcQ/ha-antell-lounas"], "pilcq/HA-antell-lounas"), true);
+  assert.equal(marketplacessa(["PilcQ/muu"], "PilcQ/ha-antell-lounas"), false);
+  assert.equal(marketplacessa(null, "PilcQ/ha-antell-lounas"), false);
+  const html = sivu({ [a.id]: { ...luku(1, 500), marketplace: true }, [b.id]: luku(1, 1) });
+  assert.match(html, /integraatiota, joista 1 Marketplacen luettelossa · yhteensä 501 latausta</);
+  assert.match(kortti(html, a.id), />Marketplacessa</);
+  assert.doesNotMatch(kortti(html, b.id), /Marketplacessa/);
+  assert.doesNotMatch(sivu({ [a.id]: luku(1, 500) }), /Marketplace(ssa|n luettelossa)/);
 });

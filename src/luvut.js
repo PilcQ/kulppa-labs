@@ -29,5 +29,8 @@ export const latauksiaYhteensa = (luvut) => Object.values(luvut).reduce((n, l) =
 export const asennukset = (tilasto, domain) => tilasto?.[domain]?.total;
 export const asennuksiaYhteensa = (luvut) => Object.values(luvut).reduce((n, l) => n + (l.asennukset ?? 0), 0);
 
+/** Onko repo Marketplacen oletusluettelossa, eli löytyykö se haulla ilman omaa repositoriolisäystä. */
+export const marketplacessa = (luettelo, nimi) => luettelo?.some((r) => r.toLowerCase() === nimi.toLowerCase()) ?? false;
+
 export const numero = (n) => n.toLocaleString("fi-FI");
 export const paiva = (aika) => new Intl.DateTimeFormat("fi-FI", { timeZone: "Europe/Helsinki" }).format(new Date(aika));
