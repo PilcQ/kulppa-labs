@@ -290,12 +290,22 @@
       },
       {
         "otsikko": "Ennätykset treeni treeniltä",
-        "teksti": "Treenilistasta näet, missä treenissä teit ennätyksen ja mitkä merkit siitä sait. Merkintä kertoo, paraniko nosto, toistot vai arvioitu maksimi.",
+        "teksti": "Treenilistasta näet, missä treenissä teit ennätyksen ja mitkä merkit siitä sait. Merkintä kertoo, paraniko nosto, toistot vai arvioitu maksimi. Jokaisen treenin kohdalla on myös arvio maksimistasi.",
         "kuva": {
           "tiedosto": "penkista-treenilista.webp",
           "leveys": 716,
-          "korkeus": 1858,
-          "alt": "Tallennetut treenit, joissa on merkintöjä: uusi ennätys nostossa, arvioidussa maksimissa ja toistoissa, sekä ansaitut merkit"
+          "korkeus": 2552,
+          "alt": "Tallennetut treenit: sarjat, arvio parhaasta sarjasta ja koko treenistä sekä merkinnät uusista ennätyksistä ja ansaituista merkeistä"
+        }
+      },
+      {
+        "otsikko": "Arvio myös koko treenistä",
+        "teksti": "Viimeisessä sarjassa olet jo väsynyt. Siksi näet parhaasta sarjasta lasketun maksimin rinnalla arvion, joka ottaa huomioon myös aiemmat sarjat. Se on karkea oma arviomme, ei tutkittu kaava. Ennätykset ja vertailut lasketaan edelleen parhaasta sarjasta. Arvio näkyy treenilistassa, Ennätyksissä ja Hall of Famen omassa kortissasi, kun kirjaat treenin kaikki sarjat.",
+        "kuva": {
+          "tiedosto": "penkista-ennatykset.webp",
+          "leveys": 716,
+          "korkeus": 840,
+          "alt": "Ennätykset: arvioitu maksimi 108 kg, arvio koko treenistä noin 113 kg ja raskain nosto 95 kg, jokaisella oma päivänsä"
         }
       },
       {
@@ -325,7 +335,7 @@
           "tiedosto": "penkista-yhteenveto.webp",
           "leveys": 716,
           "korkeus": 1514,
-          "alt": "Yhteenveto: paras arvioitu maksimi 108 kg, raskain nosto 95 kg, nostettu yhteensä 9 108 kg, 18 treeniä, 7 huoltoa, 7 aerobista ja 17 merkkiä 50:stä"
+          "alt": "Yhteenveto: paras arvioitu maksimi 108 kg, raskain nosto 95 kg, nostettu yhteensä 9 108 kg, 18 treeniä, 7 huoltoa, 7 aerobista ja 17 merkkiä 51:stä"
         }
       },
       {
@@ -361,13 +371,13 @@
         "kapea": true
       },
       {
-        "otsikko": "Treeniputki ja 50 merkkiä",
-        "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista. Auton 🚗, norsun 🐘 ja valaan 🐋 verran kiloja voit nostaa uudelleen joka vuosineljännes, ja rekan 🚛 verran aina, kun uusi 76 000 kg täyttyy. Aamuvirkku 🐦 tulee treenistä, jonka aloitat ennen klo 10. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
+        "otsikko": "Treeniputki ja 51 merkkiä",
+        "teksti": "Treeniputki 🔥 kasvaa, kun treenaat vähintään kerran viikossa. Merkkejä saa painoista, kehityksestä, putkesta, kavereista, välipäivän huolloista, aerobisista ja nostetuista kiloista. Auton 🚗, norsun 🐘 ja valaan 🐋 verran kiloja voit nostaa uudelleen joka vuosineljännes, ja rekan 🚛 verran aina, kun uusi 76 000 kg täyttyy. Aamuvirkku 🐦 tulee treenistä, jonka aloitat ennen klo 10. Sisupussin 🔋 saa, kun jaksaa nostaa kovaa vielä väsyneenä. Osan merkeistä saa monta kertaa, ja numero merkin kulmassa kertoo kerrat. Viimeisimmät merkkisi näkyvät heti Treenit-välilehdellä, ja uusi merkki hehkuu, kunnes olet katsonut sen.",
         "kuva": {
           "tiedosto": "penkista-merkit.webp",
           "leveys": 716,
-          "korkeus": 3648,
-          "alt": "Omat merkit, 25 ansaittu 50:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset, yhteiset treenipäivät, Aamuvirkku ja Penkkisynttärit"
+          "korkeus": 3909,
+          "alt": "Omat merkit, 26 ansaittu 51:stä: painot, kehitys, treeniputket, nostetut kilot, huollot, aerobiset, kaverit, vahvistukset, yhteiset treenipäivät, Aamuvirkku, Penkkisynttärit ja Sisupussi"
         },
         "pitka": true
       },
