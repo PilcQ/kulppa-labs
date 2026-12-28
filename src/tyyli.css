@@ -114,6 +114,7 @@ html:not(.js) .piste { pointer-events: none; }
 .ruudukko p { margin-top: 6px; }
 .ruudukko a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 .ruudukko .tiedot { display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 16px; }
+.ruudukko .tiedot .kaupassa { padding: 0 10px; border: 1px solid var(--teal); border-radius: 12px; color: var(--linkki); font-weight: 600; }
 .linkit { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .ruudukko h2 a { min-height: 0; color: inherit; font-weight: inherit; text-decoration: none; }
 .ruudukko h2 a:hover { color: var(--linkki); }

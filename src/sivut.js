@@ -167,6 +167,7 @@ ${sovellukset.map((s) => `      <div class="puhelin">${kuva(s.kuva, "./", "", ' 
 /** Version, päivän ja latausten rivi. Pienet latausmäärät jäävät pois. */
 function tiedot(l) {
   const osat = [
+    l?.marketplace && `<strong class="kaupassa">Marketplacessa</strong>`,
     l?.versio && `Versio ${esc(l.versio)}`,
     l?.julkaistu && `<time datetime="${esc(l.julkaistu)}">${paiva(l.julkaistu)}</time>`,
     l?.lataukset >= RAJAT.lataukset && `${numero(l.lataukset)} latausta`,
@@ -182,7 +183,7 @@ function tahtilinkki(p, l) {
 
 export function integraatiosivu({ integraatiot }, yritys, luvut = {}) {
   const yhteensa = latauksiaYhteensa(luvut);
-  const uusimmat = Object.values(luvut).reduce((n, l) => n + (l.uusimmanLataukset ?? 0), 0);
+  const kaupassa = Object.values(luvut).filter((l) => l.marketplace).length;
   return sivu({
     otsikko: "Suomalaiset Home Assistant -integraatiot – Kulppa Labs",
     kuvaus: `${iso(luku(integraatiot.length))} avointa ja maksutonta Home Assistant -integraatiota: rinteet, ladut, lounas, kalastus, liikenne, meri, eduskunta ja muuta.`,
@@ -190,7 +191,7 @@ export function integraatiosivu({ integraatiot }, yritys, luvut = {}) {
     sisalto: `<div class="leveys integraatiot">
   <h1>Home Assistant <span class="yhdessa">-integraatiot</span></h1>
   <p class="johdanto">Kaikki ovat maksuttomia ja avointa lähdekoodia. Avaa esittely, niin näet, mitä integraatio tekee ja miten saat sen käyttöön.</p>${yhteensa >= RAJAT.lataukset ? `
-  <p class="summa"><strong>${integraatiot.length} integraatiota · yhteensä ${numero(yhteensa)} latausta, joista uusimmilla versioilla ${numero(uusimmat)}</strong> Latausmäärissä ovat mukana kaikki versiot, myös päivitykset. Ne eivät siis kerro käyttäjien määrää.</p>` : ""}
+  <p class="summa"><strong>${integraatiot.length} integraatiota${kaupassa ? `, joista ${numero(kaupassa)} Marketplacen luettelossa` : ""} · yhteensä ${numero(yhteensa)} latausta</strong> Latausmäärissä ovat mukana kaikki versiot, myös päivitykset. Ne eivät siis kerro käyttäjien määrää.</p>` : ""}
   <div class="ruudukko">
 ${integraatiot.map((p, i) => `    <article id="${p.id}">
       <a class="tausta${p.kuva.kuvake ? " kuvake" : ""}" href="./${p.id}/" tabindex="-1" aria-hidden="true">${kuva(p.kuva, "../", "", i > 2 ? ' loading="lazy"' : "")}</a>
