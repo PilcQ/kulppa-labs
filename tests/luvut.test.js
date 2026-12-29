@@ -46,23 +46,23 @@ test("sivu toimii myös ilman lukuja", () => {
 });
 
 test("Info-sivulla on integraatioiden määrä ja samat lataukset kuin integraatiosivulla", () => {
-  const info = (luvut) => infosivu(JSON.parse(readFileSync("content/info.json", "utf8")), yritys, { integraatioita: 16, luvut }).replaceAll("\u00a0", " ");
+  const info = (luvut) => infosivu(JSON.parse(readFileSync("content/info.json", "utf8")), yritys, { integraatioita: 16, sovelluksia: 5, luvut }).replaceAll("\u00a0", " ");
   const html = info({ [a.id]: luku(1, 1100), [b.id]: luku(1, 150) });
   assert.match(html, /<strong>16<\/strong> integraatiota/);
-  assert.match(html, /<strong>1 250<\/strong> latausta/);
+  assert.match(html, /<p class="kaytto">1 250 latausta<\/p>/);
   assert.doesNotMatch(info({ [a.id]: luku(1, 99) }), /latausta/);
 });
 
 test("aktiiviset asennukset tulevat Info-sivulle itsestään, kun Home Assistantin tilastossa on niitä", () => {
-  const info = (luvut) => infosivu(JSON.parse(readFileSync("content/info.json", "utf8")), yritys, { integraatioita: 16, luvut }).replaceAll("\u00a0", " ");
+  const info = (luvut) => infosivu(JSON.parse(readFileSync("content/info.json", "utf8")), yritys, { integraatioita: 16, sovelluksia: 5, luvut }).replaceAll("\u00a0", " ");
   assert.equal(asennukset({ srva: { total: 7, versions: {} } }, "srva"), 7);
   assert.equal(asennukset({}, "srva"), undefined);
   assert.equal(asennukset(null, "srva"), undefined);
   const luvut = { [a.id]: { ...luku(1, 500), asennukset: 1200 }, [b.id]: { ...luku(1, 1), asennukset: 34 }, muu: luku(1, 1) };
   assert.equal(asennuksiaYhteensa(luvut), 1234);
-  assert.match(info(luvut), /<strong>1 234<\/strong> käytössä/);
-  assert.doesNotMatch(info({ [a.id]: { ...luku(1, 500), asennukset: 9 } }), /<\/strong> käytössä/);
-  assert.doesNotMatch(info({ [a.id]: luku(1, 500) }), /<\/strong> käytössä/);
+  assert.match(info(luvut), /1 234 käytössä<\/p>/);
+  assert.doesNotMatch(info({ [a.id]: { ...luku(1, 500), asennukset: 9 } }), /\d käytössä/);
+  assert.doesNotMatch(info({ [a.id]: luku(1, 500) }), /\d käytössä/);
 });
 
 test("jokaisella integraatiolla on oma domain asennusten laskemista varten", () => {
@@ -80,4 +80,11 @@ test("Marketplacen luettelossa olevat lasketaan riville ja merkitään korttiin"
   assert.match(kortti(html, a.id), />Marketplacessa</);
   assert.doesNotMatch(kortti(html, b.id), /Marketplacessa/);
   assert.doesNotMatch(sivu({ [a.id]: luku(1, 500) }), /Marketplace(ssa|n luettelossa)/);
+});
+
+test("Info-sivulla ovat isoina integraatiot, Marketplacessa olevat ja puhelinsovellukset", () => {
+  const info = (luvut) => infosivu(JSON.parse(readFileSync("content/info.json", "utf8")), yritys, { integraatioita: 16, sovelluksia: 5, luvut });
+  const html = info({ [a.id]: { ...luku(1, 1), marketplace: true } });
+  assert.match(html, /<strong>16<\/strong> integraatiota[\s\S]*<strong>1<\/strong> Marketplacessa[\s\S]*<strong>5<\/strong> puhelin&shy;sovellusta/);
+  assert.doesNotMatch(info({}), /<\/strong> Marketplacessa|class="kaytto"/);
 });

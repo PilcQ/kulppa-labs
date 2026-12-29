@@ -353,17 +353,20 @@ const merkkirivi = (merkit) => merkit.length ? `
 ${merkit.map((m) => `        <li><img src="../merkit/${esc(m.tiedosto)}" alt="${esc(m.nimi)}${m.taso ? `, ${esc(m.taso)}` : ""}" title="${esc(m.nimi)}" width="60" height="60" loading="lazy">${m.taso ? `<span aria-hidden="true">${esc(m.taso)}</span>` : ""}</li>`).join("\n")}
       </ul>` : "";
 
-/** Integraatioiden määrä, lataukset ja aktiiviset asennukset isoina lukuina. Pienet luvut jäävät pois. */
-const lukurivi = (maara, luvut) => {
+/** Tekemisten määrät isoina lukuina ja käyttöluvut niiden alla pienemmällä. Pienet käyttöluvut ja nolla jäävät pois. */
+const lukurivi = (maara, sovelluksia, luvut) => {
   const latauksia = latauksiaYhteensa(luvut), asennuksia = asennuksiaYhteensa(luvut);
-  const osat = [[maara, "integraatiota"], ...(latauksia >= RAJAT.lataukset ? [[latauksia, "latausta"]] : []), ...(asennuksia >= RAJAT.asennukset ? [[asennuksia, "käytössä"]] : [])];
+  const kaupassa = Object.values(luvut).filter((l) => l.marketplace).length;
+  const tehty = [[maara, "integraatiota"], [kaupassa, "Marketplacessa"], [sovelluksia, "puhelin&shy;sovellusta"]].filter(([n]) => n);
+  const kaytto = [...(latauksia >= RAJAT.lataukset ? [`${numero(latauksia)} latausta`] : []), ...(asennuksia >= RAJAT.asennukset ? [`${numero(asennuksia)} käytössä`] : [])];
   return `
       <ul class="luvut">
-${osat.map(([n, nimi]) => `        <li><strong>${numero(n)}</strong> ${nimi}</li>`).join("\n")}
-      </ul>`;
+${tehty.map(([n, nimi]) => `        <li><strong>${numero(n)}</strong> ${nimi}</li>`).join("\n")}
+      </ul>${kaytto.length ? `
+      <p class="kaytto">${kaytto.join(" · ")}</p>` : ""}`;
 };
 
-export function infosivu(info, yritys, { merkit = [], integraatioita = 0, luvut = {} } = {}) {
+export function infosivu(info, yritys, { merkit = [], integraatioita = 0, sovelluksia = 0, luvut = {} } = {}) {
   return sivu({
     otsikko: "Info: kuka Kulppa Labsin takana on",
     kuvaus: `Kuka Kulppa Labsin takana on ja miten täällä tehdään ohjelmia. ${info.nimi}.`,
@@ -383,7 +386,7 @@ export function infosivu(info, yritys, { merkit = [], integraatioita = 0, luvut 
   <div class="tietoa">
 ${info.osiot.map((o) => `    <section>
       <h2>${esc(o.otsikko)}</h2>
-      <p>${linkita(o.teksti, o.linkit).replaceAll("Home Assistant -integraatioita", 'Home Assistant <span class="yhdessa">-integraatioita</span>')}</p>${o.luvut && integraatioita ? lukurivi(integraatioita, luvut) : ""}${o.merkit ? merkkirivi(merkit) : ""}
+      <p>${linkita(o.teksti, o.linkit).replaceAll("Home Assistant -integraatioita", 'Home Assistant <span class="yhdessa">-integraatioita</span>')}</p>${o.luvut && integraatioita ? lukurivi(integraatioita, sovelluksia, luvut) : ""}${o.merkit ? merkkirivi(merkit) : ""}
     </section>`).join("\n")}
   </div>
 </div>`,
