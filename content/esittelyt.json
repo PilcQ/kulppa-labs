@@ -1553,7 +1553,7 @@
   "sahkotaulu": {
     "haku": {
       "otsikko": "Sähkönkulutus vaiheittain Home Assistantiin",
-      "kuvaus": "Mahtuuko kiuas vielä päälle? Kodin sähkö vaiheittain Cozify HANista tai omista sensoreista. Maksuton Home Assistant -integraatio."
+      "kuvaus": "Mahtuuko kiuas vielä päälle? Kodin sähkö vaiheittain HAN-lukijasta tai omista sensoreista. Maksuton Home Assistant -integraatio."
     },
     "johdanto": "Näet yhdellä silmäyksellä, paljonko kotisi käyttää sähköä juuri nyt ja mitä pääsulake vielä kestää. Yksi ruutu on yksi ampeeri.",
     "kortti": {
@@ -1692,11 +1692,11 @@
       },
       {
         "otsikko": "Tieto sähkömittarista",
-        "teksti": "Cozify HAN -lukija tai muu HAN-mittari tai laite, joka tuo tiedot Home Assistantiin. Kaikkien kolmen vaiheen tiedot tarvitaan."
+        "teksti": "HAN-lukija tai laite, joka tuo tiedot Home Assistantiin. Kaikkien kolmen vaiheen tiedot tarvitaan."
       },
       {
         "otsikko": "Asenna ja lisää kortit",
-        "teksti": "Lisää Marketplaceen mukautettu repositorio ohjeen mukaan. Cozify HAN löytyy yleensä itsestään."
+        "teksti": "Lisää Marketplaceen mukautettu repositorio ohjeen mukaan."
       }
     ],
     "ohje": "https://github.com/PilcQ/ha-sahkotaulu#asennus",
@@ -1719,7 +1719,7 @@
       },
       {
         "otsikko": "Lähteekö tietoja kotoa?",
-        "teksti": "Ei. Cozify HAN luetaan suoraan kotiverkosta, ja opetetut laitteet tallentuvat omaan Home Assistantiisi. Tämä on Kulppa Labsin harrasteprojekti, ei Cozifyn tuote."
+        "teksti": "Ei. Sähkötaulu käsittelee mittarin tiedot omassa Home Assistantissasi, ja opetetut laitteet tallentuvat sinne. Tämä on Kulppa Labsin harrasteprojekti, ei mittarin valmistajan tuote."
       }
     ]
   },
