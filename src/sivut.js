@@ -354,11 +354,12 @@ ${merkit.map((m) => `        <li><img src="../merkit/${esc(m.tiedosto)}" alt="${
       </ul>` : "";
 
 /** Tekemisten määrät isoina lukuina ja käyttöluvut niiden alla pienemmällä. Pienet käyttöluvut ja nolla jäävät pois. */
-const lukurivi = (maara, sovelluksia, luvut) => {
+const lukurivi = (maara, sovelluksia, luvut, tahdet, github) => {
   const latauksia = latauksiaYhteensa(luvut), asennuksia = asennuksiaYhteensa(luvut);
   const kaupassa = Object.values(luvut).filter((l) => l.marketplace).length;
   const tehty = [[maara, "integraatiota"], [kaupassa, "Marketplacessa"], [sovelluksia, "puhelin&shy;sovellusta"]].filter(([n]) => n);
-  const kaytto = [...(latauksia >= RAJAT.lataukset ? [`${numero(latauksia)} latausta`] : []), ...(asennuksia >= RAJAT.asennukset ? [`${numero(asennuksia)} käytössä`] : [])];
+  const kaytto = [...(latauksia >= RAJAT.lataukset ? [`${numero(latauksia)} latausta`] : []), ...(asennuksia >= RAJAT.asennukset ? [`${numero(asennuksia)} käytössä`] : []),
+    ...(tahdet >= RAJAT.tahdet ? [`<a href="${esc(github)}" rel="me noopener"><span aria-hidden="true">★</span> ${numero(tahdet)} tähteä GitHubissa</a>`] : [])];
   return `
       <ul class="luvut">
 ${tehty.map(([n, nimi]) => `        <li><strong>${numero(n)}</strong> ${nimi}</li>`).join("\n")}
@@ -366,7 +367,7 @@ ${tehty.map(([n, nimi]) => `        <li><strong>${numero(n)}</strong> ${nimi}</l
       <p class="kaytto">${kaytto.join(" · ")}</p>` : ""}`;
 };
 
-export function infosivu(info, yritys, { merkit = [], integraatioita = 0, sovelluksia = 0, luvut = {} } = {}) {
+export function infosivu(info, yritys, { merkit = [], integraatioita = 0, sovelluksia = 0, luvut = {}, tahdet = 0 } = {}) {
   return sivu({
     otsikko: "Info: kuka Kulppa Labsin takana on",
     kuvaus: `Kuka Kulppa Labsin takana on ja miten täällä tehdään ohjelmia. ${info.nimi}.`,
@@ -386,7 +387,7 @@ export function infosivu(info, yritys, { merkit = [], integraatioita = 0, sovell
   <div class="tietoa">
 ${info.osiot.map((o) => `    <section>
       <h2>${esc(o.otsikko)}</h2>
-      <p>${linkita(o.teksti, o.linkit).replaceAll("Home Assistant -integraatioita", 'Home Assistant <span class="yhdessa">-integraatioita</span>')}</p>${o.luvut && integraatioita ? lukurivi(integraatioita, sovelluksia, luvut) : ""}${o.merkit ? merkkirivi(merkit) : ""}
+      <p>${linkita(o.teksti, o.linkit).replaceAll("Home Assistant -integraatioita", 'Home Assistant <span class="yhdessa">-integraatioita</span>')}</p>${o.luvut && integraatioita ? lukurivi(integraatioita, sovelluksia, luvut, tahdet, yritys.github) : ""}${o.merkit ? merkkirivi(merkit) : ""}
     </section>`).join("\n")}
   </div>
 </div>`,

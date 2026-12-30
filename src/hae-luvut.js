@@ -2,14 +2,14 @@
 // Ajetaan julkaisussa ennen kokoamista, joten kävijän selain ei ota yhteyttä GitHubiin.
 import { readFileSync, writeFileSync } from "node:fs";
 import { setTimeout as odota } from "node:timers/promises";
-import { asennukset, asennuksiaYhteensa, marketplacessa, repo, tiivista } from "./luvut.js";
+import { asennukset, asennuksiaYhteensa, marketplacessa, repo, tahtiaYhteensa, tiivista } from "./luvut.js";
 
 const avain = process.env.GITHUB_TOKEN;
 
 async function hae(polku) {
   for (let yritys = 1; ; yritys++) {
     try {
-      const v = await fetch(`https://api.github.com/repos/${polku}`, {
+      const v = await fetch(`https://api.github.com/${polku}`, {
         headers: { accept: "application/vnd.github+json", "user-agent": "kulppa-labs", ...(avain && { authorization: `Bearer ${avain}` }) },
         signal: AbortSignal.timeout(20_000),
       });
@@ -27,7 +27,16 @@ async function hae(polku) {
 async function julkaisut(nimi) {
   const kaikki = [];
   for (let s = 1; ; s++) {
-    const osa = (await hae(`${nimi}/releases?per_page=100&page=${s}`)) ?? [];
+    const osa = (await hae(`repos/${nimi}/releases?per_page=100&page=${s}`)) ?? [];
+    kaikki.push(...osa);
+    if (osa.length < 100) return kaikki;
+  }
+}
+
+async function omatRepot(tunnus) {
+  const kaikki = [];
+  for (let s = 1; ; s++) {
+    const osa = (await hae(`users/${tunnus}/repos?type=owner&per_page=100&page=${s}`)) ?? [];
     kaikki.push(...osa);
     if (osa.length < 100) return kaikki;
   }
@@ -63,7 +72,7 @@ const kaikkiAsennukset = await tilasto();
 const luettelo = await oletusluettelo();
 for (const p of integraatiot) {
   const nimi = repo(p.linkki);
-  const tiedot = nimi && (await hae(nimi));
+  const tiedot = nimi && (await hae(`repos/${nimi}`));
   if (!tiedot) { console.warn(`::warning::${p.nimi}: repoa ei löydy, kortti jää ilman lukuja`); continue; }
   luvut[p.id] = tiivista(tiedot, await julkaisut(nimi));
   const n = asennukset(kaikkiAsennukset, p.domain);
@@ -75,3 +84,8 @@ for (const p of integraatiot) {
 console.log(`Home Assistantin tilastossa ${Object.values(luvut).filter((l) => l.asennukset !== undefined).length}/${integraatiot.length} integraatiota (tilastossa kaikkiaan ${Object.keys(kaikkiAsennukset ?? {}).length}), asennuksia ${asennuksiaYhteensa(luvut)}`);
 console.log(`Marketplacen oletusluettelossa ${Object.values(luvut).filter((l) => l.marketplace).length}/${integraatiot.length}`);
 writeFileSync("content/luvut.json", `${JSON.stringify(luvut, null, 2)}\n`);
+
+const { github } = JSON.parse(readFileSync("content/yritys.json", "utf8"));
+const tahdet = tahtiaYhteensa(await omatRepot(new URL(github).pathname.slice(1)));
+console.log(`Tähtiä kaikissa julkisissa repoissa yhteensä ${tahdet}`);
+writeFileSync("content/tahdet.json", `${JSON.stringify({ tahdet })}\n`);
