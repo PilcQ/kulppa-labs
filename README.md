@@ -32,16 +32,16 @@ enintään 62 merkkiä, ja siinä on sana, jolla ihmiset hakevat. Uudelle integr
 
 **Ota yhteyttä** -nappi avaa sähköpostin, ja osoite näkyy myös alareunassa. Jos `sahkoposti` on tyhjä (`null`), nappi vie GitHubiin. Yritysmuoto ja Y-tunnus näkyvät alareunassa, kun ne on täytetty.
 
-**GitHub-luvut:** integraatiosivun versiot, päivät, tähdet ja lataukset haetaan GitHubista jokaisessa julkaisussa ja kerran
-päivässä (`npm run luvut`). Tähdet näkyvät 10:stä ja lataukset 100:sta ylöspäin; rajat ovat tiedostossa `src/luvut.js`.
+**GitHub-luvut:** integraatiosivun versiot, päivät, tähdet ja lataukset haetaan GitHubista jokaisessa julkaisussa ja 6
+tunnin välein (`npm run luvut`). Tähdet näkyvät 10:stä ja lataukset 100:sta ylöspäin; rajat ovat tiedostossa `src/luvut.js`.
 Integraatioiden määrä ja latausten summa näkyvät myös Info-sivulla. Aktiiviset asennukset (`domain` tiedostossa
 `content/projektit.json`) tulevat Home Assistantin tilastosta, ja ne ilmestyvät Info-sivulle itsestään 10:stä ylöspäin. Tilastossa
 ovat vain Marketplacen oletusluettelon integraatiot. Yhteissumman vieressä on uusimpien versioiden osuus, joka alkaa nollasta, kun integraatiosta julkaistaan uusi versio.
 Kävijän selain ei ota yhteyttä GitHubiin. Jos GitHub ei vastaa, julkaisu keskeytyy ja edellinen sivu jää voimaan. GitHub
 pysäyttää ajastuksen, jos repoon ei tule muutoksia 60 päivään: **Actions → Sivusto → Enable workflow**.
 
-**GitHub-merkit:** Info-sivun merkit (Achievements) luetaan julkiselta profiilisivulta jokaisessa julkaisussa ja kerran
-päivässä (`npm run merkit`), ja kuvat tallennetaan omalle sivustolle. Uusi merkki ja noussut taso tulevat näkyviin itsestään.
+**GitHub-merkit:** Info-sivun merkit (Achievements) luetaan julkiselta profiilisivulta jokaisessa julkaisussa ja 6
+tunnin välein (`npm run merkit`), ja kuvat tallennetaan omalle sivustolle. Uusi merkki ja noussut taso tulevat näkyviin itsestään.
 GitHubilla ei ole merkeille rajapintaa. Jos haku ei onnistu, käytetään sivustolla jo olevia merkkejä ja ajoon tulee varoitus.
 
 ## Julkaisu
