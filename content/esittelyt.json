@@ -219,11 +219,21 @@
           "korkeus": 170,
           "alt": "Pylväskuva sateesta 14 vuorokauden ajalta."
         }
+      },
+      {
+        "otsikko": "Kirjaa omat löytösi",
+        "teksti": "Paina Löysin! ja valitse laji. Arvosana oppii vähitellen, millainen päivä on hyvä juuri sinun metsässäsi. Löydöt pysyvät omassa Home Assistantissasi.",
+        "kuva": {
+          "tiedosto": "esittely-metsa-loysin.webp",
+          "leveys": 800,
+          "korkeus": 908,
+          "alt": "Mitä löysit? Päivän ja lajin valinta. Kantarelli tallennettu 20.8.2026, viimeisimmät löydöt kantarelli ja mustikka."
+        }
       }
     ],
     "ilmoitus": {
       "otsikko": "Aamulla tieto hyvästä kelistä",
-      "teksti": "Viesti tulee kello 8, kun jonkin lajin arvosana nousee vähintään 70:een. Rajaa ja kellonaikaa voi muuttaa.",
+      "teksti": "Viesti tulee kello 8, kun jonkin lajin arvosana nousee vähintään 70:een. Halutessasi saat illalla viestin myös etukäteen, kun viikon paras päivä on lähellä. Rajaa ja kellonaikoja voi muuttaa.",
       "kello": "8.00",
       "viestit": [
         {
@@ -269,7 +279,7 @@
       },
       {
         "otsikko": "Mihin arvosana perustuu?",
-        "teksti": "Sateeseen, maan lämpöön ja hallaan. Suomessa käytetään Ilmatieteen laitoksen mittauksia ja Open-Meteon säätietoja."
+        "teksti": "Sateeseen, lämpöön, hallaan ja vuodenaikaan. Suomessa käytetään Ilmatieteen laitoksen mittauksia ja Open-Meteon säätietoja."
       },
       {
         "otsikko": "Muista turvallisuus",
