@@ -5,7 +5,7 @@ on:
   pull_request:
   workflow_dispatch:
   schedule:
-    - cron: "23 2 * * *" # GitHub-luvut kerran päivässä
+    - cron: "23 2,8,14,20 * * *" # GitHub-luvut 6 tunnin välein
 permissions:
   contents: read
 concurrency:
