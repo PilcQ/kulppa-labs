@@ -1696,7 +1696,7 @@
       },
       {
         "otsikko": "Asenna ja lisää kortit",
-        "teksti": "Lisää Marketplaceen mukautettu repositorio ohjeen mukaan."
+        "teksti": "Löydät sen suoraan Home Assistantin Marketplacesta: hae nimellä Sähkötaulu ja asenna."
       }
     ],
     "ohje": "https://github.com/PilcQ/ha-sahkotaulu#asennus",
