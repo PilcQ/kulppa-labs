@@ -1037,7 +1037,7 @@
       },
       {
         "otsikko": "Asenna Nimipäivät",
-        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Syötä avain, valitse kalenterit ja lisää kortti."
+        "teksti": "Löydät sen suoraan Home Assistantin Marketplacesta: hae nimellä Nimipäivät ja asenna. Syötä avain, valitse kalenterit ja lisää kortti."
       }
     ],
     "ohje": "https://github.com/PilcQ/ha-nimipaivat#asennus",
