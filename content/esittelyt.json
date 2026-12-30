@@ -1494,6 +1494,16 @@
           "korkeus": 136,
           "alt": "Biojäte ja sekajäte, tiistai 29.12.2026, 6 päivän päästä."
         }
+      },
+      {
+        "otsikko": "Huomaat, jos päivä siirtyy",
+        "teksti": "Joskus tyhjennyspäivä vaihtuu, esimerkiksi pyhien takia. Kalenterissa vanha päivä on yliviivattu ja uusi korostettu, ja saat siirrosta halutessasi ilmoituksen puhelimeen.",
+        "kuva": {
+          "tiedosto": "esittely-kiertokapula-siirtynyt.webp",
+          "leveys": 756,
+          "korkeus": 862,
+          "alt": "Joulukuun 2026 kalenteri: sekajätteen tyhjennys on siirtynyt tiistaista 29.12. keskiviikkoon 30.12."
+        }
       }
     ],
     "ilmoitus": {
@@ -1504,6 +1514,10 @@
         {
           "otsikko": "Jäteastian tyhjennys",
           "teksti": "Huomenna tyhjennetään: Biojäte 140 l, Sekajäte 240 l. Ehdit vielä viedä roskat."
+        },
+        {
+          "otsikko": "Tyhjennyspäivä siirtyi",
+          "teksti": "Sekajäte 240 l: ti 29.12.2026 → ke 30.12.2026"
         }
       ]
     },
@@ -1531,7 +1545,7 @@
       },
       {
         "otsikko": "Asenna ja kirjaudu",
-        "teksti": "Astiat löytyvät itsestään. Lisää sitten kortti näkymääsi."
+        "teksti": "Löydät sen suoraan Home Assistantin Marketplacesta: hae nimellä Kiertokapula ja asenna. Kirjaudu, niin astiat löytyvät itsestään. Lisää sitten kortti näkymääsi."
       }
     ],
     "ohje": "https://github.com/PilcQ/ha-kiertokapula#asennus",
