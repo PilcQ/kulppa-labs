@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Ohjeet sivuston muuttamiseen
 
 - **Sääntö: tiedostojen tuoreus.** `src/build.js` lisää jokaisen tyylin, koodin, kuvan ja fontin osoitteeseen version sen
