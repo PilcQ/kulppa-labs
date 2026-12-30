@@ -359,7 +359,7 @@ const lukurivi = (maara, sovelluksia, luvut, tahdet, github) => {
   const kaupassa = Object.values(luvut).filter((l) => l.marketplace).length;
   const tehty = [[maara, "integraatiota"], [kaupassa, "Marketplacessa"], [sovelluksia, "puhelin&shy;sovellusta"]].filter(([n]) => n);
   const kaytto = [...(latauksia >= RAJAT.lataukset ? [`${numero(latauksia)} latausta`] : []), ...(asennuksia >= RAJAT.asennukset ? [`${numero(asennuksia)} käytössä`] : []),
-    ...(tahdet >= RAJAT.tahdet ? [`<a href="${esc(github)}" rel="me noopener"><span aria-hidden="true">★</span> ${numero(tahdet)} tähteä GitHubissa</a>`] : [])];
+    ...(tahdet >= RAJAT.tahdet ? [`<span><span aria-hidden="true">★</span> ${numero(tahdet)} tähteä GitHubissa</span>`] : [])];
   return `
       <ul class="luvut">
 ${tehty.map(([n, nimi]) => `        <li><strong>${numero(n)}</strong> ${nimi}</li>`).join("\n")}

@@ -92,6 +92,7 @@ test("Info-sivulla ovat isoina integraatiot, Marketplacessa olevat ja puhelinsov
 test("Info-sivulla on kaikkien omien repojen tähtien summa rajasta ylöspäin", () => {
   assert.equal(tahtiaYhteensa([{ stargazers_count: 20 }, { stargazers_count: 5 }, { stargazers_count: 99, fork: true }]), 25);
   const info = (tahdet) => infosivu(JSON.parse(readFileSync("content/info.json", "utf8")), yritys, { integraatioita: 16, sovelluksia: 5, tahdet });
-  assert.match(info(25), /<a href="https:\/\/github\.com\/PilcQ"[^>]*><span aria-hidden="true">★<\/span> 25 tähteä GitHubissa<\/a>/);
+  assert.match(info(25), /<span><span aria-hidden="true">★<\/span> 25 tähteä GitHubissa<\/span>/);
+  assert.doesNotMatch(info(25), /<a [^>]*>[^<]*<span aria-hidden="true">★/);
   assert.doesNotMatch(info(9), /tähteä GitHubissa/);
 });
