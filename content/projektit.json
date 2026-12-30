@@ -123,12 +123,12 @@
       "id": "foraging-conditions",
       "nimi": "Foraging Conditions",
       "kysymys": "Onko metsässä sieniä?",
-      "teksti": "Sieni- ja marjakeli asteikolla 0–100, laskettuna sateesta ja maan lämmöstä.",
+      "teksti": "Sieni- ja marjakeli asteikolla 0–100, laskettuna sateesta ja lämmöstä.",
       "linkki": "https://github.com/PilcQ/ha-foraging-conditions", "domain": "foraging_conditions",
       "kuva": {
         "tiedosto": "foraging.webp",
         "leveys": 800,
-        "korkeus": 1336
+        "korkeus": 1472
       },
       "rengas": {
         "kerros": 2,
