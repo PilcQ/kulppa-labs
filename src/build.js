@@ -21,6 +21,8 @@ const merkit = existsSync("public/merkit/merkit.json") ? json("public/merkit/mer
 // GitHub-luvut haetaan julkaisussa (src/hae-luvut.js). Ilman niitä sivu kootaan ilman lukuja.
 const luvut = existsSync("content/luvut.json") ? json("content/luvut.json") : {};
 
+const { tahdet = 0 } = existsSync("content/tahdet.json") ? json("content/tahdet.json") : {};
+
 const paikat = [...projektit.sovellukset, ...projektit.integraatiot]
   .map((p) => { const [x, y] = paikka(p.rengas); return `.p-${p.id} { left: ${x}%; top: ${y}%; }`; });
 const suhteet = projektit.etusivunKortit.map((k, i) => `.k${i + 1} { aspect-ratio: ${k.suhde}; }`);
@@ -59,7 +61,7 @@ for (const s of projektit.sovellukset) {
   writeFileSync(`${ULOS}/sovellukset/${s.polku}/index.html`, versioi(sovellussivu(s, projektit.integraatiot.find((p) => p.id === s.integraatio), yritys)));
 }
 writeFileSync(`${ULOS}/robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${new URL("sitemap.xml", yritys.osoite).href}\n`);
-writeFileSync(`${ULOS}/info/index.html`, versioi(infosivu(info, yritys, { merkit, integraatioita: projektit.integraatiot.length, sovelluksia: projektit.sovellukset.length, luvut })));
+writeFileSync(`${ULOS}/info/index.html`, versioi(infosivu(info, yritys, { merkit, integraatioita: projektit.integraatiot.length, sovelluksia: projektit.sovellukset.length, luvut, tahdet })));
 writeFileSync(`${ULOS}/404.html`, versioi(eiLoydy(yritys)));
 // Lyhyet osoitteet sovelluksiin, esim. www.kulppalabs.fi/antell/ → sovelluksen oma osoite.
 for (const [polku, kohde] of Object.entries(oikopolut)) {

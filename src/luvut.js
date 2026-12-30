@@ -32,5 +32,8 @@ export const asennuksiaYhteensa = (luvut) => Object.values(luvut).reduce((n, l) 
 /** Onko repo Marketplacen oletusluettelossa, eli löytyykö se haulla ilman omaa repositoriolisäystä. */
 export const marketplacessa = (luettelo, nimi) => luettelo?.some((r) => r.toLowerCase() === nimi.toLowerCase()) ?? false;
 
+/** Kaikkien julkisten repojen tähdet yhteensä. Forkit jäävät pois, koska ne eivät ole omia töitä. */
+export const tahtiaYhteensa = (repot) => repot.filter((r) => !r.fork).reduce((n, r) => n + r.stargazers_count, 0);
+
 export const numero = (n) => n.toLocaleString("fi-FI");
 export const paiva = (aika) => new Intl.DateTimeFormat("fi-FI", { timeZone: "Europe/Helsinki" }).format(new Date(aika));
