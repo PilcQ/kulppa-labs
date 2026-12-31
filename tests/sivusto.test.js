@@ -91,6 +91,10 @@ test("jokaisella integraatiolla on esittelysivu, joka mainitsee myös puhelinsov
   for (const s of projektit.sovellukset) if (s.integraatio) assert.ok(projektit.integraatiot.some((p) => p.id === s.integraatio), s.nimi);
 });
 
+test("SÄÄNTÖ: nimi kirjoitetaan yhteen, KulppaLabs", () => {
+  for (const s of sivut) assert.doesNotMatch(lue(s), /kulppa(?:\s|&nbsp;)+labs/i, s);
+});
+
 test("hakukoneet: oma otsikko, kuvaus, jakokuva ja sivukartta jokaisella sivulla", () => {
   const nahdyt = new Set();
   const kartta = lue("sitemap.xml");

@@ -1,8 +1,8 @@
-# Kulppa Labs
+# KulppaLabs
 
-Kulppa Labsin kotisivut: Home Assistant -integraatiot, puhelinsovellukset sekä konsultointi ja projektit.
+KulppaLabsin kotisivut: Home Assistant -integraatiot, puhelinsovellukset sekä konsultointi ja projektit.
 
-![Kulppa Labs](public/jako.jpg)
+![KulppaLabs](public/jako.jpg)
 
 ## Sisällön muuttaminen
 
@@ -70,4 +70,4 @@ Logo on `public/logo.svg`. Värit: Deep Abyss `#0A111E`, Arctic Teal `#00D8C0`, 
 Pure Ice `#FFFFFF`. Fontit: Montserrat (otsikot) ja Barlow (teksti), molemmat SIL Open Font License.
 Some-palvelujen kuvakkeet: Simple Icons (CC0), tiedostossa `content/ikonit.json`.
 
-© Kulppa Labs. Logo, tekstit ja kuvat eivät ole vapaasti käytettävissä.
+© KulppaLabs. Logo, tekstit ja kuvat eivät ole vapaasti käytettävissä.

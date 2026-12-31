@@ -13,7 +13,7 @@
 
 ## What to read first
 
-Kulppa Labs website (www.kulppalabs.fi).
+KulppaLabs website (www.kulppalabs.fi).
 
 1. `CLAUDE.md` (project rules, in Finnish)
 2. `README.md`

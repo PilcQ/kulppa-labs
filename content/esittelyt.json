@@ -96,7 +96,7 @@
       },
       {
         "otsikko": "Onko tämä hiihtokeskuksen palvelu?",
-        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti."
+        "teksti": "Ei. Tämä on KulppaLabsin epävirallinen harrasteprojekti."
       }
     ]
   },
@@ -182,7 +182,7 @@
       },
       {
         "otsikko": "Onko tämä Jätskiauton palvelu?",
-        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti, joka lukee Jätskiauton julkista reittiaikataulua."
+        "teksti": "Ei. Tämä on KulppaLabsin epävirallinen harrasteprojekti, joka lukee Jätskiauton julkista reittiaikataulua."
       }
     ]
   },
@@ -396,7 +396,7 @@
       },
       {
         "otsikko": "Kuka tämän on tehnyt?",
-        "teksti": "Kulppa Labs, harrasteena. Kunnat ja hiihtokeskukset eivät ole mukana projektissa."
+        "teksti": "KulppaLabs, harrasteena. Kunnat ja hiihtokeskukset eivät ole mukana projektissa."
       }
     ]
   },
@@ -582,7 +582,7 @@
       },
       {
         "otsikko": "Onko tämä Antellin palvelu?",
-        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti."
+        "teksti": "Ei. Tämä on KulppaLabsin epävirallinen harrasteprojekti."
       }
     ]
   },
@@ -967,7 +967,7 @@
       },
       {
         "otsikko": "Onko tämä eduskunnan palvelu?",
-        "teksti": "Ei. Tämä on Kulppa Labsin harrasteprojekti. Kuvien Matti Meikäläinen ja luvut ovat esimerkkejä."
+        "teksti": "Ei. Tämä on KulppaLabsin harrasteprojekti. Kuvien Matti Meikäläinen ja luvut ovat esimerkkejä."
       }
     ]
   },
@@ -1154,7 +1154,7 @@
       },
       {
         "otsikko": "Onko tämä M Roomin palvelu?",
-        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti."
+        "teksti": "Ei. Tämä on KulppaLabsin epävirallinen harrasteprojekti."
       }
     ]
   },
@@ -1372,7 +1372,7 @@
       },
       {
         "otsikko": "Onko tämä kaupungin palvelu?",
-        "teksti": "Ei. Tämä on Kulppa Labsin harrasteprojekti. Kuvien valtuutetut ja asiat ovat esimerkkejä."
+        "teksti": "Ei. Tämä on KulppaLabsin harrasteprojekti. Kuvien valtuutetut ja asiat ovat esimerkkejä."
       }
     ]
   },
@@ -1458,7 +1458,7 @@
       },
       {
         "otsikko": "Onko tämä Postin palvelu?",
-        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti."
+        "teksti": "Ei. Tämä on KulppaLabsin epävirallinen harrasteprojekti."
       }
     ]
   },
@@ -1563,7 +1563,7 @@
     "tietoa": [
       {
         "otsikko": "Mihin salasanani menee?",
-        "teksti": "Se tallentuu vain omaan Home Assistantiisi ja lähetetään vain Kiertokapulan asiakasnettiin. Kulppa Labs ei näe sitä."
+        "teksti": "Se tallentuu vain omaan Home Assistantiisi ja lähetetään vain Kiertokapulan asiakasnettiin. KulppaLabs ei näe sitä."
       },
       {
         "otsikko": "Voiko tällä tilata tai perua?",
@@ -1571,7 +1571,7 @@
       },
       {
         "otsikko": "Onko tämä Kiertokapulan palvelu?",
-        "teksti": "Ei. Tämä on Kulppa Labsin epävirallinen harrasteprojekti, eikä Kiertokapula Oy tue sitä."
+        "teksti": "Ei. Tämä on KulppaLabsin epävirallinen harrasteprojekti, eikä Kiertokapula Oy tue sitä."
       }
     ]
   },
@@ -1635,8 +1635,8 @@
         "kuva": {
           "tiedosto": "esittely-sahko-lista.webp",
           "leveys": 748,
-          "korkeus": 1230,
-          "alt": "Ilma-vesilämpöpumppu käy, uuni on tauolla ja vedenkeitin sammui 4 minuuttia sitten. Viisi muuta laitetta lepää kuvakkeina. Kahvinkeitin, liesi ja mikro voivat sekoittua."
+          "korkeus": 1396,
+          "alt": "Ilma-vesilämpöpumppu käy, uuni on tauolla ja vedenkeitin sammui 4 minuuttia sitten. Riveillä näkyvät käynnin ja vuorokauden kilowattitunnit. Viisi muuta laitetta lepää kuvakkeina. Kahvinkeitin, liesi ja mikro voivat sekoittua."
         }
       },
       {
@@ -1744,7 +1744,7 @@
       },
       {
         "otsikko": "Lähteekö tietoja kotoa?",
-        "teksti": "Ei. Sähkötaulu käsittelee mittarin tiedot omassa Home Assistantissasi, ja opetetut laitteet tallentuvat sinne. Tämä on Kulppa Labsin harrasteprojekti, ei mittarin valmistajan tuote."
+        "teksti": "Ei. Sähkötaulu käsittelee mittarin tiedot omassa Home Assistantissasi, ja opetetut laitteet tallentuvat sinne. Tämä on KulppaLabsin harrasteprojekti, ei mittarin valmistajan tuote."
       }
     ]
   },
@@ -1837,7 +1837,7 @@
       },
       {
         "otsikko": "Kuka näkee, missä ajan?",
-        "teksti": "Reittisi tallentuvat omaan Home Assistantiisi. Reittipalvelu HeiGIT saa matkan alku- ja loppupisteen sekä paikkahaut. Kulppa Labs ei saa mitään."
+        "teksti": "Reittisi tallentuvat omaan Home Assistantiisi. Reittipalvelu HeiGIT saa matkan alku- ja loppupisteen sekä paikkahaut. KulppaLabs ei saa mitään."
       },
       {
         "otsikko": "Maksaako tämä jotain?",
