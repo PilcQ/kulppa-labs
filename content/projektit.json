@@ -155,7 +155,7 @@
       "id": "kalavahti",
       "nimi": "Kalavahti",
       "kysymys": "Saako kuhaa nyt kalastaa?",
-      "teksti": "Rauhoitusajat, alamitat ja rajoitusalueet sekä arvio kalan syönnistä.",
+      "teksti": "Rauhoitusajat, alamitat ja rajoitusalueet, arvio kalan syönnistä ja viehesuositus.",
       "linkki": "https://github.com/PilcQ/ha-kalavahti", "domain": "kalavahti",
       "kuva": {
         "tiedosto": "kalavahti.webp",

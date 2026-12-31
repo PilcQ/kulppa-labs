@@ -443,6 +443,16 @@
           "korkeus": 330,
           "alt": "Alamitat: harjus 35, järvilohi 60, kuha 42, lohi 60 ja taimen 60 senttiä."
         }
+      },
+      {
+        "otsikko": "Mitä siiman päähän?",
+        "teksti": "Viehe, perho, vetouistin tai verkko järven veden värin ja näkösyvyyden mukaan. Suositus on nyrkkisääntö.",
+        "kuva": {
+          "tiedosto": "esittely-kala-viehe.webp",
+          "leveys": 900,
+          "korkeus": 836,
+          "alt": "Vieherasia-kortti: kuhalle oranssin ja keltaisen värinen jigi, 10–12 cm, syvyys 2–3,5 metriä."
+        }
       }
     ],
     "ilmoitus": {
