@@ -1189,14 +1189,14 @@
   "suomen-ilmatila": {
     "haku": {
       "otsikko": "Drone-alueet ja ilmatila Home Assistantiin",
-      "kuvaus": "Voiko tänään lennättää dronea? Rajoitusalueet, tilapäiset rajoitukset ja lähellä lentävät koneet kartalla. Maksuton Home Assistant -integraatio."
+      "kuvaus": "Voiko tänään lennättää dronea? Rajoitusalueet, ilmoitetut droonilennot ja lähellä lentävät koneet kartalla. Maksuton Home Assistant -integraatio."
     },
-    "johdanto": "Yksi sana kertoo tilanteen: vapaa, huomio tai rajoitettu. Kartalla näet lisäksi, mitkä koneet, helikopterit ja linnut ovat lähellä.",
+    "johdanto": "Yksi sana kertoo tilanteen: vapaa, huomio tai rajoitettu. Kartalla näet lisäksi, mitkä koneet, helikopterit, droonit ja linnut ovat lähellä.",
     "kortti": {
       "tiedosto": "esittely-ilma-kortti.webp",
       "leveys": 900,
-      "korkeus": 912,
-      "alt": "Ilmatila-kortti: tila huomio, kartta Helsingistä, jossa rajoitusalueita, lentokoneita ja lintuhavaintoja."
+      "korkeus": 1280,
+      "alt": "Ilmatila-kortti: tila huomio, kartta Helsingistä, jossa rajoitusalueita, lentokoneita, droonilentoja ja lintuhavaintoja. Alla lista ilmoitetuista droonilennoista."
     },
     "kuvatOtsikko": "Mitä pään yläpuolella tapahtuu?",
     "kuvat": [
@@ -1206,8 +1206,18 @@
         "kuva": {
           "tiedosto": "esittely-ilma-tila.webp",
           "leveys": 900,
-          "korkeus": 253,
+          "korkeus": 262,
           "alt": "Tila huomio: tilapäinen rajoitusalue 24.12.2026 kello 18 asti."
+        }
+      },
+      {
+        "otsikko": "Lennättääkö joku lähellä?",
+        "teksti": "Näet ilmoitetut droonilennot kartalla ja listassa: milloin, kuinka korkealla ja kuinka kaukana. Lennättäjän nimeä ei näytetä.",
+        "kuva": {
+          "tiedosto": "esittely-ilma-droonit.webp",
+          "leveys": 900,
+          "korkeus": 708,
+          "alt": "Droonien lennätysilmoitukset: ilmakuvaus käynnissä 800 metrin päässä, enintään 120 metriä maasta, ja kattokuvaus myöhemmin samana päivänä."
         }
       },
       {
@@ -1216,8 +1226,8 @@
         "kuva": {
           "tiedosto": "esittely-ilma-koneet.webp",
           "leveys": 900,
-          "korkeus": 330,
-          "alt": "Lista lähellä lentävistä koneista: helikopteri 5,5 kilometrin päässä ja kaksi reittikonetta."
+          "korkeus": 511,
+          "alt": "Lista lähellä lentävistä koneista: helikopteri 4,9 kilometrin päässä, pienkone ja reittikone."
         }
       },
       {
@@ -1226,14 +1236,14 @@
         "kuva": {
           "tiedosto": "esittely-ilma-linnut.webp",
           "leveys": 900,
-          "korkeus": 467,
+          "korkeus": 622,
           "alt": "Lintuhavainnot: laulujoutsen, tilhi, merikotka ja käpytikka."
         }
       }
     ],
     "ilmoitus": {
       "otsikko": "Tieto, kun jokin muuttuu",
-      "teksti": "Voit saada viestin rajoituksesta kotisi kohdalla, matalalla lentävästä helikopterista tai uudesta lintulajista.",
+      "teksti": "Voit saada viestin rajoituksesta kotisi kohdalla, matalalla lentävästä helikopterista, droonin lennätyksestä tai uudesta lintulajista.",
       "kello": "12.40",
       "viestit": [
         {
@@ -1242,8 +1252,9 @@
         },
         {
           "otsikko": "Kone lähellä",
-          "teksti": "FHM10 (AIRBUS HELICOPTERS H-145), 350 m, 3.0 km Koti-sijainnista."
-        }
+          "teksti": "FHM10 (AIRBUS HELICOPTERS H-145), 350 m, 4.9 km Koti-sijainnista."
+        },
+        { "otsikko": "Droonin lennätys lähellä", "teksti": "Uusi lennätysilmoitus: Kattokuvaus, 24.12. 16:30–18:00, enintään 70 m maasta, 2.4 km (Koti)." }
       ]
     },
     "kenelle": {
@@ -1271,7 +1282,7 @@
       },
       {
         "otsikko": "Merkitse paikka kartalle",
-        "teksti": "Lisää kortti näkymään. Lintuhavaintoihin tarvitset maksuttoman avaimen laji.fi:stä."
+        "teksti": "Lisää kortti näkymään. Droonilennot kytket päälle integraation asetuksissa. Lintuhavaintoihin tarvitset maksuttoman avaimen laji.fi:stä."
       }
     ],
     "ohje": "https://github.com/PilcQ/ha-fi-airspace#installation",
@@ -1282,8 +1293,9 @@
       },
       {
         "otsikko": "Mistä tiedot tulevat?",
-        "teksti": "Rajoitukset Traficomilta ja Fintrafficilta, koneet adsb.fi-verkosta ja linnut laji.fi:stä."
+        "teksti": "Rajoitukset Traficomilta ja Fintrafficilta, droonilennot Fintraffic Skyn kartalta, koneet adsb.fi-verkosta ja linnut laji.fi:stä."
       },
+      { "otsikko": "Näkyvätkö kaikki droonit?", "teksti": "Eivät. Mukana ovat vain ilmoitetut lennot, eikä useimpia droonilentoja tarvitse ilmoittaa." },
       {
         "otsikko": "Näkyvätkö kaikki koneet?",
         "teksti": "Eivät. Osa koneista ei lähetä sijaintiaan, eikä vastaanottimia ole joka paikassa."
