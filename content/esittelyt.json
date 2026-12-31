@@ -409,8 +409,8 @@
     "kortti": {
       "tiedosto": "esittely-kala-kortti.webp",
       "leveys": 900,
-      "korkeus": 839,
-      "alt": "Mökki-kortti: syönti-indeksi 77, erinomainen, paras aika kello 21. Alla kuhan, hauen ja ahvenen indeksit sekä tänään rauhoitetut lajit."
+      "korkeus": 958,
+      "alt": "Mökki-kortti: syönti-indeksi 77, erinomainen, paras aika kello 21. Alla auringonnousu ja -lasku, kuhan, hauen ja ahvenen indeksit sekä tänään rauhoitetut lajit."
     },
     "kuvatOtsikko": "Säännöt ja syönti samassa näkymässä",
     "kuvat": [
@@ -420,8 +420,8 @@
         "kuva": {
           "tiedosto": "esittely-kala-syonti.webp",
           "leveys": 900,
-          "korkeus": 420,
-          "alt": "Syönti-indeksi 77, paras aika kello 21, tunnittainen pylväskuva sekä kuhan, hauen ja ahvenen omat indeksit."
+          "korkeus": 507,
+          "alt": "Syönti-indeksi 77, paras aika kello 21, tunnittainen pylväskuva, auringonnousu ja -lasku sekä kuhan, hauen ja ahvenen omat indeksit."
         }
       },
       {
