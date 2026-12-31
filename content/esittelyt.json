@@ -453,6 +453,16 @@
           "korkeus": 836,
           "alt": "Vieherasia-kortti: kuhalle oranssin ja keltaisen värinen jigi, 10–12 cm, syvyys 2–3,5 metriä."
         }
+      },
+      {
+        "otsikko": "Millä syvyydellä?",
+        "teksti": "Vesipatsas-kortti näyttää samat välineet arvioidun syvyyden mukaan. Valitse itse, kumman kortin haluat, tai käytä molempia.",
+        "kuva": {
+          "tiedosto": "esittely-kala-syvyys.webp",
+          "leveys": 900,
+          "korkeus": 936,
+          "alt": "Vesipatsas-kortti: kuhan jigi ja vaappu 2–3,5 metrissä ja verkko 3–6 metrissä, näkösyvyys katkoviivana."
+        }
       }
     ],
     "ilmoitus": {
