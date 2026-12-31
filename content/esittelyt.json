@@ -622,12 +622,12 @@
       },
       {
         "otsikko": "Lähialueen alukset kartalla",
-        "teksti": "Laivat, veneet, hinaajat ja luotsit liikkuvat kartalla. Napauta alusta, niin näet lisää. Kartan saa myös koko näytölle.",
+        "teksti": "Laivat, veneet, hinaajat ja luotsit liikkuvat kartalla, ja kartan alta avautuu niistä luettelo. Napauta alusta, niin näet lisää. Kartan saa myös koko näytölle.",
         "kuva": {
           "tiedosto": "esittely-meri-kartta.webp",
           "leveys": 900,
-          "korkeus": 590,
-          "alt": "Kartta Helsingin edustalta: viisi alusta hakusäteen sisällä, lähimpänä Viking Grace. Reunassa painikkeet lähennykseen ja koko näyttöön."
+          "korkeus": 1610,
+          "alt": "Kartta Helsingin edustalta ja sen alla luettelo neljästä aluksesta, lähimpänä Viking Grace 1 kilometrin päässä. Kartan reunassa painikkeet lähennykseen ja koko näyttöön."
         }
       },
       {
