@@ -32,7 +32,7 @@ h1{{font-size:64px;margin-top:20px}}.n{{font-size:30px;font-weight:500;color:#ea
 .kortti img{{width:410px;left:50px;top:60px;border-radius:18px}}.puh img{{width:320px;left:86px;top:60px;border:9px solid #050a12;border-radius:42px}}
 .logo{{font-size:26px}}</style>
 <div class="v"><div><p class="n">{html.escape(nimi)}</p><h1>{html.escape(kysymys)}</h1><p class="l">{laji}</p></div>
-<div class="logo"><img src="{JUURI}/logo.svg" width="54" height="54">KULPPA LABS</div></div>
+<div class="logo"><img src="{JUURI}/logo.svg" width="54" height="54">KulppaLabs</div></div>
 <div class="o {luokka}"><svg viewBox="-320 -320 640 640"><g fill="none" stroke="#00D8C0" stroke-width="4"><circle r="150"/><circle r="230" stroke="#00A6FF"/><circle r="308"/></g></svg>
 <img src="{JUURI}/kuvat/{kuva}"></div>""")
         sivu.goto(pohja.resolve().as_uri())
