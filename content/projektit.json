@@ -187,7 +187,7 @@
       "id": "baltic-marine",
       "nimi": "Baltic Marine",
       "kysymys": "Mikä laiva tuolla menee?",
-      "teksti": "Merisää, vedenkorkeus, veden laatu ja lähellä liikkuvat alukset.",
+      "teksti": "Merisää, vedenkorkeus, veden laatu, merivaroitukset ja lähellä liikkuvat alukset.",
       "linkki": "https://github.com/PilcQ/ha-baltic-marine", "domain": "baltic_marine",
       "kuva": {
         "tiedosto": "baltic-marine.webp",

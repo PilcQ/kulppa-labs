@@ -589,7 +589,7 @@
   "baltic-marine": {
     "haku": {
       "otsikko": "Laivat, vedenkorkeus ja merisää Home Assistantiin",
-      "kuvaus": "Mikä laiva tuolla menee? Alukset, tuuli, aallot, vedenkorkeus ja sinilevä omalla rannallasi. Maksuton Home Assistant -integraatio."
+      "kuvaus": "Mikä laiva tuolla menee? Alukset, merivaroitukset, tuuli, aallot, vedenkorkeus ja sinilevä omalla rannallasi. Maksuton Home Assistant -integraatio."
     },
     "johdanto": "Laiturilta näkyy laiva. Kortti kertoo sen nimen ja määränpään, mutta myös tuulen, aallot, veden korkeuden ja sinilevätilanteen omalla rannallasi.",
     "kortti": {
@@ -622,18 +622,38 @@
       },
       {
         "otsikko": "Lähialueen alukset kartalla",
-        "teksti": "Laivat, veneet, hinaajat ja luotsit liikkuvat kartalla. Napauta alusta, niin näet lisää.",
+        "teksti": "Laivat, veneet, hinaajat ja luotsit liikkuvat kartalla. Napauta alusta, niin näet lisää. Kartan saa myös koko näytölle.",
         "kuva": {
           "tiedosto": "esittely-meri-kartta.webp",
           "leveys": 900,
-          "korkeus": 591,
-          "alt": "Kartta Helsingin edustalta, alusten merkit saaristossa ja satamassa."
+          "korkeus": 590,
+          "alt": "Kartta Helsingin edustalta: viisi alusta hakusäteen sisällä, lähimpänä Viking Grace. Reunassa painikkeet lähennykseen ja koko näyttöön."
+        }
+      },
+      {
+        "otsikko": "Onko merellä sattunut jotain?",
+        "teksti": "Näet, jos alus ilmoittaa olevansa karilla tai ohjailukyvytön tai jos hätälähetin on päällä. Samassa listassa ovat voimassa olevat merivaroitukset, vaaratilanteet ensin.",
+        "kuva": {
+          "tiedosto": "esittely-meri-hairiot.webp",
+          "leveys": 900,
+          "korkeus": 482,
+          "alt": "Esimerkkilaiva karilla 6,8 kilometrin päässä ja kaksi merivaroitusta, joista ensimmäinen on merkitty vaaratilanteeksi."
+        }
+      },
+      {
+        "otsikko": "Pidä silmällä valitsemaasi aluetta",
+        "teksti": "Rajaa kartalta ympyrä vaikka väylälle tai vesille, joille olet lähdössä. Yksi tieto kertoo alueen vakavimman tilanteen.",
+        "kuva": {
+          "tiedosto": "esittely-meri-alue.webp",
+          "leveys": 900,
+          "korkeus": 640,
+          "alt": "Kartta, jossa pisteviivalla rajattu valvottu alue. Sen sisällä punaisella renkaalla merkitty Esimerkkilaiva ja punainen merivaroitusalue."
         }
       }
     ],
     "ilmoitus": {
       "otsikko": "Kun jotain kiinnostavaa on tulossa",
-      "teksti": "Viesti laivasta, joka tulee lähelle, tai vedestä, joka uhkaa nousta laiturille. Voit rajata, millaisista aluksista haluat kuulla.",
+      "teksti": "Viesti laivasta, joka tulee lähelle, vedestä, joka uhkaa nousta laiturille, tai häiriöstä merellä. Voit rajata, millaisista aluksista ja tilanteista haluat kuulla.",
       "kello": "18.24",
       "viestit": [
         {
@@ -643,6 +663,10 @@
         {
           "otsikko": "Vesi nousee lähelle laituria",
           "teksti": "Laiturin kansi on nyt 24 cm vedenpinnan yläpuolella."
+        },
+        {
+          "otsikko": "⚠️ Alus karilla (AIS-tila)",
+          "teksti": "Esimerkkilaiva"
         }
       ]
     },
@@ -679,12 +703,16 @@
         "teksti": "Et. Tarkista aina virallinen merisää ja varoitukset ennen lähtöä."
       },
       {
+        "otsikko": "Voinko luottaa siihen hätätilanteessa?",
+        "teksti": "Et. Tieto karilla olosta on aluksen oma ilmoitus, ja se voi puuttua tai olla väärä. Jos merellä on hätä, soita meripelastukseen 0294 1000 tai kutsu VHF-kanavalla 16."
+      },
+      {
         "otsikko": "Näkyvätkö kaikki veneet?",
         "teksti": "Vain ne, jotka lähettävät sijaintinsa. Pienissä veneissä lähetintä ei usein ole."
       },
       {
         "otsikko": "Mistä tiedot tulevat?",
-        "teksti": "Fintrafficin, Ilmatieteen laitoksen ja Suomen ympäristökeskuksen avoimesta datasta sekä Ruotsin ja Viron mittausasemilta."
+        "teksti": "Fintrafficin, Ilmatieteen laitoksen, Suomen ympäristökeskuksen ja Traficomin avoimesta datasta sekä Ruotsin ja Viron mittausasemilta. Merivaroitukset kattavat Suomen vedet."
       }
     ]
   },
