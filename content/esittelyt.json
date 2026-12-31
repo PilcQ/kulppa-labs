@@ -1688,6 +1688,26 @@
         }
       },
       {
+        "otsikko": "Paljonko pakkanen vie?",
+        "teksti": "Jokainen päivä on piste: mitä kylmempää, sitä vasemmalla, ja mitä enemmän sähköä kului, sitä ylempänä. Näet, paljonko yksi kylmempi aste lisää kulutusta ja kuluiko eilen säähän nähden tavalliseen tapaan. Ulkolämpötila tulee omasta anturistasi tai Ilmatieteen laitoksen lähimmältä mittauspisteeltä.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-pakkanen.webp",
+          "leveys": 748,
+          "korkeus": 1274,
+          "alt": "Jokainen kylmempi aste lisää päivän kulutusta noin 1,6 kilowattituntia. Pisteet laskevat viivaa pitkin pakkasesta lämpimään. Eilen kului 41 kilowattituntia, 10 prosenttia tavallista vähemmän. Luvut ovat esimerkkejä."
+        }
+      },
+      {
+        "otsikko": "Sää ja sähkö",
+        "teksti": "Lämpötila ja päivien kulutus ovat allekkain samalla aikajanalla. Palkin sininen osa on arvio siitä, mikä meni kylmyyteen, ja harmaa on muu kulutus. Vertailuun tarvitaan vähintään 10 päivää ja 5 asteen ero kylmien ja lämpimien päivien välille.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-saa.webp",
+          "leveys": 748,
+          "korkeus": 1180,
+          "alt": "Kahden viikon sähköstä arviolta 69 prosenttia meni kylmyyteen. Kylmin päivä, 15 pakkasastetta, kulutti myös eniten, 59 kilowattituntia. Luvut ovat esimerkkejä."
+        }
+      },
+      {
         "ankkuri": "nollavika",
         "otsikko": "Hälytys mahdollisesta nollaviasta",
         "teksti": "Nollavika voi olla hengenvaarallinen. Jos jännitteet viittaavat siihen, puhelimiin tulee kriittinen ilmoitus ja ohjeet, mitä tehdä. Se soi 2 minuutin välein, kunnes joku kuittaa sen, enintään tunnin. Voit kokeilla hälytystä etukäteen painamalla jännitekortin alareunasta Kokeile hälytystä. Kokeilussa sekä kortissa että puhelimessa lukee KOKEILU. Raja on arvio, eikä ilmoitus korvaa verkkoyhtiön valvontaa.",
@@ -1772,7 +1792,7 @@
       },
       {
         "otsikko": "Lähteekö tietoja kotoa?",
-        "teksti": "Ei. Sähkötaulu käsittelee mittarin tiedot omassa Home Assistantissasi, ja opetetut laitteet tallentuvat sinne. Tämä on KulppaLabsin harrasteprojekti, ei mittarin valmistajan tuote."
+        "teksti": "Ei. Sähkötaulu käsittelee mittarin tiedot omassa Home Assistantissasi, ja opetetut laitteet tallentuvat sinne. Jos valitset ulkolämpötilaksi Ilmatieteen laitoksen mittauspisteen, lämpötilat haetaan sieltä. Pyynnössä on mittauspisteen tunnus, ei kotisi sijaintia. Tämä on KulppaLabsin harrasteprojekti, ei mittarin valmistajan tuote."
       }
     ]
   },
