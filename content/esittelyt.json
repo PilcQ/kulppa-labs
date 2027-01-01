@@ -195,29 +195,29 @@
     "kortti": {
       "tiedosto": "esittely-metsa-kortti.webp",
       "leveys": 800,
-      "korkeus": 915,
-      "alt": "Kotimetsä-kortti: kantarelli 84, tatit 67, syyssienet 18, rouskut 52, mustikka 73, sato 2 vuorokauden päästä."
+      "korkeus": 842,
+      "alt": "Kotimetsä-kortti: hyvä päivä, kantarelli 84, mustikka 73, tatit 67, rouskut 52, syyssienet 18, sienisato 2 vuorokauden päästä."
     },
     "kuvatOtsikko": "Sää kertoo, milloin kannattaa lähteä",
     "kuvat": [
       {
         "otsikko": "Jokaiselle lajille oma arvosana",
-        "teksti": "Mitä pidempi vihreä palkki, sitä parempi keli. Alla näkyy viikon paras päivä.",
+        "teksti": "Mitä pidempi vihreä palkki, sitä parempi keli. Napauta lajia, niin näet, mistä arvosana syntyy.",
         "kuva": {
           "tiedosto": "esittely-metsa-kantarelli.webp",
           "leveys": 800,
-          "korkeus": 282,
-          "alt": "Kantarelli 84, paras lauantai 22.8. Tatit 67, paras maanantai 24.8."
+          "korkeus": 539,
+          "alt": "Kantarelli 84, paras lauantai 22.8. Heikoin tekijä on sade, 58 millimetriä 26 vuorokaudessa. Lämpötila ja vuodenaika ovat hyvät."
         }
       },
       {
         "otsikko": "Kahden viikon sateet",
-        "teksti": "Sienet nousevat noin kymmenen päivää kunnon sateen jälkeen. Kortti laskee päivät puolestasi.",
+        "teksti": "Sienet nousevat noin kymmenen päivää kunnon sateen jälkeen. Kortti laskee päivät puolestasi. Napauta pylvästä, niin näet päivän sademäärän.",
         "kuva": {
           "tiedosto": "esittely-metsa-sade.webp",
           "leveys": 800,
-          "korkeus": 170,
-          "alt": "Pylväskuva sateesta 14 vuorokauden ajalta."
+          "korkeus": 243,
+          "alt": "Pylväskuva sateesta 14 vuorokauden ajalta. Valittuna maanantai 10.8.: 17,5 millimetriä."
         }
       },
       {
