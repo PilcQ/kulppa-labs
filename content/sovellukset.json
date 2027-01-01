@@ -550,7 +550,7 @@
     "kategoria": "LifestyleApplication",
     "haku": {
       "otsikko": "MukiMuisti: muumimukien keräilijän kokoelmasovellus",
-      "kuvaus": "Pidä kirjaa muumimukeistasi ja tarkista kaupassa, onko muki jo kokoelmassa. Maksuton, ei sovelluskauppaa eikä kirjautumista."
+      "kuvaus": "Pidä kirjaa muumimukeistasi, katso mitkä puuttuvat ja tarkista kaupassa, onko muki jo kokoelmassa. Maksuton, ei sovelluskauppaa."
     },
     "kysymys": "Onko minulla jo tämä muki?",
     "johdanto": "MukiMuisti pitää kirjaa muumimukeistasi. Kaupassa näet heti, onko muki jo omassa kaapissasi, joten et osta samaa vahingossa kahdesti.",
@@ -558,6 +558,14 @@
       {
         "otsikko": "Oma kokoelma",
         "teksti": "Mukit ruudukkona tai listana. Hae nimellä, värillä tai vuodella."
+      },
+      {
+        "otsikko": "Puuttuvat mukit",
+        "teksti": "Selaa luettelosta mukeja, joita sinulla ei vielä ole. Luettelo täydentyy vähitellen."
+      },
+      {
+        "otsikko": "Toivelista",
+        "teksti": "Merkitse sydämellä mukit, joita etsit. Kauppatila kertoo, kun haet niistä jotakin."
       },
       {
         "otsikko": "Viivakoodi",
@@ -578,6 +586,10 @@
       {
         "otsikko": "Myös ilman verkkoa",
         "teksti": "Sovellus toimii kaupassa, vaikka yhteys katkeaisi."
+      },
+      {
+        "otsikko": "Kaikilla laitteillasi",
+        "teksti": "Kun kirjaudut Google-tilillä, sama kokoelma on puhelimessa ja tietokoneella. Kirjautuminen on vapaaehtoista."
       }
     ],
     "kuvanostot": [
@@ -592,8 +604,18 @@
         }
       },
       {
+        "otsikko": "Mitkä mukit vielä puuttuvat?",
+        "teksti": "Puuttuvat-näkymässä ovat luettelon mukit, joita sinulla ei ole. Sydän lisää mukin toivelistalle, ja se poistuu sieltä, kun lisäät mukin kokoelmaan.",
+        "kuva": {
+          "tiedosto": "mukimuisti-puuttuvat.webp",
+          "leveys": 780,
+          "korkeus": 1690,
+          "alt": "Puuttuvat mukit listana. Kaksi mukia on merkitty sydämellä toivelistalle"
+        }
+      },
+      {
         "otsikko": "Mitä kokoelma on arvoltaan?",
-        "teksti": "Näet koko kokoelman hintahaarukan, maksamasi summan ja arvokkaimmat mukit. Jokaisesta mukista on linkki hinta-arvioon.",
+        "teksti": "Näet koko kokoelman hintahaarukan ja arvion vuoden, maksamasi summan ja arvokkaimmat mukit. Jokaisesta mukista on linkki hinta-arvioon.",
         "kuva": {
           "tiedosto": "mukimuisti-arvo.webp",
           "leveys": 780,
@@ -605,11 +627,11 @@
     "tietoa": [
       {
         "otsikko": "Mihin tiedot tallentuvat?",
-        "teksti": "Vain omaan selaimeesi. Ota välillä varmuuskopio sovelluksen asetuksista, sillä selaimen tietojen tyhjennys poistaa myös mukit."
+        "teksti": "Omaan selaimeesi. Jos kirjaudut Google-tilillä, mukit ja toivelista tallentuvat myös tilillesi. Ilman tiliä ota välillä varmuuskopio asetuksista, sillä selaimen tietojen tyhjennys poistaa myös mukit."
       },
       {
         "otsikko": "Mistä hinta-arviot tulevat?",
-        "teksti": "Valmiin 23 mukin luettelon hinnat ovat Muumimukit.comin arvioita vuodelta 2023. Ne ovat suuntaa-antavia, ja voit muuttaa niitä itse."
+        "teksti": "Luettelon hinnat ovat Muumimukit.comin arvioita vuodelta 2023, ja ne ovat valmiina vain osalla mukeista. Muille on linkki hinta-arvioon. Arviot ovat suuntaa-antavia, ja voit muuttaa niitä itse."
       },
       {
         "otsikko": "Tunnistaako sovellus mukin kuvasta?",
