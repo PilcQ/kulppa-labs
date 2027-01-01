@@ -1721,7 +1721,7 @@
       },
       {
         "otsikko": "Kuitti päivästä vuoteen",
-        "teksti": "Kuitti näyttää, mitä päivän, viikon, kuukauden tai vuoden sähkö maksoi ja mihin siitä iso osa meni. Pylväistä näet kalleimman päivän, ja nuolilla pääset aiempiin jaksoihin. Sähkön hinnaksi voit antaa oman kiinteän hintasi tai valita pörssihinnan, jonka Sähkötaulu hakee netistä. Kun annat siirtohinnan tai valitset siirtoyhtiösi valmiit hinnat, näet erikseen sähkön, siirron ja sähköveron. Valmiit hinnat päivittyvät itsestään, ja niistä näkyy tarkistuspäivä. Kuukausimaksut ovat mukana kuukauden ja vuoden summassa. Kun sähköyhtiö, sopimus tai hinta vaihtuu, kuitille jää tieto päivästä ja muutoksesta. Tunnistettujen laitteiden luvut ovat arvioita.",
+        "teksti": "Kuitti näyttää, mitä päivän, viikon, kuukauden tai vuoden sähkö maksoi ja mihin siitä iso osa meni. Pylväistä näet kalleimman päivän, ja nuolilla pääset aiempiin jaksoihin. Sähkön hinnaksi voit antaa oman kiinteän hintasi tai valita pörssihinnan, jonka Sähkötaulu hakee netistä. Kun annat siirtohinnan tai valitset siirtoyhtiösi valmiit hinnat, näet erikseen sähkön, siirron ja sähköveron. Valmiista hinnoista näkyy, milloin ne on viimeksi tarkistettu. Kuukausimaksut ovat mukana kuukauden ja vuoden summassa. Kun sähköyhtiö, sopimus tai hinta vaihtuu, kuitille jää tieto päivästä ja muutoksesta. Tunnistettujen laitteiden luvut ovat arvioita.",
         "kuva": {
           "tiedosto": "esittely-sahko-kuitti.webp",
           "leveys": 748,
