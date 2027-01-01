@@ -1650,6 +1650,16 @@
     "kuvatOtsikko": "Kysy ensin, kytke sitten",
     "kuvat": [
       {
+        "otsikko": "Kaikki yhdellä silmäyksellä",
+        "teksti": "Sähkö nyt -kortti kertoo, onko kaikki kunnossa, paljonko sähköä kuluu, mitä päivä on maksanut, mitä vielä mahtuu päälle ja milloin sähkö on halvinta. Jos jokin vaatii huomiota, se näkyy ensimmäisenä.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-nyt.webp",
+          "leveys": 754,
+          "korkeus": 818,
+          "alt": "Sähkö nyt -kortti: kaikki kunnossa. Teho on 7,49 kilowattia, tänään on kulunut 2,08 euroa, vaiheelle L1 mahtuu vielä 3,1 kilowattia ja halvinta on huomenna kello 2–5. Alla ilmoitus uudesta laitteesta."
+        }
+      },
+      {
         "otsikko": "Mahtuuko vielä?",
         "teksti": "Valitse laitteet, jotka haluat päälle yhtä aikaa. Kortti laskee, kestääkö pääsulake ne kaikki.",
         "kuva": {
@@ -1721,12 +1731,12 @@
       },
       {
         "otsikko": "Kuitti päivästä vuoteen",
-        "teksti": "Kuitti näyttää, mitä päivän, viikon, kuukauden tai vuoden sähkö maksoi ja mihin siitä iso osa meni. Pylväistä näet kalleimman päivän, ja nuolilla pääset aiempiin jaksoihin. Sähkön hinnaksi voit antaa oman kiinteän hintasi tai valita pörssihinnan, jonka Sähkötaulu hakee netistä. Kun annat siirtohinnan tai valitset siirtoyhtiösi valmiit hinnat, näet erikseen sähkön, siirron ja sähköveron. Valmiista hinnoista näkyy, milloin ne on viimeksi tarkistettu. Kuukausimaksut ovat mukana kuukauden ja vuoden summassa. Kun sähköyhtiö, sopimus tai hinta vaihtuu, kuitille jää tieto päivästä ja muutoksesta. Tunnistettujen laitteiden luvut ovat arvioita.",
+        "teksti": "Kuitti näyttää, mitä päivän, viikon, kuukauden tai vuoden sähkö maksoi ja mihin siitä iso osa meni. Näet myös, maksoiko kulutus enemmän vai vähemmän kuin edellisellä jaksolla, ja arvion koko kuukaudesta. Pylväistä näet kalleimman päivän, ja nuolilla pääset aiempiin jaksoihin. Sähkön hinnaksi voit antaa oman kiinteän hintasi tai valita pörssihinnan, jonka Sähkötaulu hakee netistä. Kun annat siirtohinnan tai valitset siirtoyhtiösi valmiit hinnat, näet erikseen sähkön, siirron ja sähköveron. Valmiista hinnoista näkyy, milloin ne on viimeksi tarkistettu. Kuukausimaksut ovat mukana kuukauden ja vuoden summassa. Kun sähköyhtiö, sopimus tai hinta vaihtuu, kuitille jää tieto päivästä ja muutoksesta. Tunnistettujen laitteiden luvut ovat arvioita.",
         "kuva": {
           "tiedosto": "esittely-sahko-kuitti.webp",
           "leveys": 748,
-          "korkeus": 1858,
-          "alt": "Joulukuun sähkökuitti: pylväät päivittäin, rivi \"Sähkön hinta muuttui 16.12.\", laitteiden kilowattitunnit ja eurot sekä kuukausimaksut, yhteensä tähän asti 170,99 euroa. Summa on jaettu sähköön, siirtoon, sähköveroon ja kuukausimaksuihin."
+          "korkeus": 2034,
+          "alt": "Joulukuun sähkökuitti: 170,99 euroa, kulutus maksoi 7,40 euroa enemmän kuin marraskuussa samaan aikaan, ja koko kuukausi on arviolta 187 euroa. Pylväät päivittäin, rivi \"Sähkön hinta muuttui 16.12.\", laitteiden kilowattitunnit ja eurot sekä kuukausimaksut. Summa on jaettu sähköön, siirtoon, sähköveroon ja kuukausimaksuihin."
         }
       },
       {
@@ -1774,7 +1784,7 @@
     ],
     "ilmoitus": {
       "otsikko": "Tieto ennen kuin sulake palaa",
-      "teksti": "Saat ilmoituksen, kun tilaa on enää vähän, kun kallis tehohuippu on tulossa tai kun jännite viittaa vikaan. Kahdessa ensimmäisessä valitset rajat ja viestin tekstin itse. Nollaviasta kertova ilmoitus on valmiina.",
+      "teksti": "Saat ilmoituksen, kun tilaa on enää vähän, kun kallis tehohuippu on tulossa tai kun jännite viittaa vikaan. Nollaviasta ja kalliista tunnista kertovat ilmoitukset ovat valmiina: valitset vain puhelimet. Muissa valitset rajat ja viestin tekstin itse.",
       "kello": "18.42",
       "viestit": [
         {
@@ -1811,7 +1821,7 @@
       },
       {
         "otsikko": "Asenna ja lisää kortit",
-        "teksti": "Löydät sen suoraan Home Assistantin Marketplacesta: hae nimellä Sähkötaulu ja asenna."
+        "teksti": "Löydät sen suoraan Home Assistantin Marketplacesta: hae nimellä Sähkötaulu ja asenna. Kortit saat kerralla valmiina kojelautana, tai voit lisätä ne yksitellen."
       }
     ],
     "ohje": "https://github.com/PilcQ/ha-sahkotaulu#asennus",
