@@ -1721,7 +1721,7 @@
       },
       {
         "otsikko": "Kuitti päivästä vuoteen",
-        "teksti": "Kuitti näyttää, mitä päivän, viikon, kuukauden tai vuoden sähkö maksoi ja mihin siitä iso osa meni. Pylväistä näet kalleimman päivän, ja nuolilla pääset aiempiin jaksoihin. Sähkön hinnaksi voit antaa oman kiinteän hintasi tai valita pörssihinnan, jonka Sähkötaulu hakee netistä. Kun annat siirtohinnan, näet erikseen sähkön, siirron ja sähköveron. Kuukausimaksut ovat mukana kuukauden ja vuoden summassa. Kun sähköyhtiö, sopimus tai hinta vaihtuu, kuitille jää tieto päivästä ja muutoksesta. Tunnistettujen laitteiden luvut ovat arvioita.",
+        "teksti": "Kuitti näyttää, mitä päivän, viikon, kuukauden tai vuoden sähkö maksoi ja mihin siitä iso osa meni. Pylväistä näet kalleimman päivän, ja nuolilla pääset aiempiin jaksoihin. Sähkön hinnaksi voit antaa oman kiinteän hintasi tai valita pörssihinnan, jonka Sähkötaulu hakee netistä. Kun annat siirtohinnan tai valitset siirtoyhtiösi valmiit hinnat, näet erikseen sähkön, siirron ja sähköveron. Valmiit hinnat päivittyvät itsestään, ja niistä näkyy tarkistuspäivä. Kuukausimaksut ovat mukana kuukauden ja vuoden summassa. Kun sähköyhtiö, sopimus tai hinta vaihtuu, kuitille jää tieto päivästä ja muutoksesta. Tunnistettujen laitteiden luvut ovat arvioita.",
         "kuva": {
           "tiedosto": "esittely-sahko-kuitti.webp",
           "leveys": 748,
@@ -1834,7 +1834,7 @@
       },
       {
         "otsikko": "Lähteekö tietoja kotoa?",
-        "teksti": "Ei. Sähkötaulu käsittelee mittarin tiedot omassa Home Assistantissasi, ja opetetut laitteet tallentuvat sinne. Jos valitset ulkolämpötilaksi Ilmatieteen laitoksen mittauspisteen, lämpötilat haetaan sieltä. Pyynnössä on mittauspisteen tunnus, ei kotisi sijaintia. Tämä on KulppaLabsin harrasteprojekti, ei mittarin valmistajan tuote."
+        "teksti": "Ei. Sähkötaulu käsittelee mittarin tiedot omassa Home Assistantissasi, ja opetetut laitteet tallentuvat sinne. Jos valitset ulkolämpötilaksi Ilmatieteen laitoksen mittauspisteen, lämpötilat haetaan sieltä. Pyynnössä on mittauspisteen tunnus, ei kotisi sijaintia. Jos käytät siirtoyhtiösi valmiita hintoja, uusin hintatiedosto haetaan GitHubista kerran vuorokaudessa. Sinne ei lähetetä kulutustasi eikä siirtoyhtiötäsi. Tämä on KulppaLabsin harrasteprojekti, ei mittarin valmistajan tuote."
       }
     ]
   },
