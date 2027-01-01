@@ -1660,6 +1660,16 @@
         }
       },
       {
+        "otsikko": "Nouseeko tehomaksu?",
+        "teksti": "Osa siirtoyhtiöistä laskuttaa myös tehosta, ja maksu tulee kuukauden kovimmista tunneista. Kortti näyttää jo tunnin aikana, onko katto ylittymässä, paljonko maksu nousisi ja montako kilowattia pitää vähentää. Kuitilla tehomaksulla on oma rivinsä. Jos sinulla ei vielä ole tehomaksua, voit kokeilla, mitä vuonna 2029 voimaan tuleva maksu tekisi. Luvut ovat arvioita.",
+        "kuva": {
+          "tiedosto": "esittely-sahko-tehomaksu.webp",
+          "leveys": 748,
+          "korkeus": 1012,
+          "alt": "Kuluva tunti kello 18–19: ennuste 9,6 kilowattia ylittää 8 kilowatin katon, ja maksu nousisi 4,80 euroa kuukaudessa. Vähennä 4 kilowattia seuraavan 24 minuutin ajaksi. Luvut ovat esimerkkejä."
+        }
+      },
+      {
         "otsikko": "Miten teho vaihtelee?",
         "teksti": "Kolme vaihetta vierekkäin, päivän teho ja koko viikko samassa kortissa. Näet heti, minä päivänä ja mihin aikaan kulutus nousi huippuunsa, ja vaihdat yhdellä painalluksella eiliseen. Jokaisen vaiheen viisari kertoo, kuinka lähellä pääsulakkeen rajaa ollaan.",
         "kuva": {
@@ -1695,8 +1705,8 @@
         "kuva": {
           "tiedosto": "esittely-sahko-lista.webp",
           "leveys": 748,
-          "korkeus": 1396,
-          "alt": "Ilma-vesilämpöpumppu käy, uuni on tauolla ja vedenkeitin sammui 4 minuuttia sitten. Riveillä näkyvät käynnin ja vuorokauden kilowattitunnit. Viisi muuta laitetta lepää kuvakkeina. Kahvinkeitin, liesi ja mikro voivat sekoittua."
+          "korkeus": 1434,
+          "alt": "Ilma-vesilämpöpumppu käy, uuni on tauolla ja vedenkeitin sammui 4 minuuttia sitten. Riveillä näkyvät käynnin ja tämän päivän kilowattitunnit. Viisi muuta laitetta lepää kuvakkeina. Kahvinkeitin, liesi ja mikro voivat sekoittua."
         }
       },
       {
