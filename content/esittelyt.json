@@ -1661,7 +1661,7 @@
       },
       {
         "otsikko": "Nouseeko tehomaksu?",
-        "teksti": "Osa siirtoyhtiöistä laskuttaa myös tehosta, ja maksu tulee kuukauden kovimmista tunneista. Kortti näyttää jo tunnin aikana, onko katto ylittymässä, paljonko maksu nousisi ja montako kilowattia pitää vähentää. Kuitilla tehomaksulla on oma rivinsä. Jos sinulla ei vielä ole tehomaksua, voit kokeilla, mitä vuonna 2029 voimaan tuleva maksu tekisi. Luvut ovat arvioita.",
+        "teksti": "Osa siirtoyhtiöistä laskuttaa myös tehosta, ja maksu tulee kuukauden kovimmista tunneista. Kortti näyttää jo tunnin aikana, onko katto ylittymässä, paljonko maksu nousisi ja montako kilowattia pitää vähentää. Kuitilla tehomaksulla on oma rivinsä. Jos sinulla ei vielä ole tehomaksua, voit kokeilla, paljonko se olisi vuonna 2029 voimaan tulevalla laskutavalla. Luvut ovat arvioita.",
         "kuva": {
           "tiedosto": "esittely-sahko-tehomaksu.webp",
           "leveys": 748,
