@@ -392,6 +392,23 @@
         "kerros": 3,
         "kulma": -114
       }
+    },
+    {
+      "id": "landroid-dashboard",
+      "nimi": "Landroid Dashboard",
+      "kysymys": "Missä robottileikkuri menee?",
+      "teksti": "Landroid-leikkurin ohjaus, akku, leikkuuajat ja terien huolto suomeksi yhdellä kortilla.",
+      "linkki": "https://github.com/PilcQ/ha-landroid",
+      "domain": "landroid_dashboard",
+      "kuva": {
+        "tiedosto": "esittely-landroid-kortti.webp",
+        "leveys": 696,
+        "korkeus": 1342
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": 174
+      }
     }
   ],
   "etusivunKortit": [
