@@ -2030,5 +2030,101 @@
         "teksti": "Ei. Integraatio, hinnat ja reittiavain ovat maksuttomia. Avaimella on päiväraja, mutta tallennetut reitit eivät kuluta sitä."
       }
     ]
+  },
+  "landroid-dashboard": {
+    "haku": {
+      "otsikko": "Landroid-robottileikkuri suomeksi Home Assistantiin",
+      "kuvaus": "Suomenkielinen kortti Worx Landroid -robottiruohonleikkurille: ohjaus, akku, terien huolto ja leikkuuajat. Maksuton Home Assistant -integraatio."
+    },
+    "johdanto": "Kortti näyttää suomeksi, mitä Landroid-robottileikkuri tekee juuri nyt. Samasta näkymästä käynnistät leikkurin, lähetät sen telakkaan ja näet, milloin terät pitää huoltaa.",
+    "kortti": {
+      "tiedosto": "esittely-landroid-kortti.webp",
+      "leveys": 696,
+      "korkeus": 1342,
+      "alt": "Leikkuri leikkaa, akku 78 %. Terillä on leikattu 87 tuntia 120:stä, huoltoon 33 tuntia."
+    },
+    "kuvatOtsikko": "Näet heti, mitä pitää tehdä",
+    "kuvat": [
+      {
+        "otsikko": "Keskeytä yksi leikkuuaika",
+        "teksti": "Juhlat lauantaina? Napauta aikaa, niin leikkuri jättää sen väliin. Toinen napautus palauttaa ajan.",
+        "kuva": {
+          "tiedosto": "esittely-landroid-viikko.webp",
+          "leveys": 696,
+          "korkeus": 868,
+          "alt": "Viikkoaikataulu, jossa lauantain leikkuuaika 9.00–12.00 on keskeytetty."
+        }
+      },
+      {
+        "otsikko": "Virhe selkokielellä",
+        "teksti": "Kortti kertoo, mikä on vialla, ja neuvoo yleisimmissä vioissa, mistä aloittaa.",
+        "kuva": {
+          "tiedosto": "esittely-landroid-virhe.webp",
+          "leveys": 696,
+          "korkeus": 730,
+          "alt": "Leikkuri tarvitsee apua: rajakaapeli puuttuu. Tarkista telakan virta ja etsi katkos."
+        }
+      },
+      {
+        "otsikko": "Terät ajoissa vaihtoon",
+        "teksti": "Laskuri seuraa terien käyttötunteja. Huoltovälin voit valita itse.",
+        "kuva": {
+          "tiedosto": "esittely-landroid-terat.webp",
+          "leveys": 696,
+          "korkeus": 432,
+          "alt": "Terillä on leikattu 87 tuntia 120:stä. Huoltoon 33 tuntia."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Tieto, kun leikkuri jää jumiin",
+      "teksti": "Ilmoitus tulee, kun virhe on kestänyt minuutin. Toinen valmis ilmoitus muistuttaa terien huollosta.",
+      "kello": "10.24",
+      "viestit": [
+        {
+          "otsikko": "Landroid tarvitsee apua",
+          "teksti": "Leikkuri on jumissa."
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Landroidin omistajille",
+      "teksti": "Kortti toimii leikkureilla, jotka saa liitettyä Landroid Cloud -integraatioon:",
+      "lista": [
+        "Worx Landroid",
+        "Kress",
+        "LandXcape"
+      ],
+      "lopuksi": "Ilman leikkuriakin korttia voi kokeilla simulaattorilla."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "Landroid Dashboard on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna Landroid Cloud",
+        "teksti": "Se yhdistää leikkurin Home Assistantiin leikkurin sovelluksen tunnuksilla."
+      },
+      {
+        "otsikko": "Asenna Landroid Dashboard",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Valitse leikkuri ja lisää kortti näkymään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-landroid#installation",
+    "tietoa": [
+      {
+        "otsikko": "Mistä tiedot tulevat?",
+        "teksti": "Kaikki tiedot tulevat Landroid Cloud -integraatiosta. Landroid Dashboard ei itse ota yhteyttä verkkoon."
+      },
+      {
+        "otsikko": "Onko tämä Worxin tekemä?",
+        "teksti": "Ei. Tämä on itsenäinen harrasteprojekti, eivätkä Worx, Kress tai Landroid Cloudin tekijät vastaa siitä."
+      },
+      {
+        "otsikko": "Toimiiko se kaikilla malleilla?",
+        "teksti": "Ensimmäinen versio on testattu simuloidulla leikkurilla. Landroid Vision- ja Kress RTK -mallien aikataulua ei voi muuttaa kortista."
+      }
+    ]
   }
 }
