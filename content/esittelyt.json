@@ -400,6 +400,92 @@
       }
     ]
   },
+  "uv-indeksi": {
+    "haku": {
+      "otsikko": "UV-indeksi nyt ja tänään Home Assistantiin",
+      "kuvaus": "Tarvitaanko tänään aurinkorasvaa? Mitattu UV-indeksi, päivän ennuste ja varoitus puhelimeen. Maksuton Home Assistant -integraatio."
+    },
+    "johdanto": "Kortti näyttää, kuinka voimakasta auringon UV-säteily on juuri nyt ja milloin se on päivän korkeimmillaan. Se kertoo myös, miten kannattaa suojautua.",
+    "kortti": {
+      "tiedosto": "esittely-uv-kortti.webp",
+      "leveys": 720,
+      "korkeus": 742,
+      "alt": "UV-indeksi 4,6, kohtalainen. Pilvistä, mutta UV-säteily läpäisee pilvet. Päivän korkein 5,1 kello 13."
+    },
+    "kuvatOtsikko": "Ohje vaihtuu säteilyn mukaan",
+    "kuvat": [
+      {
+        "otsikko": "Keskipäivällä varjoon",
+        "teksti": "Kun säteily on voimakasta, näet myös arvion siitä, kuinka nopeasti vaalea iho palaa.",
+        "kuva": {
+          "tiedosto": "esittely-uv-korkea.webp",
+          "leveys": 720,
+          "korkeus": 742,
+          "alt": "UV-indeksi 6,2, voimakas. Hakeudu keskipäivällä varjoon. Palamisaika 16 minuuttia."
+        }
+      },
+      {
+        "otsikko": "Illalla voi jo huokaista",
+        "teksti": "Kaaviosta näet, miten mittaus ja ennuste kulkivat päivän aikana.",
+        "kuva": {
+          "tiedosto": "esittely-uv-ilta.webp",
+          "leveys": 720,
+          "korkeus": 680,
+          "alt": "UV-indeksi 0,7, heikko. Suojautumista ei tarvita."
+        }
+      }
+    ],
+    "ilmoitus": {
+      "otsikko": "Pilvetkin voivat pettää",
+      "teksti": "Ilmoitus tulee, kun UV-indeksi on ollut vähintään 3 kymmenen minuutin ajan. Halutessasi saat aamulla myös päivän ennusteen.",
+      "kello": "12.10",
+      "viestit": [
+        {
+          "otsikko": "UV-varoitus",
+          "teksti": "Petollinen pilvisyys: pilviä 78 %, mutta UV-indeksi on 4,6. Ota aurinkolasit ja suojakerroin 30+."
+        }
+      ]
+    },
+    "kenelle": {
+      "otsikko": "Kaikille, jotka viihtyvät ulkona",
+      "teksti": "Valitset paikan kartalta. Voit seurata useaa:",
+      "lista": [
+        "Koti",
+        "Mökki",
+        "Uimaranta"
+      ],
+      "lopuksi": "Ennuste toimii myös ulkomailla."
+    },
+    "tarvitset": [
+      {
+        "otsikko": "Home Assistant kotona",
+        "teksti": "UV-indeksi on lisäosa siihen, ei erillinen sovellus."
+      },
+      {
+        "otsikko": "Asenna UV-indeksi",
+        "teksti": "Asennus tehdään Home Assistantin Marketplacessa. Tunnuksia ei tarvita."
+      },
+      {
+        "otsikko": "Valitse paikka",
+        "teksti": "Koti on valmiina kartalla. Lisää sitten kortti näkymään."
+      }
+    ],
+    "ohje": "https://github.com/PilcQ/ha-uv-indeksi#installation",
+    "tietoa": [
+      {
+        "otsikko": "Mistä tiedot tulevat?",
+        "teksti": "Ilmatieteen laitos mittaa UV-indeksiä Utössä, Helsingissä, Jokioisilla, Sotkamossa ja Sodankylässä. Jos lähin asema on yli 100 kilometrin päässä, käytössä on Open-Meteon ennuste omalle paikallesi."
+      },
+      {
+        "otsikko": "Miksi talvella näkyy nolla?",
+        "teksti": "Suomessa aurinko paistaa talvella niin matalalta, että UV-indeksi on lähes aina nolla. Keväällä lukemat alkavat nousta."
+      },
+      {
+        "otsikko": "Voiko palamisaikaan luottaa?",
+        "teksti": "Se on karkea arvio vaalealle iholle, ei terveysohje. Lumi, vesi ja hiekka heijastavat säteilyä ja lyhentävät aikaa."
+      }
+    ]
+  },
   "kalavahti": {
     "haku": {
       "otsikko": "Kalojen rauhoitusajat ja alamitat: Kalavahti",
