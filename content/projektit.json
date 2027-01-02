@@ -152,6 +152,22 @@
       }
     },
     {
+      "id": "uv-indeksi",
+      "nimi": "UV-indeksi",
+      "kysymys": "Tarvitaanko aurinkorasvaa?",
+      "teksti": "Kertoo UV-indeksin kotonasi ja varoittaa myös petollisesta pilvisyydestä.",
+      "linkki": "https://github.com/PilcQ/ha-uv-indeksi", "domain": "uv_indeksi",
+      "kuva": {
+        "tiedosto": "uv-indeksi.webp",
+        "leveys": 720,
+        "korkeus": 742
+      },
+      "rengas": {
+        "kerros": 3,
+        "kulma": -70
+      }
+    },
+    {
       "id": "kalavahti",
       "nimi": "Kalavahti",
       "kysymys": "Saako kuhaa nyt kalastaa?",
